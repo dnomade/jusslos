@@ -6,7 +6,7 @@
  "departement": [
   "Klima- og miljødepartementet"
  ],
- "ikraft": "Kongen bestemmer",
+ "ikraft": "2026-12-01",
  "rettsomrade": [
   "EU/EØS-rett > Miljø og klima",
   "Forurensninger, klima og utslipp > Klimakvoter",
@@ -112,7 +112,13 @@
    "nummer": "§ 9",
    "tittel": "Ikrafttredelse",
    "ledd": [
-    "Loven gjelder fra den tiden Kongen bestemmer."
+    "Loven gjelder fra den tiden[1] Kongen bestemmer."
+   ],
+   "fotnoter": [
+    {
+     "nr": "1",
+     "tekst": "Fra 1. desember 2026 iflg. res. 27 nov 2026 nr. 2526."
+    }
    ]
   }
  ]

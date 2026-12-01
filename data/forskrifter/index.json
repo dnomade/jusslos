@@ -165,7 +165,7 @@
   "id": "forskrift/1983-02-15-86",
   "fil": "1983/forskrift-1983-02-15-86.json",
   "sist_endret": "2026-01-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift fastsatt av Skattedirektoratet om satser mv. til bruk for forskudd og skattefastsetting for 2023",
@@ -716,16 +716,16 @@
   "korttittel": "Veglister 12/100 spesialtransport",
   "id": "forskrift/2023-10-24-1698",
   "fil": "2023/forskrift-2023-10-24-1698.json",
-  "sist_endret": "2026-11-01",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-01",
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om 12/65 for mobilkran, betongpumpebil og liftbil på riks-, fylkes- og kommunale veger (veglister 12/65 mobilkran m.m.)",
   "korttittel": "Veglister 12/65 mobilkran m.m.",
   "id": "forskrift/2023-10-24-1699",
   "fil": "2023/forskrift-2023-10-24-1699.json",
-  "sist_endret": "2026-11-01",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-01",
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om adgang for viderekomne veterinærstudenter til å utføre kortvarig assistenttjeneste",
@@ -1973,7 +1973,7 @@
   "id": "forskrift/2013-09-20-1097",
   "fil": "2013/forskrift-2013-09-20-1097.json",
   "sist_endret": "2025-10-17",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om behandling av opplysninger om natur- og vannskader i Kunnskapsbanken (kunnskapsbankforskriften)",
@@ -3061,7 +3061,7 @@
   "id": "forskrift/1991-10-15-712",
   "fil": "1991/forskrift-1991-10-15-712.json",
   "sist_endret": "2007-07-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om bygging av fiske- og fangstfartøyer.",
@@ -3245,7 +3245,7 @@
   "id": "forskrift/1995-06-02-517",
   "fil": "1995/forskrift-1995-06-02-517.json",
   "sist_endret": "2003-09-22",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om deklarering av kjemikalier til produktregisteret (deklareringsforskriften)",
@@ -4024,6 +4024,14 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Forskrift om endring av forskrift 21. desember 1990 nr. 1027 om standardisert erstatning etter lov om yrkesskadeforsikring",
+  "korttittel": null,
+  "id": "forskrift/2026-11-27-2507",
+  "fil": "2026/forskrift-2026-11-27-2507.json",
+  "sist_endret": "2027-07-01",
+  "endret_i_repo": "2026-12-01"
+ },
+ {
   "tittel": "Forskrift om endring av forskrift om landings- og sluttseddel (landingsforskriften)",
   "korttittel": "Endr. i landingsforskriften",
   "id": "forskrift/2026-02-03-128",
@@ -4096,6 +4104,14 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Forskrift om endring i forskrift 20. september 2013 nr. 1097 om behandling av opplysninger i politiet og påtalemyndigheten",
+  "korttittel": "Endr. i politiregisterforskriften",
+  "id": "forskrift/2026-11-27-2508",
+  "fil": "2026/forskrift-2026-11-27-2508.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-01"
+ },
+ {
   "tittel": "Forskrift om endring i forskrift 25. april 2025 nr. 684 om forbud mot markedsføring av visse næringsmidler særlig rettet mot barn",
   "korttittel": null,
   "id": "forskrift/2025-08-15-1645",
@@ -4118,6 +4134,22 @@
   "fil": "1997/forskrift-1997-02-18-234.json",
   "sist_endret": "1997-07-01",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Forskrift om endring i forskrift om 12/100 for spesialtransport på riks-, fylkes- og kommunale veger",
+  "korttittel": "Endr. i veglister 12/100 spesialtransport",
+  "id": "forskrift/2026-11-25-2504",
+  "fil": "2026/forskrift-2026-11-25-2504.json",
+  "sist_endret": "2026-12-01",
+  "endret_i_repo": "2026-12-01"
+ },
+ {
+  "tittel": "Forskrift om endring i forskrift om 12/65 for mobilkran, betongpumpebil og liftbil på riks-, fylkes- og kommunale veger",
+  "korttittel": "Endr. i veglister 12/65 mobilkran m.m.",
+  "id": "forskrift/2026-11-25-2505",
+  "fil": "2026/forskrift-2026-11-25-2505.json",
+  "sist_endret": "2026-12-01",
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om endring i forskrift om adopsjon",
@@ -4240,6 +4272,14 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Forskrift om endring i forskrift om fosterhjem",
+  "korttittel": null,
+  "id": "forskrift/2026-11-24-2506",
+  "fil": "2026/forskrift-2026-11-24-2506.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-01"
+ },
+ {
   "tittel": "Forskrift om endring i forskrift om førerkort m.m. (førerkortforskriften)",
   "korttittel": "Endr. i førerkortforskriften",
   "id": "forskrift/2026-09-16-1833",
@@ -4262,14 +4302,6 @@
   "fil": "2026/forskrift-2026-03-11-396.json",
   "sist_endret": "2026-08-01",
   "endret_i_repo": "2026-11-13"
- },
- {
-  "tittel": "Forskrift om endring i forskrift om gradvis anvendelse av nytt regelverk om utlegg mv. (utrullingsforskriften)",
-  "korttittel": "Endr. i utrullingsforskriften",
-  "id": "forskrift/2026-11-24-2462",
-  "fil": "2026/forskrift-2026-11-24-2462.json",
-  "sist_endret": "2026-12-01",
-  "endret_i_repo": "2026-11-26"
  },
  {
   "tittel": "Forskrift om endring i forskrift om grunnutdanning og etterutdanning for yrkessjåfører (yrkessjåførforskriften)",
@@ -4392,6 +4424,14 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Forskrift om endring i forskrift om modulvogntog på riks-, fylkes- og kommunale veger",
+  "korttittel": "Endr. i veglister modulvogntog",
+  "id": "forskrift/2026-11-25-2502",
+  "fil": "2026/forskrift-2026-11-25-2502.json",
+  "sist_endret": "2026-12-01",
+  "endret_i_repo": "2026-12-01"
+ },
+ {
   "tittel": "Forskrift om endring i forskrift om nasjonal løsning for tilgjengeliggjøring av helsedata",
   "korttittel": null,
   "id": "forskrift/2026-11-03-2261",
@@ -4406,6 +4446,14 @@
   "fil": "2025/forskrift-2025-06-13-1017.json",
   "sist_endret": "2026-01-01, 2027-01-01",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Forskrift om endring i forskrift om normaltransport på riks-, fylkes- og kommunale veger",
+  "korttittel": "Endr. i veglister normaltransport",
+  "id": "forskrift/2026-11-25-2500",
+  "fil": "2026/forskrift-2026-11-25-2500.json",
+  "sist_endret": "2026-12-01",
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om endring i forskrift om offentlige kontrollprogrammer for rester av plantevernmidler i næringsmidler og fôrvarer og forskrift om rester av plantevernmidler i næringsmidler og fôrvarer",
@@ -4504,6 +4552,14 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Forskrift om endring i forskrift om spesialtransport på riks-, fylkes- og kommunale veger",
+  "korttittel": "Endr. i veglister spesialtransport",
+  "id": "forskrift/2026-11-25-2503",
+  "fil": "2026/forskrift-2026-11-25-2503.json",
+  "sist_endret": "2026-12-01",
+  "endret_i_repo": "2026-12-01"
+ },
+ {
   "tittel": "Forskrift om endring i forskrift om statlige fartsgrenser på sjøen",
   "korttittel": null,
   "id": "forskrift/2023-06-21-1009",
@@ -4541,14 +4597,6 @@
   "id": "forskrift/2026-09-21-2199",
   "fil": "2026/forskrift-2026-09-21-2199.json",
   "sist_endret": "2027-01-01",
-  "endret_i_repo": "2026-11-13"
- },
- {
-  "tittel": "Forskrift om endring i forskrift om takstberegning og maksimalpriser for løyvepliktig drosjetransport med motorvogn",
-  "korttittel": null,
-  "id": "forskrift/2026-10-21-2175",
-  "fil": "2026/forskrift-2026-10-21-2175.json",
-  "sist_endret": "2026-12-01",
   "endret_i_repo": "2026-11-13"
  },
  {
@@ -4605,7 +4653,7 @@
   "id": "forskrift/2026-10-15-2077",
   "fil": "2026/forskrift-2026-10-15-2077.json",
   "sist_endret": "2026-11-01, 2026-12-01, 2027-02-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om endring i forskrift om trafikkopplæring og førerprøve m.m. (trafikkopplæringsforskriften)",
@@ -4614,6 +4662,14 @@
   "fil": "2026/forskrift-2026-09-16-1832.json",
   "sist_endret": "2027-01-01",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Forskrift om endring i forskrift om tømmertransport på riks-, fylkes- og kommunale veger",
+  "korttittel": "Endr. i veglister tømmertransport",
+  "id": "forskrift/2026-11-25-2501",
+  "fil": "2026/forskrift-2026-11-25-2501.json",
+  "sist_endret": "2026-12-01",
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om endring i forskrift om utføring av aktiviteter i petroleumsvirksomheten (aktivitetsforskriften)",
@@ -6909,7 +6965,7 @@
   "id": "forskrift/1978-08-11-3765",
   "fil": "1978/forskrift-1978-08-11-3765.json",
   "sist_endret": "2021-12-03",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om forvaltning og bruk av midler i premiefond og innskuddsfond",
@@ -6941,7 +6997,7 @@
   "id": "forskrift/2023-10-13-1632",
   "fil": "2023/forskrift-2023-10-13-1632.json",
   "sist_endret": "2026-07-16",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om fotografering, filmopptak og opptak for radio eller fjernsyn under hovedforhandling i straffesak",
@@ -8684,8 +8740,8 @@
   "korttittel": "Utrullingsforskriften",
   "id": "forskrift/2025-12-12-2508",
   "fil": "2025/forskrift-2025-12-12-2508.json",
-  "sist_endret": "2026-11-01",
-  "endret_i_repo": "2026-11-26"
+  "sist_endret": "2026-12-01",
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om grasrotandel",
@@ -11740,8 +11796,8 @@
   "korttittel": "Kringkastingsforskriften",
   "id": "forskrift/1997-02-28-153",
   "fil": "1997/forskrift-1997-02-28-153.json",
-  "sist_endret": "2027-01-01",
-  "endret_i_repo": "2026-11-28"
+  "sist_endret": "2026-01-01",
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om kryptosikkerhet",
@@ -13100,8 +13156,8 @@
   "korttittel": "Veglister modulvogntog",
   "id": "forskrift/2023-10-24-1696",
   "fil": "2023/forskrift-2023-10-24-1696.json",
-  "sist_endret": "2026-11-01",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-01",
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om mortifikasjon av skuldbrev",
@@ -13684,8 +13740,8 @@
   "korttittel": "Veglister normaltransport",
   "id": "forskrift/2023-10-24-1694",
   "fil": "2023/forskrift-2023-10-24-1694.json",
-  "sist_endret": "2026-11-01",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-01",
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om normalvedtekt for ymsesidige sjøtrygdelag etter lov av 3. juli 1953.",
@@ -19684,8 +19740,8 @@
   "korttittel": "Veglister spesialtransport",
   "id": "forskrift/2023-10-24-1697",
   "fil": "2023/forskrift-2023-10-24-1697.json",
-  "sist_endret": "2026-11-01",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-01",
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om spesielle kvoteordninger for kystfiskeflåten",
@@ -19789,7 +19845,7 @@
   "id": "forskrift/1990-12-21-1027",
   "fil": "1990/forskrift-1990-12-21-1027.json",
   "sist_endret": "2022-04-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om standardisert inntektstaperstatning til barn",
@@ -20141,7 +20197,7 @@
   "id": "forskrift/2005-06-22-833",
   "fil": "2005/forskrift-2005-06-22-833.json",
   "sist_endret": "2024-10-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om studier og eksamen ved Universitetet i Stavanger",
@@ -20876,8 +20932,8 @@
   "korttittel": "Forskrift om makspriser for drosjebilkjøring",
   "id": "forskrift/2010-09-30-1307",
   "fil": "2010/forskrift-2010-09-30-1307.json",
-  "sist_endret": "2025-12-01",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-01",
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om tap av retten til å føre båtførerbevispliktig fritidsbåt",
@@ -22780,8 +22836,8 @@
   "korttittel": "Tollavgiftsforskriften",
   "id": "forskrift/2022-10-27-1938",
   "fil": "2022/forskrift-2022-10-27-1938.json",
-  "sist_endret": "2026-11-01",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-01",
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om tomtefeste m.m.",
@@ -22789,7 +22845,7 @@
   "id": "forskrift/2001-06-08-570",
   "fil": "2001/forskrift-2001-06-08-570.json",
   "sist_endret": "2021-11-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om trafikkflyger fagskoleutdanning CAE Oslo Aviation Academy",
@@ -23164,8 +23220,8 @@
   "korttittel": "Veglister tømmertransport",
   "id": "forskrift/2023-10-24-1695",
   "fil": "2023/forskrift-2023-10-24-1695.json",
-  "sist_endret": "2026-11-01",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-01",
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om U-space og krav til en integrert digital luftfartspublikasjon for brukere av luftrommet",
@@ -24997,7 +25053,7 @@
   "id": "forskrift/2022-04-06-630",
   "fil": "2022/forskrift-2022-04-06-630.json",
   "sist_endret": "2023-11-10",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift som utfyller dyrehelseforskriften med bestemmelser om forebygging og bekjempelse av smittsomme dyresykdommer (dyresykdomsbekjempelsesforskriften)",
@@ -25181,7 +25237,7 @@
   "id": "forskrift/1963-05-31-9813",
   "fil": "1963/forskrift-1963-05-31-9813.json",
   "sist_endret": "2026-01-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift til havbunnsmineralloven (havbunnsmineralforskriften)",
@@ -25469,7 +25525,7 @@
   "id": "forskrift/1992-12-04-915",
   "fil": "1992/forskrift-1992-12-04-915.json",
   "sist_endret": "2021-11-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift til lov om statens ansatte mv.",
