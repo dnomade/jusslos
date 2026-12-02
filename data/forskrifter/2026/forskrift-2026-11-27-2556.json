@@ -1,0 +1,706 @@
+{
+ "skjema": "1.0",
+ "type": "forskrift",
+ "datokode": "FOR-2026-11-27-2556",
+ "dokumentid": "SF/forskrift/2026-11-27-2556",
+ "departement": [
+  "Finansdepartementet",
+  "Klima- og miljødepartementet"
+ ],
+ "etat": [
+  "Bærekraft- og omstillingsavdelingen"
+ ],
+ "ikraft": "2026-12-01",
+ "hjemmel": [
+  {
+   "ref": "lov/2026-06-19-52/§2",
+   "tekst": "lov/2026-06-19-52/§2"
+  },
+  {
+   "ref": "lov/2026-06-19-52/§3",
+   "tekst": "lov/2026-06-19-52/§3"
+  },
+  {
+   "ref": "lov/2026-06-19-52/§5",
+   "tekst": "lov/2026-06-19-52/§5"
+  },
+  {
+   "ref": "forskrift/2026-11-27-2528",
+   "tekst": "forskrift/2026-11-27-2528"
+  },
+  {
+   "ref": "forskrift/2026-11-27-2527",
+   "tekst": "forskrift/2026-11-27-2527"
+  }
+ ],
+ "kunngjort": "2026-11-30 15:30",
+ "korttittel": "CBAM-forskriften",
+ "tittel": "Forskrift om justering av karbonpris ved import av varer til EØS (CBAM-forskriften)",
+ "annet": "Hjemmel: Fastsatt av Klima- og miljødepartementet og Finansdepartementet 27. november 2026 med hjemmel i lov 19. juni 2026 nr. 52 om justering av karbonpris ved import av varer til EØS (CBAM-loven) §§ 2, 3 og 5, jf. delegeringsvedtak 27. november 2026 nr. 2528 og delegeringsvedtak 27. november 2026 nr. 2527.\nEØS-henvisninger: EØS-avtalen vedlegg XX kap. III nr. 21azua (forordning (EU) 2024/3210 som endret ved forordning (EU) 2025/2550) og nr. 21azub (forordning (EU) 2025/486 som endret ved forordning (EU) 2025/2549).",
+ "refid": "forskrift/2026-11-27-2556",
+ "eli": "/eli/forskrift/2026/11/27/2556",
+ "url": "https://lovdata.no/dokument/SF/forskrift/2026-11-27-2556",
+ "innhold": [
+  {
+   "type": "paragraf",
+   "id": "paragraf-1",
+   "nummer": "§ 1",
+   "tittel": "Klassifisering av varer og fastsettelse av opprinnelsesland",
+   "ledd": [
+    "Norske varekoder som skal tilsvare varekodene i vedlegg I i CBAM-forordningen er angitt i vedlegg 1 i denne forskriften og skal benyttes ved klassifisering av varer, jf. CBAM-forordningen artikkel 2 nr. 13 femte avsnitt og vedlegg I nr. 1, jf. CBAM-loven § 2.",
+    "For å fastsette hvor en vare har opprinnelse, jf. CBAM-forordningen artikkel 2 nr. 5, gjelder reglene i vedlegg 2."
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-2",
+   "nummer": "§ 2",
+   "tittel": "CBAM-varer",
+   "ledd": [
+    "Med CBAM-varer menes i denne forskriften varer som er omfattet av CBAM-forordningen artikkel 2, jf. CBAM-loven § 2 og denne forskriften § 1."
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-3",
+   "nummer": "§ 3",
+   "tittel": "Tollrepresentant som CBAM-deklarant",
+   "ledd": [
+    "Importør av CBAM-varer kan benytte en tollrepresentant etter vareførselsloven § 7-21 som CBAM-deklarant. Tollrepresentanten må ha godtatt å opptre som CBAM-deklarant og være autorisert som CBAM-deklarant.",
+    "Tollrepresentanten handler i eget navn som CBAM-deklarant og har dermed ansvar som CBAM-deklarant etter CBAM-forordningen og underliggende rettsakter som er gjennomført med hjemmel i CBAM-loven § 2 (2)."
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-4",
+   "nummer": "§ 4",
+   "tittel": "Krav om identifikasjonsnummer etter vareførselsloven",
+   "ledd": [
+    "Den som skal importere CBAM-varer, og den som skal være CBAM-deklarant etter § 3, må registrere seg hos tollmyndighetene for å få et identifikasjonsnummer etter vareførselsloven § 7-22."
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-5",
+   "nummer": "§ 5",
+   "tittel": "Felleseuropeisk register for mekanismen for justering av karbonpris (CBAM-registeret)",
+   "ledd": [
+    "Forordning (EU) 2024/3210 om CBAM-registeret (CBAM-registerforordningen), som inntatt i EØS-avtalen vedlegg XX nr. 21azua, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av vedlegg XX, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning (EU) 2025/2550."
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-6",
+   "nummer": "§ 6",
+   "tittel": "Autorisering av CBAM-deklaranter",
+   "ledd": [
+    "Forordning (EU) 2025/486 om regler og prosedyrer for å gi status som autorisert CBAM-deklarant (autorisasjonsforordningen), som inntatt i EØS-avtalen vedlegg XX nr. 21azub, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av vedlegg XX, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning (EU) 2025/2549.",
+    "Politiattest som kreves fremlagt i forbindelse med autorisering av en CBAM-deklarant med hjemmel i CBAM-loven § 5 første ledd skal vise merknader om strafferettslige reaksjoner etter straffeloven §§ 169, 202, 324–325, 337–338, 340–341, 361, 365, 367–376, 378–380, 382–384, 387–394, 396 og kapittel 31, skatteforvaltningsloven §§ 14-13 og 14-14, skattebetalingsloven §§ 18-1 og 18-2, innkrevingsloven § 39, vareførselsloven §§ 12-5 til 12-10, tollavgiftsloven § 12-6, verdipapirhandelloven § 21-15 og konkurranseloven § 32."
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-7",
+   "nummer": "§ 7",
+   "tittel": "Ansvarlig myndighet",
+   "ledd": [
+    "Skatteetaten er ansvarlig myndighet for CBAM-loven og denne forskriften når det gjelder autorisering av CBAM-deklaranter etter CBAM-forordningen artikkel 5 og 17, jf. CBAM-loven § 2.",
+    "Miljødirektoratet er ansvarlig myndighet for øvrige deler av CBAM-loven og denne forskriften."
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-8",
+   "nummer": "§ 8",
+   "tittel": "Klage",
+   "ledd": [
+    "Vedtak truffet av Miljødirektoratet, kan påklages til Klima- og miljødepartementet. Vedtak truffet av skattekontoret, kan påklages til Skattedirektoratet."
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-9",
+   "nummer": "§ 9",
+   "tittel": "Ikrafttredelse",
+   "ledd": [
+    "Forskriften trer i kraft 1. desember 2026."
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-1",
+   "navn": "vedlegg1",
+   "overskrift": "Vedlegg 1. Varekoder",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "Sement\n| Varekode | Varebeskrivelse | Klimagass\n| 2507 | Kaolin og annen kaolinholdig leire, også brent: |\n| 25070080 | - Annen kaolinholdig leire | Karbondioksid\n| 2523 | Portlandsement, aluminatsement, slaggsement, supersulfatsement og liknende hydraulisk sement, også farget eller i form av klinker: |\n| 25231000 | - Sementklinker | Karbondioksid\n| - Portlandsement: | Karbondioksid\n| 25232100 | - - Hvit sement, også kunstig farget | Karbondioksid\n| 25232900 | - - Andre | Karbondioksid\n| 25233000 | - Aluminatsement | Karbondioksid\n| 25239000 | - Annen hydraulisk sement | Karbondioksid\nElektrisitet\n| Varekode | Varebeskrivelse | Klimagass\n| 27160000 | Elektrisk energi | Karbondioksid\nGjødsel\n| Varekode | Varebeskrivelse | Klimagass\n| 28080000 | Salpetersyre; nitrersyrer. | Karbondioksid og dinitrogenoksid\n| 2814 | Ammoniakk, vannfri eller i vandig oppløsning: | Karbondioksid\n| 28141000 | - Vannfriammoniakk | Karbondioksid\n| 28142000 | - Ammoniakk i vandig oppløsning |\n| 2834 | Nitritter; nitrater: |\n| - Nitrater: |\n| 28342100 | - - Av kalium | Karbondioksid og dinitrogenoksid\n| 3102 | Nitrogengjødsel, mineralsk eller kjemisk: | Karbondioksid og dinitrogenoksid\n| 310210 | - Urea, også i vandig oppløsning: | Karbondioksid og dinitrogenoksid\n| - - Urea inneholdende mer enn 45 vektprosent nitrogen beregnet på vannfri tørrsubstans: | Karbondioksid og dinitrogenoksid\n| 31021012 | - - - I vandig oppløsning, som inneholder minst 31,8 vektprosent, men ikke over 33,2 vektprosent urea | Karbondioksid og dinitrogenoksid\n| 31021015 | - - - I vandig oppløsning, som inneholder mer enn 33,2 vektprosent, men ikke mer enn 55 vektprosent urea | Karbondioksid og dinitrogenoksid\n| 31021019 | - - - Ellers | Karbondioksid og dinitrogenoksid\n| 31021090 | - - Ellers | Karbondioksid og dinitrogenoksid\n| - Ammoniumsulfat; dobbeltsalter og blandinger av ammoniumsulfat og ammoniumnitrat: | Karbondioksid og dinitrogenoksid\n| 31022100 | - - Ammoniumsulfat | Karbondioksid og dinitrogenoksid\n| 31022900 | - - Annen | Karbondioksid og dinitrogenoksid\n| 310230 | - Ammoniumnitrat, også i vandig oppløsning: | Karbondioksid og dinitrogenoksid\n| 31023010 | - - I vandig oppløsning | Karbondioksid og dinitrogenoksid\n| 31023090 | - - Annen | Karbondioksid og dinitrogenoksid\n| 310240 | - Blandinger av ammoniumnitrat med kalsiumkarbonat eller andre uorganiske stoffer uten gjødselvirkning: | Karbondioksid og dinitrogenoksid\n| 31024010 | - - som inneholder høyst 28 vektprosent nitrogen | Karbondioksid og dinitrogenoksid\n| 31024090 | - - som inneholder mer enn 28 vektprosent nitrogen | Karbondioksid og dinitrogenoksid\n| 31025000 | - Natriumnitrat | Karbondioksid og dinitrogenoksid\n| 31026000 | - Dobbeltsalter og blandinger av kalsiumnitrat og ammoniumnitrat | Karbondioksid og dinitrogenoksid\n| 31028000 | - Blandinger av urea og ammoniumnitrat, i vandig eller ammoniakalsk oppløsning | Karbondioksid og dinitrogenoksid\n| 31029000 | - Ellers, herunder blandinger som ikke er nevnt i de foregående varenummer | Karbondioksid og dinitrogenoksid\n| 3105 | Mineralsk eller kjemisk gjødsel som inneholder to eller tre av gjødselelementene nitrogen, fosfor og kalium; annen gjødsel; varer som hører under dette kapittel, i form av tabletter eller liknende former eller i pakninger med bruttovekt høyst 10 kg: |\n| 31051000 | - Varer som hører under dette kapittel, i form av tabletter eller liknende former eller i pakninger med bruttovekt høyst 10 kg. | Karbondioksid og dinitrogenoksid\n| 310520 | - Mineralsk eller kjemisk gjødsel som inneholder de tre gjødselelementene nitrogen, fosfor og kalium: | Karbondioksid og dinitrogenoksid\n| 31052010 | - - Som inneholder mer enn 10 vektprosent nitrogen beregnet på vannfri tørrsubstans | Karbondioksid og dinitrogenoksid\n| 31052090 | - - Ellers | Karbondioksid og dinitrogenoksid\n| 31053000 | - Diammonium hydrogenortofosfat (di-ammoniumfosfat) | Karbondioksid og dinitrogenoksid\n| 31054000 | - ammonium dihydrogenortofosfat (monoammoniumfosfat) og blandinger derav med diammonium hydrogenortofosfat (diammoniumfosfat) | Karbondioksid og dinitrogenoksid\n| - Annen mineralsk eller kjemisk gjødsel som inneholder de to gjødselelementene nitrogen og fosfor: | Karbondioksid og dinitrogenoksid\n| 31055100 | - - Med innhold av nitrater og fosfater | Karbondioksid og dinitrogenoksid\n| 31055900 | - - Annen | Karbondioksid og dinitrogenoksid\n| 310590 | - Ellers: | Karbondioksid og dinitrogenoksid\n| 31059020 | - - Som inneholder mer enn 10 vektprosent nitrogen beregnet på vannfri tørrsubstans | Karbondioksid og dinitrogenoksid\n| 31059080 | - - Ellers | Karbondioksid og dinitrogenoksid\nJern og stål\n| Varekode | Varebeskrivelse | Klimagass\n| 2601 | Jernmalm, også konsentrert, herunder røstet svovelkis (kisavbrann): |\n| - Jernmalm, også konsentrert, unntatt røstet svovelkis (kisavbrann): |\n| 26011200 | - - Agglomerert | Karbondioksid\n| 7201 | Råjern og speiljern i barrer, blokker eller i andre ubearbeidde former: | Karbondioksid\n| 720110 | - Ulegert stål som inneholder høyst 0,5 vektprosent fosfor: | Karbondioksid\n| - - Som inneholder minst 0,4 vektprosent mangan: | Karbondioksid\n| 72011011 | - - - Som inneholder høyst 1 vektprosent silikon | Karbondioksid\n| 72011019 | - - - Som inneholder mer enn 1 vektprosent silikon | Karbondioksid\n| 72011030 | - - Som inneholder minst 0,1 vektprosent, men mindre enn 0,4 vektprosent mangan | Karbondioksid\n| 72011090 | - - Som inneholder mindre enn 0,1 vektprosent mangan | Karbondioksid\n| 72012000 | - - Ulegert råjern som inneholder over 0,5 vektprosent fosfor | Karbondioksid\n| 720150 | - Legert råjern; speiljern: | Karbondioksid\n| 72015010 | - - Legert jern med innhold av minst 0,3 vektprosent, men ikke mer enn 1 vektprosent titan og minst 0,5 vektprosent, men ikke mer enn 1 vektprosent vanadium | Karbondioksid\n| 72015090 | - - Ellers | Karbondioksid\n| 7202 | Ferrolegeringer: |\n| - Ferromangan: | Karbondioksid\n| 720211 | - - Som inneholder over 2 vektprosent karbon: | Karbondioksid\n| 72021120 | - - - Med kornstørrelse som ikke overstiger 5 mm og som inneholder mer enn 65 vektprosent mangan | Karbondioksid\n| 72021180 | - - - Ellers | Karbondioksid\n| 72021900 | - Ellers | Karbondioksid\n| - Ferrokrom: | Karbondioksid\n| 720241 | - - Som inneholder over 4 vektprosent karbon: | Karbondioksid\n| 72024110 | - - - Som inneholder over 4 vektprosent, men høyst 6 vektprosent karbon | Karbondioksid\n| 72024190 | - - - Som inneholder over 6 vektprosent karbon | Karbondioksid\n| 720249 | - - Ellers: | Karbondioksid\n| 72024910 | - - - Som inneholder høyst 0,05 vektprosent karbon | Karbondioksid\n| 72024950 | - - - Som inneholder over 0,05 vektprosent, men høyst 0,5 vektprosent karbon | Karbondioksid\n| 72024990 | - - - Som inneholder over 0,5 vektprosent, men høyst 4 vektprosent karbon | Karbondioksid\n| 72026000 | - Ferronikkel | Karbondioksid\n| 7203 | Jern- og stålprodukter fremstilt ved direkte reduksjon av jernmalm og andre jern- og stålsvamper, i klumper, pelleter eller liknende former; jern med en renhet av minst 99,94 vektprosent, i klumper, pelleter eller liknende former: | Karbondioksid\n| 72031000 | - Jern- og stålprodukter fremstilt ved direkte reduksjon av jernmalm | Karbondioksid\n| 72039000 | - Ellers | Karbondioksid\n| 7205 | Granulater og pulver av råjern, speiljern, jern eller stål: | Karbondioksid\n| 72051000 | - Granulater | Karbondioksid\n| - Pulver: | Karbondioksid\n| 72052100 | - - Av legert stål | Karbondioksid\n| 72052900 | - - Ellers | Karbondioksid\n| 7206 | Jern og ulegert stål i blokker (ingots) eller andre ubearbeidde former (unntatt jern som hører under posisjon 72.03): | Karbondioksid\n| 72061000 | - Blokker (ingots) | Karbondioksid\n| 72069000 | - Ellers | Karbondioksid\n| 7207 | Halvfabrikater av jern eller ulegert stål: | Karbondioksid\n| - Som inneholder under 0,25 vektprosent karbon: | Karbondioksid\n| 720711 | - - Med kvadratisk eller rektangulært tverrsnitt og med bredde mindre enn to ganger tykkelsen: | Karbondioksid\n| - - - Varmvalset eller fremstilt ved kontinuerlig støpning: | Karbondioksid\n| 72071111 | - - - - Av automatstål | Karbondioksid\n| - - - Andre: | Karbondioksid\n| 72071114 | - - - - Med tykkelse høyst 130 mm | Karbondioksid\n| 72071116 | - - - - Med tykkelse over 130 mm | Karbondioksid\n| 72071190 | - - - Smidde | Karbondioksid\n| 720712 | - - Andre, med rektangulært tverrsnitt: | Karbondioksid\n| 72071210 | - - - Varmvalset eller fremstilt ved kontinuerlig støpning | Karbondioksid\n| 72071290 | - - - Smidde | Karbondioksid\n| 720719 | - - Ellers: | Karbondioksid\n| - - - Med sirkelrundt eller polygonalt tverrsnitt: | Karbondioksid\n| 72071912 | - - - - Varmvalset eller fremstilt ved kontinuerlig støpning | Karbondioksid\n| 72071919 | - - - - Smidde | Karbondioksid\n| 72071980 | - - - Ellers | Karbondioksid\n| 720720 | - Som inneholder minst 0,25 vektprosent karbon: | Karbondioksid\n| - - Med kvadratisk eller rektangulært tverrsnitt og med bredde mindre enn to ganger tykkelsen: | Karbondioksid\n| - - - Varmvalset eller fremstilt ved kontinuerlig støpning: | Karbondioksid\n| 72072011 | - - - - Av automatstål | Karbondioksid\n| - - - - Andre, inneholdende etter vekt: | Karbondioksid\n| 72072015 | - - - - - Minst 0,25 vektprosent karbon, men mindre enn 0,6 vektprosent karbon | Karbondioksid\n| 72072017 | - - - - - Minst 0,6 vektprosent karbon | Karbondioksid\n| 72072019 | - - - Smidde | Karbondioksid\n| - - Andre, med rektangulært (unntatt kvadratisk) tverrsnitt: | Karbondioksid\n| 72072032 | - - - Varmvalset eller fremstilt ved kontinuerlig støpning | Karbondioksid\n| 72072039 | - - - Smidde | Karbondioksid\n| - - Med sirkelrundt eller polygonalt tverrsnitt: | Karbondioksid\n| 72072052 | - - - Varmvalset eller fremstilt ved kontinuerlig støpning | Karbondioksid\n| 72072059 | - - - Smidde | Karbondioksid\n| 72072080 | - - Ellers | Karbondioksid\n| 7208 | Flatvalsede produkter av jern eller ulegert stål, med bredde minst 600 mm, varmvalsede, uten plettering, belegg eller overdrag: | Karbondioksid\n| 72081000 | - I ringer eller ruller, ikke videre bearbeidde enn varmvalsede, med mønstre i relieff | Karbondioksid\n| - Andre, i ringer eller ruller, ikke videre bearbeidde enn varmvalsede, syrebehandlet: | Karbondioksid\n| 72082500 | - - Med tykkelse minst 4,75 mm | Karbondioksid\n| 72082600 | - - Med tykkelse minst 3 mm, men under 4,75 mm | Karbondioksid\n| 72082700 | - - Med tykkelse under 3 mm | Karbondioksid\n| - Andre, i ringer eller ruller, ikke videre bearbeidde enn varmvalsede: | Karbondioksid\n| 72083600 | - - Med tykkelse over 10 mm | Karbondioksid\n| 72083700 | - - Med tykkelse minst 4,75 mm, men høyst 10 mm | Karbondioksid\n| 72083800 | - - Med tykkelse minst 3 mm, men under 4,75 mm | Karbondioksid\n| 72083900 | - - - - Med tykkelse under 3 mm | Karbondioksid\n| 72084000 | - Ikke i ringer eller ruller, ikke videre bearbeidde enn varmvalsede, med mønstre i relieff | Karbondioksid\n| - Andre, ikke i ringer eller ruller, ikke videre bearbeidde enn varmvalsede: | Karbondioksid\n| 720851 | - - Med tykkelse over 10 mm: | Karbondioksid\n| 72085120 | - - - Med tykkelse over 15 mm | Karbondioksid\n| - - - Med tykkelse over 10 mm men ikke over 15 mm, med bredde: | Karbondioksid\n| 72085191 | - - - - Minst 2050 mm | Karbondioksid\n| 72085198 | - - - - Mindre enn 2050 mm | Karbondioksid\n| 720852 | - - Med tykkelse minst 4,75 mm, men høyst 10 mm: | Karbondioksid\n| 72085210 | - - - Valset på fire sider eller i lukket valsekaliber, med bredde høyst 1250 mm | Karbondioksid\n| - - - Andre, med bredde: | Karbondioksid\n| 72085291 | - - - - Minst 2050 mm | Karbondioksid\n| 72085299 | - - - - Mindre enn 2050 mm | Karbondioksid\n| 720853 | - - Med tykkelse minst 3 mm, men under 4,75 mm: | Karbondioksid\n| 72085310 | - - - Valset på fire sider eller i lukket valsekaliber, med bredde høyst 1250 mm og tykkelse minst 4 mm | Karbondioksid\n| 72085390 | - - - Ellers | Karbondioksid\n| 72085400 | - - Med tykkelse under 3 mm | Karbondioksid\n| 720890 | - Ellers: | Karbondioksid\n| 72089020 | - - Perforerte | Karbondioksid\n| 72089080 | - - Ellers | Karbondioksid\n| 7209 | Flatvalsede produkter av jern eller ulegert stål, med bredde minst 600 mm, kaldvalsede, uten plettering, belegg eller overdrag: | Karbondioksid\n| - I ringer eller ruller, ikke videre bearbeidde enn kaldvalsede: | Karbondioksid\n| 72091500 | - - Med tykkelse minst 3 mm | Karbondioksid\n| 720916 | - - Med tykkelse over 1 mm, men under 3 mm: | Karbondioksid\n| 72091610 | - - - Elektroplate | Karbondioksid\n| 72091690 | - - - Ellers | Karbondioksid\n| 720917 | - - Med tykkelse minst 0,5 mm, men høyst 1 mm: | Karbondioksid\n| 72091710 | - - - Elektroplate | Karbondioksid\n| 72091790 | - - - Ellers | Karbondioksid\n| 720918 | - - Med tykkelse under 0,5 mm: | Karbondioksid\n| 72091810 | - - - Elektroplate | Karbondioksid\n| - - - Andre: | Karbondioksid\n| 72091891 | - - - - Med tykkelse minst 0,35 mm, men høyst 0,5 mm | Karbondioksid\n| 72091899 | - - - - Med tykkelse mindre enn 0,35 mm | Karbondioksid\n| - Ikke i ringer eller ruller, ikke videre bearbeidde enn kaldvalsede: | Karbondioksid\n| 72092500 | - - Med tykkelse minst 3 mm | Karbondioksid\n| 720926 | - - Med tykkelse over 1 mm, men under 3 mm: | Karbondioksid\n| 72092610 | - - - Elektroplate | Karbondioksid\n| 72092690 | - - - Ellers | Karbondioksid\n| 720927 | - - Med tykkelse minst 0,5 mm, men høyst 1 mm: | Karbondioksid\n| 72092710 | - - - Elektroplate | Karbondioksid\n| 72092790 | - - - Ellers | Karbondioksid\n| 720928 | - - Med tykkelse under 0,5 mm: | Karbondioksid\n| 72092810 | - - - Elektroplate | Karbondioksid\n| 72092890 | - - - Ellers | Karbondioksid\n| 720990 | - - Ellers: | Karbondioksid\n| 72099020 | - - - Perforerte | Karbondioksid\n| 72099080 | - - - Ellers | Karbondioksid\n| 7210 | Flatvalsede produkter av jern eller ulegert stål, med bredde minst 600 mm, med plettering, belegg eller overdrag: | Karbondioksid\n| - Belagt eller overtrukket med tinn: | Karbondioksid\n| 72101100 | - - Med tykkelse minst 0,5 mm | Karbondioksid\n| 721012 | - - Med tykkelse under 0,5 mm: | Karbondioksid\n| 72101220 | - - - Blikk | Karbondioksid\n| 72101280 | - - - Ellers | Karbondioksid\n| 72102000 | - Belagt eller overtrukket med bly, herunder mattblikk | Karbondioksid\n| 72103000 | - Elektrolytisk belagt eller overtrukket med sink | Karbondioksid\n| - Belagt eller overtrukket med sink på annen måte: | Karbondioksid\n| 72104100 | - - Korrugerte | Karbondioksid\n| 72104900 | - - Andre | Karbondioksid\n| 72105000 | - Belagt eller overtrukket med kromoksider eller med krom og kromoksider | Karbondioksid\n| - Belagt eller overtrukket med aluminium: | Karbondioksid\n| 72106100 | - - Belagt eller overtrukket med aluminium-sinklegeringer | Karbondioksid\n| 72106900 | - - Andre | Karbondioksid\n| 721070 | - Malt, lakkert eller plastbelagt: | Karbondioksid\n| 72107010 | - - blikk, lakkert; produkter, belagt eller overtrukket med kromoksider eller med krom og kromoksider, lakkert | Karbondioksid\n| 72107080 | - - Ellers | Karbondioksid\n| 721090 | - Andre: | Karbondioksid\n| 72109030 | - - Plettert | Karbondioksid\n| 72109040 | - - Tinnbelagt og trykt | Karbondioksid\n| 72109080 | - - Ellers | Karbondioksid\n| 7211 | Flatvalsede produkter av jern eller ulegert stål, med bredde under 600 mm, uten plettering, belegg eller overdrag: | Karbondioksid\n| - Ikke videre bearbeidde enn varmvalsede: | Karbondioksid\n| 72111300 | - - Valsede på fire sider eller i lukket kaliber, med bredde over 150 mm og med tykkelse minst 4 mm, ikke i ringer eller ruller og uten mønstre i relieff | Karbondioksid\n| 72111400 | - - Andre, med tykkelse minst 4,75 mm | Karbondioksid\n| 72111900 | - - Andre | Karbondioksid\n| - Ikke videre bearbeidde enn kaldvalsede: | Karbondioksid\n| 721123 | - - Som inneholder under 0,25 vektprosent karbon: | Karbondioksid\n| 72112320 | - - - Elektroplate | Karbondioksid\n| - - - Andre: | Karbondioksid\n| 72112330 | - - - - Med tykkelse minst 0,35 mm | Karbondioksid\n| 72112380 | - - - - Med tykkelse under 0,35 mm | Karbondioksid\n| 72112900 | - - Andre | Karbondioksid\n| 721190 | - Ellers: | Karbondioksid\n| 72119020 | - - Perforerte | Karbondioksid\n| 72119080 | - - Ellers | Karbondioksid\n| 7212 | Flatvalsede produkter av jern eller ulegert stål, med bredde under 600 mm, med plettering, belegg eller overdrag: | Karbondioksid\n| 721210 | - Belagt eller overtrukket med tinn: | Karbondioksid\n| 72121010 | - - Blikkplater, ikke videre bearbeidet enn overflatebehandlet | Karbondioksid\n| 72121090 | - - Ellers | Karbondioksid\n| 72122000 | - - Elektrolytisk belagt eller overtrukket med sink | Karbondioksid\n| 72123000 | - Belagt eller overtrukket med sink på annen måte | Karbondioksid\n| 721240 | - Malt, lakkert eller plastbelagt: | Karbondioksid\n| 72124020 | - - Blikkplater, ikke videre bearbeidet enn lakkert; produkter, belagt eller overtrukket med kromoksider eller med krom og kromoksider, lakkert | Karbondioksid\n| 72124080 | - - Ellers | Karbondioksid\n| 721250 | - Belagt eller overtrukket på annen måte: | Karbondioksid\n| 72125020 | - - Belagt eller overtrukket med kromoksider eller med krom og kromoksider | Karbondioksid\n| 72125030 | - - Belagt eller overtrukket med krom eller nikkel | Karbondioksid\n| 72125040 | - - Belagt eller overtrukket med kopper | Karbondioksid\n| - - Belagt eller overtrukket med aluminium: | Karbondioksid\n| 72125061 | - - - Belagt eller overtrukket med aluminiumsink-legeringer | Karbondioksid\n| 72125069 | - - - Ellers | Karbondioksid\n| 72125090 | - - Andre | Karbondioksid\n| 72126000 | - - Plettert | Karbondioksid\n| 7213 | Stenger av jern eller ulegert stål, varmvalsede, i uregelmessig oppkveilede ringer eller ruller: | Karbondioksid\n| 72131000 | - Som inneholder fordypninger, rifler, riller eller liknende fremkommet under valseprosessen | Karbondioksid\n| 72132000 | - Andre, av automatstål | Karbondioksid\n| - Andre: | Karbondioksid\n| 721391 | - - Med sirkelrundt tverrsnitt som måler under 14 mm i diameter: | Karbondioksid\n| 72139110 | - - - Av det slag som brukes som betongforsterker | Karbondioksid\n| 72139120 | - - - Av det slag som brukes som dekk-kord | Karbondioksid\n| - - - Andre: | Karbondioksid\n| 72139141 | - - - - Som inneholder 0,06 vektprosent eller mindre karbon | Karbondioksid\n| 72139149 | - - - - Som inneholder mer enn 0,06 vektprosent, men mindre enn 0,25 vektprosent karbon | Karbondioksid\n| 72139170 | - - - - Som inneholder mer enn 0,25 vektprosent, men ikke mer enn 0,75 vektprosent karbon | Karbondioksid\n| 72139190 | - - - - Som inneholder mer enn 0,75 vektprosent karbon | Karbondioksid\n| 721399 | - - Ellers: | Karbondioksid\n| 72139910 | - - - Som inneholder mindre enn 0,25 vektprosent karbon | Karbondioksid\n| 72139990 | - - - Som inneholder 0,25 vektprosent eller mer karbon | Karbondioksid\n| 7214 | Andre stenger av jern eller ulegert stål, smidde, varmvalsede, varmtrukne eller varmstrengpressede, også de som er vridde etter valsingen, men ikke videre bearbeidde | Karbondioksid\n| 72141000 | - Smidde | Karbondioksid\n| 72142000 | - Som inneholder fordypninger, rifler, riller eller liknende fremkommet under valseprosessen, eller vridde etter valsingen | Karbondioksid\n| 72143000 | - Andre, av automatstål | Karbondioksid\n| - Andre: | Karbondioksid\n| 721491 | - - Med rektangulært tverrsnitt: | Karbondioksid\n| 72149110 | - - - Som inneholder mindre enn 0,25 vektprosent karbon | Karbondioksid\n| 72149190 | - - - Som inneholder minst 0,25 vektprosent karbon | Karbondioksid\n| 721499 | - - Ellers: | Karbondioksid\n| - - - Som inneholder mindre enn 0,25 vektprosent karbon: | Karbondioksid\n| 72149910 | - - - - Av det slag som brukes som betongforsterker | Karbondioksid\n| - - - - Andre, med et sirkelrundt tverrsnitt som måler i diameter: | Karbondioksid\n| 72149931 | - - - - - Minst 80 mm | Karbondioksid\n| 72149939 | - - - - - Mindre enn 80 mm | Karbondioksid\n| 72149950 | - - - - Ellers | Karbondioksid\n| - - - Som inneholder minst 0,25 vektprosent karbon: | Karbondioksid\n| - - - - Med et sirkelrundt tverrsnitt som måler i diameter: | Karbondioksid\n| 72149971 | - - - - - Minst 80 mm | Karbondioksid\n| 72149979 | - - - - Mindre enn 80 mm | Karbondioksid\n| 72149995 | - - - - Ellers | Karbondioksid\n| 7215 | Andre stenger av jern eller ulegert stål: | Karbondioksid\n| 72151000 | - Av automatstål, ikke videre bearbeidde enn kaldbearbeidde eller kalibrerte | Karbondioksid\n| 721550 | - Andre, ikke videre bearbeidde enn kaldbearbeidde eller kalibrerte: | Karbondioksid\n| - - Som inneholder mindre enn 0,25 vektprosent karbon: | Karbondioksid\n| 72155011 | - - - Med et rektangulært (unntatt kvadratisk) tverrsnitt | Karbondioksid\n| 72155019 | - - - Ellers | Karbondioksid\n| 72155080 | - - Som inneholder minst 0,25 vektprosent karbon | Karbondioksid\n| 72159000 | - Andre | Karbondioksid\n| 7216 | Profiler av jern eller ulegert stål: | Karbondioksid\n| 72161000 | - U-, I- eller H-profiler, ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede, med høyde under 80 mm | Karbondioksid\n| - L- eller T-profiler, ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede, med høyde under 80 mm: | Karbondioksid\n| 72162100 | - - L-profiler | Karbondioksid\n| 72162200 | - - T-profiler | Karbondioksid\n| - U-, I- eller H-profiler, ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede, med høyde minst 80 mm: | Karbondioksid\n| 721631 | - - U-profiler: | Karbondioksid\n| 72163110 | - - - Med høyde minst 80 mm, men ikke over 220 mm | Karbondioksid\n| 72163190 | - - - Med høyde over 220 mm | Karbondioksid\n| 721632 | - - I-profiler: | Karbondioksid\n| - - - Med høyde minst 80 mm, men ikke over 220 mm: | Karbondioksid\n| 72163211 | - - - - Med parallelle flenseflater | Karbondioksid\n| 72163219 | - - - - Ellers | Karbondioksid\n| - - - Med høyde over 220 mm: | Karbondioksid\n| 72163291 | - - - - Med parallelle flenseflater | Karbondioksid\n| 72163299 | - - - - Ellers | Karbondioksid\n| 721633 | - - H-profiler: | Karbondioksid\n| 72163310 | - - - Med høyde minst 80 mm, men ikke over 180 mm | Karbondioksid\n| 72163390 | - - - Med høyde over 180 mm | Karbondioksid\n| 721640 | - L- eller T-profiler, ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede, med høyde minst 80 mm: | Karbondioksid\n| 72164010 | - - L-profiler | Karbondioksid\n| 72164090 | - - T-profiler | Karbondioksid\n| 721650 | - Andre profiler, ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede: | Karbondioksid\n| 72165010 | - - Med et tverrsnitt som passer i et kvadrat hvis sidelengde er 80 mm | Karbondioksid\n| - - Andre: | Karbondioksid\n| 72165091 | - - - Flatt bulbjern eller bulbstål | Karbondioksid\n| 72165099 | - - - Ellers | Karbondioksid\n| - Profiler, ikke videre bearbeidde enn kaldbearbeidde eller kalibrerte: | Karbondioksid\n| 721661 | - - Fremstilt av flatvalsede produkter: | Karbondioksid\n| 72166110 | - - - C-, L-, U-, Z-, omega- eller åpne profiler | Karbondioksid\n| 72166190 | - - - Ellers | Karbondioksid\n| 72166900 | - - Andre | Karbondioksid\n| - Ellers: | Karbondioksid\n| 721691 | - - Kaldbearbeidde eller kalibrerte av flatvalsede produkter: | Karbondioksid\n| 72169110 | - - - Profilplater | Karbondioksid\n| 72169190 | - - - Ellers | Karbondioksid\n| 72169900 | - - Andre | Karbondioksid\n| 7217 | Tråd av jern eller ulegert stål | Karbondioksid\n| 721710 | - Ikke belagt eller overtrukket, også polert: | Karbondioksid\n| - - Som inneholder mindre enn 0,25 vektprosent karbon: | Karbondioksid\n| 72171010 | - - - Med et tverrsnitt mindre enn 0,8 mm | Karbondioksid\n| - - - Med et tverrsnitt på minst 0,8 mm: | Karbondioksid\n| 72171031 | - - - - Som inneholder fordypninger, rifler, riller eller liknende fremkommet under valseprosessen | Karbondioksid\n| 72171039 | - - - - Ellers | Karbondioksid\n| 72171050 | - - Som inneholder minst 0,25 men mindre enn 0,6 vektprosent karbon | Karbondioksid\n| 72171090 | - - Som inneholder minst 0,6 vektprosent karbon | Karbondioksid\n| 721720 | - Belagt eller overtrukket med sink: | Karbondioksid\n| - - Som inneholder mindre enn 0,25 vektprosent karbon: | Karbondioksid\n| 72172010 | - - - Med et tverrsnitt mindre enn 0,8 mm | Karbondioksid\n| 72172030 | - - - Med et tverrsnitt på minst 0,8 mm | Karbondioksid\n| 72172050 | - - Som inneholder minst 0,25 men mindre enn 0,6 vektprosent karbon | Karbondioksid\n| 72172090 | - - Som inneholder minst 0,6 vektprosent karbon | Karbondioksid\n| 721730 | - Belagt eller overtrukket med andre uedle metaller: | Karbondioksid\n| - - Som inneholder mindre enn 0,25 vektprosent karbon: | Karbondioksid\n| 72173041 | - - - Belagt eller overtrukket med kopper | Karbondioksid\n| 72173049 | - - - Ellers | Karbondioksid\n| 72173050 | - - Som inneholder minst 0,25 men mindre enn 0,6 vektprosent karbon | Karbondioksid\n| 72173090 | - - Som inneholder minst 0,6 vektprosent karbon | Karbondioksid\n| 721790 | - Andre: | Karbondioksid\n| 72179020 | - - Som inneholder mindre enn 0,25 vektprosent karbon | Karbondioksid\n| 72179050 | - - Som inneholder minst 0,25, men mindre enn 0,6 vektprosent karbon | Karbondioksid\n| 72179090 | - - som inneholder minst 0,6 vektprosent karbon | Karbondioksid\n| 7218 | Rustfritt stål i blokker (ingots) eller andre, ubearbeidde former; halvfabrikater av rustfritt stål: | Karbondioksid\n| 72181000 | - Blokker (ingots) og andre, ubearbeidde former | Karbondioksid\n| - Ellers: | Karbondioksid\n| 721891 | - - Med rektangulært (unntatt kvadratisk) tverrsnitt: | Karbondioksid\n| 72189110 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72189180 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| 721899 | - - Andre: | Karbondioksid\n| - - - Med kvadratisk tverrsnitt: | Karbondioksid\n| 72189911 | - - - Varmvalset eller fremstilt ved kontinuerlig støpning | Karbondioksid\n| 72189919 | - - - Smidde | Karbondioksid\n| - - - Ellers: | Karbondioksid\n| 72189920 | - - - - Varmvalset eller fremstilt ved kontinuerlig støpning | Karbondioksid\n| 72189980 | - - - - Smidde | Karbondioksid\n| 7219 | Flatvalsede produkter av rustfritt stål, med bredde minst 600 mm: | Karbondioksid\n| - Ikke videre bearbeidde enn varmvalsede, i ringer eller ruller: | Karbondioksid\n| 72191100 | - - Med tykkelse over 10 mm | Karbondioksid\n| 721912 | - - Med tykkelse minst 4,75 mm, men høyst 10 mm: | Karbondioksid\n| 72191210 | - - - som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72191290 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| 721913 | - - Med tykkelse minst 3 mm, men under 4,75 mm: | Karbondioksid\n| 72191310 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72191390 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| 721914 | - - Med tykkelse under 3 mm: | Karbondioksid\n| 72191410 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72191490 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| - Ikke videre bearbeidde enn varmvalsede, ikke i ringer eller ruller: | Karbondioksid\n| 721921 | - - Med tykkelse over 10 mm: | Karbondioksid\n| 72192110 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72192190 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| 721922 | - - Med tykkelse minst 4,75 mm, men høyst 10 mm: | Karbondioksid\n| 72192210 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72192290 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| 72192300 | - - Med tykkelse minst 3 mm, men under 4,75 mm | Karbondioksid\n| 72192400 | - - Med tykkelse under 3 mm | Karbondioksid\n| - Ikke videre bearbeidde enn kaldvalsede: | Karbondioksid\n| 72193100 | - - Med tykkelse minst 4,75 mm | Karbondioksid\n| 721932 | - - Med tykkelse minst 3 mm, men under 4,75 mm: | Karbondioksid\n| 72193210 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72193290 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| 721933 | - - Med tykkelse over 1 mm, men under 3 mm: | Karbondioksid\n| 72193310 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72193390 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| 721934 | - - Med tykkelse minst 0,5 mm, men høyst 1 mm: | Karbondioksid\n| 72193410 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72193490 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| 721935 | - - Med tykkelse under 0,5 mm: | Karbondioksid\n| 72193510 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72193590 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| 721990 | - - Ellers: | Karbondioksid\n| 72199020 | - - - Perforerte | Karbondioksid\n| 72199080 | - - - Ellers | Karbondioksid\n| 7220 | Flatvalsede produkter av rustfritt stål, med bredde under 600 mm: | Karbondioksid\n| - Ikke videre bearbeidde enn varmvalsede: | Karbondioksid\n| 72201100 | - - Med tykkelse minst 4,75 mm | Karbondioksid\n| 72201200 | - - Med tykkelse under 4,75 mm | Karbondioksid\n| 722020 | - Ikke videre bearbeidde enn kaldvalsede: | Karbondioksid\n| - - Med tykkelse minst 3 mm: | Karbondioksid\n| 72202021 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72202029 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| - - Med tykkelse over 0,35 mm, men under 3 mm: | Karbondioksid\n| 72202041 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72202049 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| - - Med tykkelse høyst 0,35 mm: | Karbondioksid\n| 72202081 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72202089 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| 722090 | - Ellers: | Karbondioksid\n| 72209020 | - - Perforerte | Karbondioksid\n| 72209080 | - - Ellers | Karbondioksid\n| 722100 | Stenger av rustfritt stål, varmvalsede, i uregelmessig oppkveilede ringer eller ruller: | Karbondioksid\n| 72210010 | - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72210090 | - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| 7222 | Andre stenger av rustfritt stål; profiler av rustfritt stål: | Karbondioksid\n| - Stenger ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede: | Karbondioksid\n| 722211 | - - Med sirkelrundt tverrsnitt: | Karbondioksid\n| - - - Med diameter minst 80 mm: | Karbondioksid\n| 72221111 | - - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72221119 | - - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| - - - Med diameter under 80 mm: | Karbondioksid\n| 72221181 | - - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72221189 | - - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| 722219 | - - Andre: | Karbondioksid\n| 72221910 | - - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72221990 | - - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| 722220 | - Stenger ikke videre bearbeidde enn kaldbearbeidde eller kalibrerte: | Karbondioksid\n| - - Med sirkelrundt tverrsnitt: | Karbondioksid\n| - - - Med diameter minst 80 mm: | Karbondioksid\n| 72222011 | - - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72222019 | - - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| - - - Med diameter minst 25 mm, men under 80 mm: | Karbondioksid\n| 72222021 | - - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72222029 | - - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| - - - Med diameter under 25 mm: | Karbondioksid\n| 72222031 | - - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72222039 | - - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| - - Andre: | Karbondioksid\n| 72222081 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72222089 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| 722230 | - Andre stenger: | Karbondioksid\n| - - Smidde: | Karbondioksid\n| 72223051 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid\n| 72223091 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid\n| 72223097 | - - Ellers | Karbondioksid\n| 722240 | - Profiler: | Karbondioksid\n| 72224010 | - - Ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede | Karbondioksid\n| 72224050 | - - Stenger ikke videre bearbeidde enn kaldbearbeidde eller kalibrerte | Karbondioksid\n| 72224090 | - - Ellers | Karbondioksid\n| 722300 | Tråd av rustfritt stål: | Karbondioksid\n| - Som inneholder minst 2,5 vektprosent nikkel: | Karbondioksid\n| 72230011 | - - Som inneholder minst 28 vektprosent, men ikke over 31 vektprosent nikkel, og som inneholder minst 20 vektprosent, men ikke over 22 vektprosent krom | Karbondioksid\n| 72230019 | - - Ellers | Karbondioksid\n| - Som inneholder mindre enn 2,5 vektprosent nikkel: | Karbondioksid\n| 72230091 | - - Som inneholder minst 13 vektprosent, men ikke over 25 vektprosent krom, og som inneholder minst 3,5 vektprosent, men ikke over 6 vektprosent aluminium | Karbondioksid\n| 72230099 | - - Ellers | Karbondioksid\n| 7224 | Annet legert stål i blokker (ingots) eller andre, ubearbeidde former; halvfabrikater av annet legert stål: | Karbondioksid\n| - Blokker (ingots) og andre ubearbeidde former: | Karbondioksid\n| 72241010 | - - Av verktøystål | Karbondioksid\n| 72241090 | - - Ellers | Karbondioksid\n| 722490 | - Ellers: | Karbondioksid\n| 72249002 | - - Av verktøystål | Karbondioksid\n| - - Andre: | Karbondioksid\n| - - - Med rektangulært (også kvadratisk) tverrsnitt: | Karbondioksid\n| - - - - Varmvalset eller fremstilt ved kontinuerlig støpning: | Karbondioksid\n| - - - - - Med bredde under to ganger tykkelsen: | Karbondioksid\n| 72249003 | - - - - - - Av hurtigstål | Karbondioksid\n| 72249005 | - - - - - - Som inneholder høyst 0,7 vektprosent karbon, minst 0,5 vektprosent men høyst 1,2 vektprosent mangan og minst 0,6 vektprosent men høyst 2,3 vektrprosent silikon; som inneholder 0,0008 vektprosent bor uten at noen annen bestanddel når opp til den minimumsmengde som er anført i note 1.f til dette kapittel | Karbondioksid\n| 72249007 | - - - - - - Ellers | Karbondioksid\n| 72249014 | - - - - - Ellers | Karbondioksid\n| 72249018 | - - - - Smidde | Karbondioksid\n| - - - Andre: | Karbondioksid\n| - - - - Varmvalset eller fremstilt ved kontinuerlig støpning: | Karbondioksid\n| 72249031 | - - - - - Som inneholder minst 0,9 vektprosent, men ikke mer enn 1,5 vektprosent karbon og minst 0,5 vektprosent, men ikke mer enn 2 vektprosent krom, også med innhold av molybden på høyst 0,5 vektprosent | Karbondioksid\n| 72249038 | - - - - - Ellers | Karbondioksid\n| 72249090 | - - - - Smidde | Karbondioksid\n| 7225 | Flatvalsede produkter av annet legert stål, med bredde minst 600 mm: | Karbondioksid\n| - Av silisium-elektrostål: | Karbondioksid\n| 72251100 | - - Kornorientert | Karbondioksid\n| - - Andre: | Karbondioksid\n| 72251910 | - - - Varmvalsede | Karbondioksid\n| 72251990 | - - - Kaldvalsede | Karbondioksid\n| 722530 | - Andre, ikke videre bearbeidde enn varmvalsede, i ringer eller ruller: | Karbondioksid\n| 72253010 | - - Av verktøystål | Karbondioksid\n| 72253030 | - - Av hurtigstål | Karbondioksid\n| 72253090 | - - Ellers | Karbondioksid\n| 722540 | - Andre, ikke videre bearbeidde enn varmvalsede, ikke i ringer eller ruller: | Karbondioksid\n| 72254012 | - - Av verktøystål | Karbondioksid\n| 72254015 | - - Av hurtigstål | Karbondioksid\n| - - Ellers: | Karbondioksid\n| 72254040 | - - - Med tykkelse over 10 mm | Karbondioksid\n| 72254060 | - - - Med tykkelse minst 4,75 mm, men høyst 10 mm | Karbondioksid\n| 72254090 | - - - Med tykkelse under 4,75 mm | Karbondioksid\n| 722550 | - Andre, ikke videre bearbeidde enn kaldvalsede: | Karbondioksid\n| 72255020 | - - Av hurtigstål | Karbondioksid\n| 72255080 | - - Ellers | Karbondioksid\n| - Ellers: | Karbondioksid\n| 72259100 | - - Elektrolytisk belagt eller overtrukket med sink | Karbondioksid\n| 72259200 | - - Belagt eller overtrukket med sink på annen måte | Karbondioksid\n| 72259900 | - - Andre | Karbondioksid\n| 7226 | Flatvalsede produkter av annet legert stål, med bredde under 600 mm: | Karbondioksid\n| - Av silisium-elektrostål: | Karbondioksid\n| 72261100 | - - Kornorientert | Karbondioksid\n| - - Andre: | Karbondioksid\n| 72261910 | - - - Ikke videre bearbeidde enn varmvalsede | Karbondioksid\n| 72261980 | - - - Ellers | Karbondioksid\n| 72262000 | - - Av hurtigstål | Karbondioksid\n| - Andre: | Karbondioksid\n| 722691 | - - Ikke videre bearbeidde enn varmvalsede: | Karbondioksid\n| 72269120 | - - - Av verktøystål | Karbondioksid\n| - - - Ellers: | Karbondioksid\n| 72269191 | - - - - Med tykkelse minst 4,75 mm | Karbondioksid\n| 72269199 | - - - - Med tykkelse under 4,75 mm | Karbondioksid\n| 72269200 | - - Ikke videre bearbeidde enn kaldvalsede | Karbondioksid\n| 722699 | - - Ellers: | Karbondioksid\n| 72269910 | - - - Elektrolytisk belagt eller overtrukket med sink | Karbondioksid\n| 72269930 | - - - Belagt eller overtrukket med sink på annen måte | Karbondioksid\n| 72269970 | - - - Ellers | Karbondioksid\n| 7227 | Stenger av annet legert stål, varmvalsede, i uregelmessig oppkveilede ringer eller ruller: | Karbondioksid\n| 72271000 | - Av hurtigstål | Karbondioksid\n| 72272000 | - Av silicomanganstål | Karbondioksid\n| - Ellers: | Karbondioksid\n| 72279010 | - - Som inneholder minst 0,0008 vektprosent bor, uten at noen annen bestanddel når opp til den minimumsmengde som er anført i note 1.f til dette kapittel. | Karbondioksid\n| 72279050 | - - Som inneholder minst 0,9 vektprosent men høyst 1,15 vektprosent karbon, minst 0,5 vektprosent men høyst 2 vektprosent krom, også med innhold av molybden på høyst 0,5 vektprosent | Karbondioksid\n| 72279095 | - - Ellers | Karbondioksid\n| 7228 | Andre stenger av annet legert stål; profiler av annet legert stål; hule borstenger av legert eller ulegert stål: | Karbondioksid\n| 722810 | - Stenger av hurtigstål: | Karbondioksid\n| 72281020 | - - Ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede; varmvalsede, varmtrukne eller strengpressede, kun pletterte | Karbondioksid\n| 72281050 | - - Smidde | Karbondioksid\n| 72281090 | - - Ellers | Karbondioksid\n| 722820 | - Stenger av silicomanganstål: | Karbondioksid\n| 72282010 | - - Med rektangulært (unntatt kvadratisk) tverrsnitt, varmvalset på fire sider | Karbondioksid\n| - - Ellers: | Karbondioksid\n| 72282091 | - - - Ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede; varmvalsede, varmtrukne eller strengpressede, kun pletterte | Karbondioksid\n| 72282099 | - - - Ellers | Karbondioksid\n| 722830 | - Andre stenger, ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede: | Karbondioksid\n| 72283020 | - - Av verktøystål | Karbondioksid\n| - - Som inneholder minst 0,9 vektprosent men høyst 1,15 vektprosent karbon, minst 0,5 vektprosent men høyst 2 vektprosent krom, også med innhold av molybden på høyst 0,5 vektprosent: | Karbondioksid\n| 72283041 | - - - Med sirkelrundt tverrsnitt på minst 80 mm | Karbondioksid\n| 72283049 | - - - Ellers | Karbondioksid\n| - - Ellers: | Karbondioksid\n| - - - Med sirkelrundt tverrsnitt, med diameter: | Karbondioksid\n| 72283061 | - - - - Minst 80 mm | Karbondioksid\n| 72283069 | - - - - Under 80 mm | Karbondioksid\n| 72283070 | - - - Med rektangulært (unntatt kvadratisk) tverrsnitt, varmvalset på fire sider | Karbondioksid\n| 72283089 | - - - Ellers | Karbondioksid\n| 722840 | - Andre stenger, ikke videre bearbeidde enn smidde: | Karbondioksid\n| 72284010 | - - Av verktøystål | Karbondioksid\n| 72284090 | - - Ellers | Karbondioksid\n| 722850 | - Andre stenger, ikke videre bearbeidde enn kaldbearbeidde eller kalibrerte: | Karbondioksid\n| 72285020 | - - Av verktøystål | Karbondioksid\n| 72285040 | - - Som inneholder minst 0,9 vektprosent men høyst 1,15 vektprosent karbon, minst 0,5 vektprosent men høyst 2 vektprosent krom, også med innhold av molybden på høyst 0,5 vektprosent | Karbondioksid\n| - - Ellers: | Karbondioksid\n| - - - Med sirkelrundt tverrsnitt, med diameter: | Karbondioksid\n| 72285061 | - - - - Minst 80 mm | Karbondioksid\n| 72285069 | - - - - Under 80 mm | Karbondioksid\n| 72285080 | - - - Ellers | Karbondioksid\n| 722860 | - Andre stenger: | Karbondioksid\n| 72286020 | - - Av verktøystål | Karbondioksid\n| 72286080 | - - Ellers | Karbondioksid\n| 722870 | - Profiler: | Karbondioksid\n| 72287010 | - - Ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede | Karbondioksid\n| 72287090 | - - Ellers | Karbondioksid\n| 72288000 | - Hule borstenger | Karbondioksid\n| 7229 | Tråd av annet legert stål: | Karbondioksid\n| 72292000 | - Av silicomanganstål | Karbondioksid\n| 722990 | - Ellers: | Karbondioksid\n| 72299020 | - - Av hurtigstål | Karbondioksid\n| 72299050 | - - Som inneholder minst 0,9 vektprosent men høyst 1,15 vektprosent karbon, minst 0,5 vektprosent men høyst 2 vektprosent krom, også med innhold av molybden på høyst 0,5 vektprosent | Karbondioksid\n| 72299090 | - - Ellers | Karbondioksid\n| 7301 | Spundveggjern av jern eller stål, også med hull eller sammensatte; sveisede profiler av jern eller stål: | Karbondioksid\n| 73011000 | - Spundveggjern | Karbondioksid\n| 73012000 | - Profiler | Karbondioksid\n| 7302 | Følgende skinnemateriell av jern eller stål, til jernbaner eller sporveger: skinner, motskinner og tannskinner, sporvekseltunger, sporkryss, sporvekselstag og andre deler til sporveksler, sviller, lasker, skinnestoler, stolkiler, underlagsplater, klemplater, traversjern og annet spesielt materiell til sammenføyning eller festing av skinner. | Karbondioksid\n| 730210 | - Skinner: | Karbondioksid\n| 73021010 | - - Strømskinner med ledere av annet metall enn jern | Karbondioksid\n| - - Andre: | Karbondioksid\n| - - - Nye: | Karbondioksid\n| - - - - Vignolskinner: | Karbondioksid\n| 73021022 | - - - - - Med vekt minst 36 kg per meter | Karbondioksid\n| 73021028 | - - - - - Med vekt under 36 kg per meter | Karbondioksid\n| 73021040 | - - - - Riflede skinner | Karbondioksid\n| 73021050 | - - - - Ellers | Karbondioksid\n| 73021090 | - - - Brukte | Karbondioksid\n| 73023000 | - Sporvekseltunger, sporkryss, sporvekselstag og andre deler til sporveksler | Karbondioksid\n| 73024000 | - Lasker og underlagsplater | Karbondioksid\n| 73029000 | - Ellers | Karbondioksid\n| 730300 | Rør og hule profiler, av støpejern: | Karbondioksid\n| 73030010 | - Trykkrør | Karbondioksid\n| 73030090 | - Andre | Karbondioksid\n| 7304 | Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål: | Karbondioksid\n| - Rør av det slag som brukes til olje- eller gassledninger («pipelines»): | Karbondioksid\n| 73041100 | - - Av rustfritt stål | Karbondioksid\n| 730419 | - - Andre: | Karbondioksid\n| 73041910 | - - - Med ytre diameter høyst 168,3 mm | Karbondioksid\n| 73041930 | - - - Med ytre diameter på over 168,3 mm, men høyst 406,4 mm | Karbondioksid\n| 73041990 | - - - Med ytre diameter over 406,4 mm | Karbondioksid\n| - Fôringsrør, produksjonsrør og borerør av det slag som brukes ved boring etter olje eller gass: | Karbondioksid\n| 73042200 | - - Borerør av rustfritt stål | Karbondioksid\n| 73042300 | - - Andre borerør | Karbondioksid\n| 73042400 | - - Andre, av rustfritt stål | Karbondioksid\n| 730429 | - - Andre: | Karbondioksid\n| 73042910 | - - - Med ytre diameter høyst 168,3 mm | Karbondioksid\n| 73042930 | - - - Med ytre diameter på over 168,3 mm, men høyst 406,4 mm | Karbondioksid\n| 73042990 | - - - Med ytre diameter over 406,4 mm | Karbondioksid\n| - Andre, med sirkelrundt tverrsnitt, av jern eller ulegert stål: | Karbondioksid\n| 730431 | - - Kaldtrukne eller kaldvalsede: | Karbondioksid\n| 73043120 | - - - Presisjonsrør | Karbondioksid\n| 73043180 | - - - Ellers | Karbondioksid\n| 730439 | - - Ellers: | Karbondioksid\n| 73043950 | - - - Gjengede rør eller rør som kan gjengeskjæres (gassrør) | Karbondioksid\n| - - - Andre, med ytre diameter: | Karbondioksid\n| 73043982 | - - - - Høyst 168,3 mm | Karbondioksid\n| 73043983 | - - - - Over 168,3 mm, men høyst 406,4 mm | Karbondioksid\n| 73043988 | - - - - Over 406,4 mm | Karbondioksid\n| - Andre, med sirkelrundt tverrsnitt, av rustfritt stål | Karbondioksid\n| 73044100 | - - Kaldtrukne eller kaldvalsede | Karbondioksid\n| 730449 | - - Ellers: | Karbondioksid\n| 73044983 | - - - Med ytre diameter høyst 168,3 mm | Karbondioksid\n| 73044985 | - - - Med ytre diameter på over 168,3 mm, men høyst 406,4 mm | Karbondioksid\n| 73044989 | - - - Med ytre diameter over 406,4 mm | Karbondioksid\n| - Andre, med sirkelrundt tverrsnitt, av annet legert stål: | Karbondioksid\n| 730451 | - - Kaldtrukne eller kaldvalsede: | Karbondioksid\n| 73045110 | - - - Rette rør med ensartet veggtykkelse, av legert stål som inneholder minst 0,9 vektprosent men høyst 1,15 vektprosent karbon, minst 0,5 vektprosent men høyst 2 vektprosent krom, også med innhold av molybden på høyst 0,5 vektprosent | Karbondioksid\n| - - - Ellers: | Karbondioksid\n| 73045181 | - - - - Presisjonsrør | Karbondioksid\n| 73045189 | - - - - Ellers | Karbondioksid\n| 730459 | - - Ellers: | Karbondioksid\n| 73045930 | - - - Rette rør med ensartet veggtykkelse, av legert stål som inneholder minst 0,9 vektprosent men høyst 1,15 vektprosent karbon, minst 0,5 vektprosent men høyst 2 vektprosent krom, også med innhold av molybden på høyst 0,5 vektprosent | Karbondioksid\n| - - - Ellers: | Karbondioksid\n| 73045982 | - - - Med ytre diameter høyst 168,3 mm | Karbondioksid\n| 73045983 | - - - Med ytre diameter på over 168,3 mm, men høyst 406,4 mm | Karbondioksid\n| 73045989 | - - - Med ytre diameter over 406,4 mm | Karbondioksid\n| 73049000 | - Andre | Karbondioksid\n| 7305 | Andre rør (f.eks. sveisede, naglede eller falsede) med sirkelrundt tverrsnitt og med ytre diameter over 406,4 mm, av jern eller stål: | Karbondioksid\n| - Rør av det slag som brukes til olje- eller gassledninger («pipelines»): | Karbondioksid\n| 73051100 | - - Sveisede på langs med pulverdekket lysbue | Karbondioksid\n| 73051200 | - - Andre, sveisede på langs | Karbondioksid\n| 73051900 | - - Ellers | Karbondioksid\n| 73052000 | - Fôringsrør av det slag som brukes ved boring etter olje eller gass | Karbondioksid\n| - Andre, sveisede: | Karbondioksid\n| 73053100 | - - Sveisede på langs | Karbondioksid\n| 73053900 | - - Ellers | Karbondioksid\n| 73059000 | - Ellers | Karbondioksid\n| 7306 | Andre rør og hule profiler (f.eks. med åpen søm, sveisede, naglede eller falsede), av jern eller stål: | Karbondioksid\n| - Rør av det slag som brukes til olje- eller gassledninger («pipelines»): | Karbondioksid\n| 73061100 | - - Sveisede, av rustfritt stål | Karbondioksid\n| 73061900 | - - Andre | Karbondioksid\n| - Fôringsrør av det slag som brukes ved boring etter olje eller gass: | Karbondioksid\n| 73062100 | - - Sveisede, av rustfritt stål | Karbondioksid\n| 73062900 | - Andre | Karbondioksid\n| 730630 | - Andre, sveisede, med sirkelrundt tverrsnitt, av jern eller ulegert stål: | Karbondioksid\n| - - Presisjonsrør: | Karbondioksid\n| 73063012 | - - - Kaldtrukne eller kaldvalsede | Karbondioksid\n| 73063018 | - - - Ellers | Karbondioksid\n| - - Ellers: | Karbondioksid\n| - - - Gjengede rør eller rør som kan gjengeskjæres (gassrør): | Karbondioksid\n| 73063041 | - - - - Belagt eller overtrukket med sink | Karbondioksid\n| 73063049 | - - - - Ellers | Karbondioksid\n| - - - Andre, med ytre diameter: | Karbondioksid\n| - - - - Høyst 168,3 mm: | Karbondioksid\n| 73063072 | - - - - - Belagt eller overtrukket med sink | Karbondioksid\n| 73063077 | - - - - - Ellers | Karbondioksid\n| 73063080 | - - - - Over 168,3 mm, men høyst 406,4 mm | Karbondioksid\n| 730640 | - Andre, sveisede, med sirkelrundt tverrsnitt, av rustfritt stål: | Karbondioksid\n| 73064020 | - - Kaldtrukne eller kaldvalsede | Karbondioksid\n| 73064080 | - - Ellers | Karbondioksid\n| 730650 | - Andre, sveisede, med sirkelrundt tverrsnitt, av annet legert stål: | Karbondioksid\n| - - Presisjonsrør: | Karbondioksid\n| 73065021 | - - - Kaldtrukne eller kaldvalsede | Karbondioksid\n| 73065029 | - - - Ellers | Karbondioksid\n| 73065080 | - - Ellers | Karbondioksid\n| - Andre, sveisede, med annet tverrsnitt enn sirkelrundt: | Karbondioksid\n| 730661 | - - Med kvadratisk eller rektangulært tverrsnitt: | Karbondioksid\n| 73066110 | - - - Av rustfritt stål | Karbondioksid\n| - - - Ellers: | Karbondioksid\n| 73066192 | - - - - Med veggtykkelse høyst 2 mm | Karbondioksid\n| 73066199 | - - - - Med veggtykkelse over 2 mm | Karbondioksid\n| 730669 | - - Med andre tverrsnitt enn sirkelrundt, kvadratisk eller rektangulært: | Karbondioksid\n| 73066910 | - - - Av rustfritt stål | Karbondioksid\n| 73066990 | - - - Ellers | Karbondioksid\n| 73069000 | - Andre | Karbondioksid\n| 7307 | Rørdeler (fittings) (f.eks. forbindelsesstykker, knær, muffer) av jern eller stål: | Karbondioksid\n| - Støpte rørdeler: | Karbondioksid\n| 730711 | - - Av støpejern, unntatt adusergods: | Karbondioksid\n| 73071110 | - - - Til bruk i trykkrør | Karbondioksid\n| 73071190 | - - - Ellers | Karbondioksid\n| 730719 | - - Andre: | Karbondioksid\n| 73071910 | - - - Av støpejern | Karbondioksid\n| 73071990 | - - - Ellers | Karbondioksid\n| - Andre, av rustfritt stål: | Karbondioksid\n| 73072100 | - - Flenser | Karbondioksid\n| 730722 | - - Gjengede knær, vinkelrør og muffer: | Karbondioksid\n| 73072210 | - - - Muffer | Karbondioksid\n| 73072290 | - - - Knær og vinkelrør | Karbondioksid\n| 730723 | - - Buttsveisede rørdeler: | Karbondioksid\n| 73072310 | - - - Knær og vinkelrør | Karbondioksid\n| 73072390 | - - - Ellers | Karbondioksid\n| 730729 | - - Ellers: | Karbondioksid\n| 73072910 | - - - Gjengede | Karbondioksid\n| 73072980 | - - - Ellers | Karbondioksid\n| - Andre: | Karbondioksid\n| 73079100 | - - Flenser | Karbondioksid\n| 730792 | - - Gjengede knær, vinkelrør og muffer: | Karbondioksid\n| 73079210 | - - - Muffer | Karbondioksid\n| 73079290 | - - - Knær og vinkelrør | Karbondioksid\n| 730793 | - - Buttsveisede rørdeler: | Karbondioksid\n| - - - Med største ytre diameter høyst 609,6 mm: | Karbondioksid\n| 73079311 | - - - - Knær og vinkelrør | Karbondioksid\n| 73079319 | - - - - Ellers | Karbondioksid\n| - - - Med største ytre diameter over 609,6 mm: | Karbondioksid\n| 73079391 | - - - - Knær og vinkelrør | Karbondioksid\n| 73079399 | - - - - Ellers | Karbondioksid\n| 730799 | - - Ellers: | Karbondioksid\n| 73079910 | - - - Gjengede | Karbondioksid\n| 73079980 | - - - Ellers | Karbondioksid\n| 7308 | Jern- og stålkonstruksjoner (unntatt prefabrikkerte bygninger som hører under posisjon 94.06) og deler dertil (f.eks. bruer og bruseksjoner, sluseporter, tårn, master, tak, taksperrer, dører og vinduer samt rammer og karmer dertil og dørterskler, skodder, rekkverk, søyler og pilarer), av jern eller stål; plater, stenger, profiler, rør og liknende av jern eller stål, bearbeidde til bruk i konstruksjoner: | Karbondioksid\n| 73081000 | - Bruer og bruseksjoner | Karbondioksid\n| 73082000 | - Tårn og master | Karbondioksid\n| 73083000 | - Dører, vinduer samt rammer og karmer dertil og dørterskler | Karbondioksid\n| 73084000 | - Utstyr for bygningsstillaser, forskaling og avstiving (også til bruk i gruver) | Karbondioksid\n| 730890 | - Andre: | Karbondioksid\n| - - Utelukkende eller hovedsakelig av plater: | Karbondioksid\n| 73089051 | - - - Dobbelplater med isolerende mellomlag | Karbondioksid\n| 73089053 | - - - Monopælfundamenter av stål til vindmøller og seksjoner derav | Karbondioksid\n| 73089058 | - - - Ellers | Karbondioksid\n| 73089098 | - - Ellers | Karbondioksid\n| 730900 | Tanker, kar og liknende beholdere, av jern eller stål, for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold over 300 liter, også fôret eller varmeisolert, men uten mekanisk eller termisk utstyr. | Karbondioksid\n| 73090010 | - For gasser (unntatt komprimerte eller flytende gasser) | Karbondioksid\n| | - For væsker: | Karbondioksid\n| 73090030 | - - Fôret eller varmeisolert | Karbondioksid\n| - - Andre, med kapasitet på: | Karbondioksid\n| 73090051 | - - - Over 100 000 liter | Karbondioksid\n| 73090059 | - - - Høyst 100 000 liter | Karbondioksid\n| 73090090 | - For faste stoffer | Karbondioksid\n| 7310 | Tanker, fat, tromler, spann, bokser, esker og liknende beholdere, av jern eller stål, for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold høyst 300 liter, også fôret eller varmeisolert, men uten mekanisk eller termisk utstyr. | Karbondioksid\n| 73101000 | - Med rominnhold minst 50 liter | Karbondioksid\n| - Med rominnhold under 50 liter: | Karbondioksid\n| 731021 | - - Bokser som skal lukkes ved lodding eller falsing: | Karbondioksid\n| 73102111 | - - - Av det slag som brukes for matvarer | Karbondioksid\n| 73102119 | - - - Av det slag som brukes for drikkevarer | Karbondioksid\n| - - - Andre: | Karbondioksid\n| 73102191 | - - - - Med en veggtykkelse under 0,5 mm | Karbondioksid\n| 73102199 | - - - - Med en veggtykkelse 0,5 mm eller mer | Karbondioksid\n| 731029 | - - Ellers: | Karbondioksid\n| 73102910 | - - - - Med en veggtykkelse under 0,5 mm | Karbondioksid\n| 73102990 | - - - - Med en veggtykkelse 0,5 mm eller mer | Karbondioksid\n| 7311 | Beholdere av jern eller stål for komprimerte eller flytende gasser: | Karbondioksid\n| 731100 | Beholdere av jern eller stål for komprimerte eller flytende gasser: | Karbondioksid\n| - Sømløse: | Karbondioksid\n| - - For et trykk på minst 165 bar, med rominnhold: | Karbondioksid\n| 73110011 | - - - Under 20 liter | Karbondioksid\n| 73110013 | - - - Minst 20 liter, men ikke over 50 liter | Karbondioksid\n| 73110019 | - - - Over 50 liter | Karbondioksid\n| 73110030 | - - Ellers | Karbondioksid\n| - Andre, med rominnhold: | Karbondioksid\n| 73110091 | - - Under 1000 liter | Karbondioksid\n| 73110099 | - - Minst 1000 liter | Karbondioksid\n| 7318 | Skruer, bolter, muttere, skinneskruer (franske treskruer), skruekroker, nagler, kiler, splittpinner, underlagsskiver (herunder sprengskiver) og liknende varer, av jern eller stål. | Karbondioksid\n| - Gjengede varer: | Karbondioksid\n| 73181100 | - - Skinneskruer (franske treskruer) | Karbondioksid\n| 731812 | - - Andre treskruer: | Karbondioksid\n| 73181210 | - - - Av rustfritt stål | Karbondioksid\n| 73181290 | - - - Ellers | Karbondioksid\n| 73181300 | - - Skruekroker og øyeskruer | Karbondioksid\n| 731814 | - - Selvgjengende skruer: | Karbondioksid\n| 73181410 | - - - Av rustfritt stål | Karbondioksid\n| - - - Andre: | Karbondioksid\n| 73181491 | - - - - Plateskruer | Karbondioksid\n| 73181499 | - - - - Andre | Karbondioksid\n| 731815 | - - Andre skruer og bolter, også med tilhørende muttere eller underlagsskiver | Karbondioksid\n| 73181520 | - - - For å feste skinnemateriell | Karbondioksid\n| - - - Andre: | Karbondioksid\n| - - - - Uten hode: | Karbondioksid\n| 73181535 | - - - - - Av rustfritt stål | Karbondioksid\n| - - - - - Andre: | Karbondioksid\n| 73181542 | - - - - - - Med strekkfasthet under 800 Mpa | Karbondioksid\n| 73181548 | - - - - - - Med strekkfasthet minst 800 Mpa | Karbondioksid\n| - - - - Med hode: | Karbondioksid\n| - - - - - Med spor eller kryss: | Karbondioksid\n| 73181552 | - - - - - - Av rustfritt stål | Karbondioksid\n| 73181558 | - - - - - - Ellers | Karbondioksid\n| - - - - - Med innvendig sekskantet hode: | Karbondioksid\n| 73181562 | - - - - - - Av rustfritt stål | Karbondioksid\n| 73181568 | - - - - - - Ellers | Karbondioksid\n| - - - - - Med sekskantet hode: | Karbondioksid\n| 73181575 | - - - - - - Av rustfritt stål | Karbondioksid\n| - - - - - - Andre: | Karbondioksid\n| 73181582 | - - - - - - - Med strekkfasthet under 800 Mpa | Karbondioksid\n| 73181588 | - - - - - - - Med strekkfasthet minst 800 Mpa | Karbondioksid\n| 73181595 | - - - - - Ellers | Karbondioksid\n| 731816 | - - Muttere: | Karbondioksid\n| - - - Av rustfritt stål: | Karbondioksid\n| 73181631 | - - - - Blindnaglemuttere | Karbondioksid\n| 73181639 | - - - - Andre | Karbondioksid\n| - - - Ellers: | Karbondioksid\n| 73181640 | - - - - Blindnaglemuttere | Karbondioksid\n| 73181660 | - - - - Selvlåsende muttere | Karbondioksid\n| - - - - Andre: | Karbondioksid\n| 73181692 | - - - - - Med indre diameter høyst 12 mm | Karbondioksid\n| 73181699 | - - - - - Med indre diameter over 12 mm | Karbondioksid\n| 73181900 | - - Andre | Karbondioksid\n| - Varer uten gjenger: | Karbondioksid\n| 73182100 | - - Sprengskiver og andre låseskiver | Karbondioksid\n| 73182200 | - - Andre underlagsskiver | Karbondioksid\n| 73182300 | - - Nagler | Karbondioksid\n| 73182400 | - - Kiler og splittpinner | Karbondioksid\n| 73182900 | - - Andre | Karbondioksid\n| 7326 | Andre varer av jern eller stål: | Karbondioksid\n| - Smidde eller utstansede, men ikke videre bearbeidde: | Karbondioksid\n| 73261100 | - - Malelegemer og liknende varer til bruk i møller | Karbondioksid\n| 732619 | - - Andre: | Karbondioksid\n| 73261910 | - - - Støpt i åpen form | Karbondioksid\n| 73261990 | - - - Ellers | Karbondioksid\n| 73262000 | - - Varer av jern- eller ståltråd | Karbondioksid\n| - Ellers: | Karbondioksid\n| 73269030 | - - Stiger og trappestiger | Karbondioksid\n| 73269040 | - - Lastepaller og lignende varer | Karbondioksid\n| 73269050 | - - Ruller for kabler, slanger, mv. | Karbondioksid\n| 73269060 | - - Ikke-mekaniske ventilatorer, takrenner, kroker og liknende varer for byggeindustrien | Karbondioksid\n| - - Andre varer av jern aller stål: | Karbondioksid\n| 73269092 | - - - Støpt i åpen form | Karbondioksid\n| 73269094 | - - - Senkesmidde | Karbondioksid\n| 73269096 | - - - Sintret | Karbondioksid\n| 73269098 | - - - Andre | Karbondioksid\nAluminium\n| Varekode | Varebeskrivelse | Klimagass\n| 7601 | Ubearbeidet aluminium: | Karbondioksid og perfluorkarboner\n| 760110 | - Ulegert aluminium: | Karbondioksid og perfluorkarboner\n| 76011010 | - - Plater | Karbondioksid og perfluorkarboner\n| 76011090 | - - Ellers | Karbondioksid og perfluorkarboner\n| - Aluminiumslegeringer: | Karbondioksid og perfluorkarboner\n| 76012030 | - - Plater | Karbondioksid og perfluorkarboner\n| 76012040 | - - Barrer («billets») | Karbondioksid og perfluorkarboner\n| 76012080 | - - Ellers | Karbondioksid og perfluorkarboner\n| 7603 | Pulver og flak av aluminium: | Karbondioksid og perfluorkarboner\n| 76031000 | - Pulver uten bladstruktur | Karbondioksid og perfluorkarboner\n| 76032000 | - Pulver med bladstruktur; flak | Karbondioksid og perfluorkarboner\n| 7604 | Stenger og profiler av aluminium: | Karbondioksid og perfluorkarboner\n| - Av ulegert aluminium: | Karbondioksid og perfluorkarboner\n| 76041010 | - - Stenger | Karbondioksid og perfluorkarboner\n| 76041090 | - - Profiler | Karbondioksid og perfluorkarboner\n| - Av aluminiumslegeringer: | Karbondioksid og perfluorkarboner\n| 76042100 | - - Hule profiler | Karbondioksid og perfluorkarboner\n| 760429 | - - Andre: | Karbondioksid og perfluorkarboner\n| 76042910 | - - - Stenger | Karbondioksid og perfluorkarboner\n| 76042990 | - - - Profiler | Karbondioksid og perfluorkarboner\n| 7605 | Tråd av aluminium | Karbondioksid og perfluorkarboner\n| - Av ulegert aluminium: | Karbondioksid og perfluorkarboner\n| 76051100 | - - Med største tverrmål over 7 mm | Karbondioksid og perfluorkarboner\n| 76051900 | - - Annen | Karbondioksid og perfluorkarboner\n| - Av aluminiumlegeringer: | Karbondioksid og perfluorkarboner\n| 76052100 | - - Med største tverrmål over 7 mm | Karbondioksid og perfluorkarboner\n| 76052900 | - - Annen | Karbondioksid og perfluorkarboner\n| 7606 | Plater og bånd av aluminium med tykkelse over 0,2 mm: | Karbondioksid og perfluorkarboner\n| - Kvadratiske eller rektangulære: | Karbondioksid og perfluorkarboner\n| 760611 | - - Av ulegert aluminium: | Karbondioksid og perfluorkarboner\n| 76061130 | - - - Aluminiumkomposittplater | Karbondioksid og perfluorkarboner\n| - - - Ellers: | Karbondioksid og perfluorkarboner\n| 76061150 | - - - - Malt, lakkert eller overtrukket med plast | Karbondioksid og perfluorkarboner\n| - - - Andre, av tykkelse: | Karbondioksid og perfluorkarboner\n| 76061191 | - - - - Under 3 mm | Karbondioksid og perfluorkarboner\n| 76061193 | - - - - Minst 3 mm, men under 6 mm | Karbondioksid og perfluorkarboner\n| 76061199 | - - - - Minst 6 mm | Karbondioksid og perfluorkarboner\n| - - Av aluminiumlegeringer: | Karbondioksid og perfluorkarboner\n| - - - Materiale til drikkeboksers hoveddel, ender (lokk) og ringer: | Karbondioksid og perfluorkarboner\n| 76061211 | - - - - Materiale til drikkeboksers hoveddel | Karbondioksid og perfluorkarboner\n| 76061219 | - - - - Materiale til drikkeboksers ender (lokk) og ringer | Karbondioksid og perfluorkarboner\n| 76061230 | - - - - Aluminiumkomposittplater | Karbondioksid og perfluorkarboner\n| - - - Ellers: | Karbondioksid og perfluorkarboner\n| 76061250 | - - - - Malt, lakkert eller overtrukket med plast | Karbondioksid og perfluorkarboner\n| - - - - Andre, av tykkelse: | Karbondioksid og perfluorkarboner\n| 76061292 | - - - - - Under 3 mm | Karbondioksid og perfluorkarboner\n| 76061293 | - - - - - Minst 3 mm, men under 6 mm | Karbondioksid og perfluorkarboner\n| 76061299 | - - - - - Minst 6 mm | Karbondioksid og perfluorkarboner\n| - Andre: | Karbondioksid og perfluorkarboner\n| 76069100 | - - Av ulegert aluminium | Karbondioksid og perfluorkarboner\n| 76069200 | - - Av aluminiumlegeringer | Karbondioksid og perfluorkarboner\n| 7607 | Folier av aluminium (også trykte eller med underlag av papir, papp, plast eller liknende materiale), med tykkelse høyst 0,2 mm (underlag ikke medregnet). | Karbondioksid og perfluorkarboner\n| - Uten underlag: | Karbondioksid og perfluorkarboner\n| 760711 | - - Valsede, men ikke videre bearbeidete: | Karbondioksid og perfluorkarboner\n| - - - Med tykkelse mindre enn 0,021 mm: | Karbondioksid og perfluorkarboner\n| 76071111 | - - - - I ruller med vekt høyst 10 kg | Karbondioksid og perfluorkarboner\n| 76071119 | - - - - Andre | Karbondioksid og perfluorkarboner\n| 76071190 | - - - Med tykkelse minst 0,021 mm, men høyst 0,2 mm | Karbondioksid og perfluorkarboner\n| 760719 | - - Andre: | Karbondioksid og perfluorkarboner\n| 76071910 | - - - Med tykkelse mindre enn 0,021 mm | Karbondioksid og perfluorkarboner\n| 76071990 | - - - Med tykkelse minst 0,021 mm, men høyst 0,2 mm | Karbondioksid og perfluorkarboner\n| 760720 | - Med underlag: | Karbondioksid og perfluorkarboner\n| 76072010 | - - Med tykkelse (unntatt ethvert underlag) mindre enn 0,021 mm | Karbondioksid og perfluorkarboner\n| - - Med tykkelse (unntatt ethvert underlag) minst 0,021 mm, men høyst 0,2 mm: | Karbondioksid og perfluorkarboner\n| 76072091 | - - - Aluminiumkomposittplater | Karbondioksid og perfluorkarboner\n| 76072099 | - - - Andre | Karbondioksid og perfluorkarboner\n| 7608 | Rør av aluminium | Karbondioksid og perfluorkarboner\n| 76081000 | - Av ulegert aluminium | Karbondioksid og perfluorkarboner\n| 760820 | - Av aluminiumslegeringer: | Karbondioksid og perfluorkarboner\n| 76082020 | - - Sveisede | Karbondioksid og perfluorkarboner\n| - - Andre: | Karbondioksid og perfluorkarboner\n| 76082081 | - - - Ikke videre bearbeidd enn strengpresset | Karbondioksid og perfluorkarboner\n| 76082089 | - - - Ellers | Karbondioksid og perfluorkarboner\n| 76090000 | Rørdeler (fittings) (f.eks. forbindelsesstykker, knær, muffer) av aluminium | Karbondioksid og perfluorkarboner\n| 7610 | Konstruksjoner av aluminium (unntatt prefabrikkerte bygninger som hører under posisjon 94.06) og deler dertil (f.eks. bruer, bruseksjoner, tårn, master, tak, taksperrer, dører og vinduer samt rammer og karmer dertil og dørterskler, rekkverk, søyler og pilarer); plater, stenger, profiler, rør og liknende av aluminium, bearbeidete til bruk i konstruksjoner. | Karbondioksid og perfluorkarboner\n| 76101000 | - Dører, vinduer samt rammer og karmer dertil og dørterskler | Karbondioksid og perfluorkarboner\n| 761090 | - Ellers: | Karbondioksid og perfluorkarboner\n| 76109010 | - - Bruer og bruseksjoner, tårn og master | Karbondioksid og perfluorkarboner\n| 76109090 | - - Ellers | Karbondioksid og perfluorkarboner\n| 76110000 | Tanker, kar og liknende beholdere, av aluminium, for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold over 300 liter, også fôret eller varmeisolert, men uten mekanisk eller termisk utstyr. | Karbondioksid og perfluorkarboner\n| 7612 | Tanker, fat, tromler, spann, bokser, esker og liknende beholdere, av aluminium (herunder rørformede beholdere og tuber), for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold høyst 300 liter, også fóret eller varmeisolert, men uten mekanisk eller termisk utstyr. | Karbondioksid og perfluorkarboner\n| 76121000 | - Tuber | Karbondioksid og perfluorkarboner\n| 761290 | - Andre: | Karbondioksid og perfluorkarboner\n| 76129020 | - - Beholdere av det slag som brukes til aerosoler | Karbondioksid og perfluorkarboner\n| 76129030 | - - Av folie med tykkelse høyst 2 mm | Karbondioksid og perfluorkarboner\n| 76129080 | - - Ellers | Karbondioksid og perfluorkarboner\n| 76130000 | Beholdere av aluminium for komprimerte eller flytende gasser | Karbondioksid og perfluorkarboner\n| 7614 | Tau, liner, kabler, flettede bånd og liknende varer, av aluminium, uten elektrisk isolasjon: | Karbondioksid og perfluorkarboner\n| 76141000 | - Med kjerne av stål | Karbondioksid og perfluorkarboner\n| 76149000 | - Ellers | Karbondioksid og perfluorkarboner\n| 7616 | Andre varer av aluminium: | Karbondioksid og perfluorkarboner\n| 76161000 | - Spiker, stifter, kramper (unntatt de hakestifter som hører under posisjon 83.05), skruer, bolter, muttere, skruekroker, nagler, kiler, splittpinner, underlagsskiver og liknende varer | Karbondioksid og perfluorkarboner\n| - Andre: | Karbondioksid og perfluorkarboner\n| 76169100 | - - Duk, gitter og netting, av aluminiumtråd | Karbondioksid og perfluorkarboner\n| 761699 | - - Ellers: | Karbondioksid og perfluorkarboner\n| 76169910 | - - - Støpte | Karbondioksid og perfluorkarboner\n| 76169990 | - - - Ellers | Karbondioksid og perfluorkarboner\nKjemikalier\n| Varekode | Varebeskrivelse | Klimagass\n| 2804 | Hydrogen, edelgasser og andre ikke-metaller: |\n| 28041000 | - Hydrogen | Karbondioksid"
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-2",
+   "navn": "vedlegg2",
+   "overskrift": "Vedlegg 2. Opprinnelsesregler",
+   "innhold": [
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-1",
+     "nummer": "Artikkel 1",
+     "tittel": "Definisjoner",
+     "ledd": [
+      "I dette vedlegg menes med\n1. «tollmyndigheter» tolladministrasjonene som er ansvarlige for å anvende tollovgivningen, og enhver annen myndighet som etter nasjonal rett er gitt myndighet til å anvende bestemte deler av tollovgivningen;\n2. «tolldeklarasjon» den handlingen hvorved en person, på foreskrevet måte og i foreskrevet form, tilkjennegir et ønske om å plassere varer under en gitt tollprosedyre, med angivelse, der det er relevant, av eventuelle særskilte ordninger som skal anvendes;\n3. «tollprosedyre» enhver av prosedyrene som varer kan plasseres under i samsvar med nasjonal rett;\n4. «person» en fysisk person, en juridisk person og enhver sammenslutning av personer som ikke er en juridisk person, men som etter nasjonal rett er anerkjent å ha rettslig handleevne;\n5. «deklarasjonspliktig» den som inngir en tolldeklarasjon i eget navn, eller den i hvis navn en slik deklarasjon inngis;\n6. «varer» både materialer og produkter;\n7. «forsendelse» produkter som enten er:\na. sendt samtidig fra én avsender til én mottaker, eller\nb. omfattet av ett enkelt transportdokument som dekker forsendelsen fra avsenderen til mottakeren, eller, dersom et slikt dokument ikke foreligger, av én enkelt faktura."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-2",
+     "nummer": "Artikkel 2",
+     "tittel": "Virkeområde",
+     "ledd": [
+      "Artikkel 3 fastsetter regler for ikke-preferensiell opprinnelse for varer omfattet av CBAM-forordningen."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-3",
+     "nummer": "Artikkel 3",
+     "tittel": "Varer med opprinnelse",
+     "ledd": [
+      "1. Varer som er fremstilt i sin helhet i ett enkelt land eller territorium, skal anses å ha sin opprinnelse i det landet eller territoriet.",
+      "2. Varer der produksjon involverer mer enn ett land eller territorium, skal anses å ha opprinnelse i det landet eller territoriet der de har gjennomgått sin siste vesentlige og økonomisk berettigede bearbeiding eller foredling, i et foretak som er utstyrt for dette formålet, og som resulterer i fremstilling av et nytt produkt eller utgjør et viktig produksjonstrinn."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-4",
+     "nummer": "Artikkel 4",
+     "tittel": "Bevis på opprinnelse",
+     "ledd": [
+      "Når en opprinnelse er angitt i tolldeklarasjonen i samsvar med dette vedlegget, kan tollmyndighetene kreve at den deklarasjonspliktige dokumenterer varenes opprinnelse."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-5",
+     "nummer": "Artikkel 5",
+     "tittel": "Varer som er fremstilt i sin helhet i ett enkelt land eller territorium",
+     "ledd": [
+      "1. Følgende varer skal anses som fremstilt i sin helhet i ett enkelt land eller territorium:\na. mineralske produkter utvunnet i vedkommende land eller territorium;\nb. vegetabilske produkter dyrket og høstet utelukkende der;\nc. levende dyr født og oppdrettet der;\nd. produkter fremstilt av levende dyr oppdrettet der;\ne. produkter fra jakt eller fiske der;\nf. produkter fra sjøfiske og andre produkter tatt opp av fartøy som er registrert i det aktuelle landet eller territoriet, og som fører dette landets eller territoriets flagg, fra havet utenfor ethvert lands territorialfarvann;\ng. varer fremstilt eller produsert om bord på fabrikkskip fra produktene nevnt i bokstav f med opprinnelse i vedkommende land eller territorium, forutsatt at disse fabrikkskipene er registrert i vedkommende land eller territorium og fører dets flagg;\nh. produkter tatt opp fra havbunnen eller havundergrunnen utenfor territorialfarvannet, forutsatt at vedkommende land eller territorium har enerett til å utnytte denne havbunnen eller havundergrunnen;\ni. avfalls- og skrapprodukter fra fremstillingsvirksomhet samt brukte artikler, dersom de er innsamlet der og bare egner seg til gjenvinning av råmaterialer;\nj. varer som er fremstilt der utelukkende av produkter spesifisert i bokstav a til i.",
+      "2. Elektrisk kraft produsert i eksklusive økonomiske soner i henhold til artikkel 56 i UNCLOS skal anses å være fremstilt i sin helhet i det aktuelle landet som har enerett over den sonen."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-6",
+     "nummer": "Artikkel 6",
+     "tittel": "Varer der produksjon involverer mer enn ett land eller territorium",
+     "ledd": [
+      "1. Varer oppført i tillegg 1 skal anses å ha gjennomgått sin siste vesentlige bearbeiding eller foredling, som resulterer i fremstilling av et nytt produkt eller utgjør et viktig produksjonstrinn, i det landet eller territoriet der reglene fastsatt i nevnte tillegg er oppfylt eller som identifiseres av disse reglene.",
+      "2. Tillegg 2 inneholder ikke-bindende veiledning for vurderingen av hvor varer som ikke omfattes av tillegg 1, har gjennomgått sin siste vesentlige og økonomisk berettigede bearbeiding eller foredling."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-7",
+     "nummer": "Artikkel 7",
+     "tittel": "Bearbeiding eller foredling som ikke er økonomisk berettiget",
+     "ledd": [
+      "Enhver bearbeiding eller foredling som utføres i et annet land eller territorium, skal anses for ikke å være økonomisk berettiget dersom det på grunnlag av tilgjengelige opplysninger er fastslått at formålet med behandlingen var å unngå anvendelsen av reglene nevnt i artikkel 2.",
+      "For varer som omfattes av tillegg 1 og 2, skal kapittelrestregler anvendes.",
+      "For varer som ikke omfattes av tillegg 1 og 2, og der den siste bearbeidingen eller foredlingen anses for ikke å være økonomisk berettiget, skal varene anses å ha gjennomgått sin siste vesentlige og økonomisk berettigede bearbeiding eller foredling, som resulterer i fremstilling av et nytt produkt eller utgjør et viktig produksjonstrinn, i det landet eller territoriet der hoveddelen av materialene har sin opprinnelse. Dersom det endelige produktet klassifiseres under kapitlene 1 til 29 eller 31 til 40 i Det harmoniserte system, skal hoveddelen av materialene fastsettes på grunnlag av materialenes vekt. Dersom det endelige produktet klassifiseres under kapitlene 30 eller 41 til 97 i Det harmoniserte system, skal hoveddelen av materialene fastsettes på grunnlag av materialenes verdi."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-8",
+     "nummer": "Artikkel 8",
+     "tittel": "Utilstrekkelig bearbeiding eller foredling",
+     "ledd": [
+      "Følgende skal ikke anses som vesentlig og økonomisk berettiget bearbeiding eller foredling med hensyn til fastsettelse av opprinnelse:\na. behandlinger for å sikre at produktene bevares i god stand under transport og lagring (ventilering, utspredning, tørking, fjerning av skadde deler og lignende behandlinger) eller behandlinger som letter forsendelse eller transport;\nb. enkle behandlinger som består av fjerning av støv, sikting eller utskilling, sortering, klassifisering, sammenstilling, vasking og oppdeling;\nc. utskifting av emballasje samt deling og sammenstilling av forsendelser, enkel fylling i flasker, bokser, flakonger, sekker, etuier, esker, festing på kort eller plater, og all annen enkel emballering;\nd. pakking av varer i sett eller samlinger eller tilrettelegging for salg;\ne. påføring av merker, etiketter eller andre lignende kjennemerker på produkter eller deres emballasje;\nf. enkel montering av deler av produkter til et komplett produkt;\ng. demontering eller endret bruk;\nh. en kombinasjon av to eller flere behandlinger angitt i bokstav a til g.",
+      "For varer som omfattes av tillegg 1 og 2, skal kapitlenes restregler for disse varene anvendes. For varer som ikke omfattes av tillegg 1 og 2, der den siste bearbeidingen eller foredlingen anses som en minimal behandling, skal det endelige produktets opprinnelse være det landet eller territoriet der hoveddelen av materialene har sin opprinnelse. Dersom det endelige produktet skal klassifiseres under kapitlene 1 til 29 eller 31 til 40 i Det harmoniserte system, skal hoveddelen av materialene fastsettes på grunnlag av materialenes vekt. Dersom det endelige produktet skal klassifiseres under kapitlene 30 eller 41 til 97 i Det harmoniserte system, skal hoveddelen av materialene fastsettes på grunnlag av materialenes verdi."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-9",
+     "nummer": "Artikkel 9",
+     "tittel": "Nøytrale elementer og emballasje",
+     "ledd": [
+      "1. Ved fastsettelsen av om varer har opprinnelse i et land eller territorium, skal det ikke tas hensyn til opprinnelsen til følgende elementer:\na. energi og drivstoff;\nb. anlegg og utstyr;\nc. maskiner og verktøy;\nd. materialer som verken inngår i varenes endelige sammensetning eller er ment å gjøre det.",
+      "2. Når emballasjematerialer og emballasjebeholdere, i henhold til alminnelig fortolkningsregel 5 i Det harmoniserte system, anses som en del av produktet for klassifiseringsformål, skal det ses bort fra dem ved fastsettelsen av opprinnelse, med mindre regelen i tillegg 1 for de aktuelle varene er basert på en verdiskapningsprosent."
+     ]
+    },
+    {
+     "type": "seksjon",
+     "id": "kapittel-2-kapittel-1",
+     "navn": null,
+     "overskrift": "Tillegg 1 til vedlegg 2. Bindende produktspesifikke regler",
+     "innhold": [
+      {
+       "type": "tekst",
+       "tekst": "Innledende merknader og liste over vesentlig bearbeiding eller foredling som gir ikke-preferensiell opprinnelsesstatus.\nINNLEDENDE MERKNADER\n1.\nDefinisjoner\n1.1.\nHenvisninger til «fremstilling», «produksjon» eller «bearbeiding» av varer omfatter enhver form for foredling, sammenstilling eller bearbeidingsoperasjon.\nMetoder for å fremstille varer omfatter produksjon, fremstilling, bearbeiding, gruvedrift, utvinning, innsamling og oppsamling.\nMetoder for å fremstille varer omfatter produksjon, fremstilling, bearbeiding, gruvedrift og utvinning.\n1.2.\n«Materiale» omfatter ingredienser, deler, komponenter, delmonteringer og varer som ble fysisk innarbeidet i en annen vare, eller som var gjenstand for en prosess i produksjonen av en annen vare.\nMed «opprinnelsesmateriale» menes et materiale hvis opprinnelsesland, som fastsatt etter disse reglene, er det samme landet som det landet materialet brukes i produksjonen.\nMed «ikke-opprinnelsesmateriale» menes et materiale hvis opprinnelsesland, som fastsatt etter disse reglene, ikke er det samme landet som det landet materialet brukes i produksjonen.\nMed «produkt» menes produktet som fremstilles, selv om det er ment for senere bruk i en annen fremstilling.\n1.3.\nNår uttrykket «land» brukes i dette tillegget skal det forstås slik at det refererer til «land eller territorium».\n2.\nAnvendelse av reglene i dette tillegget\n2.1.\nReglene i dette tillegget skal anvendes på varer på grunnlag av deres klassifisering i Det harmoniserte system, samt på ytterligere kriterier som kan være fastsatt i tillegg til posisjonene eller underposisjonene i Det harmoniserte system som er opprettet spesifikt for formålet med dette tillegget. En posisjon eller underposisjon i Det harmoniserte system som er ytterligere inndelt ved hjelp av slike kriterier, omtales i dette tillegget som «splittet posisjon» eller «splittet underposisjon». Med «Det harmoniserte system» eller «HS» menes varenomenklaturen fastsatt ved Den internasjonale konvensjonen om Det harmoniserte system for beskrivelse og koding av varer, som endret ved Tollsamarbeidsrådets anbefaling av 28. juni 2019 («HS 2022»).\nKlassifisering av varer i posisjoner og underposisjoner i Det harmoniserte system reguleres av de alminnelige fortolkningsreglene for Det harmoniserte system samt eventuelle tilhørende avsnitts-, kapittel- og underposisjonsnoter til dette systemet. For å identifisere en korrekt splittet posisjon eller underposisjon for bestemte varer i dette tillegget, skal de alminnelige fortolkningsreglene for Det harmoniserte system og eventuelle tilhørende avsnitts-, kapittel- og underposisjonsnoter til dette systemet anvendes mutatis mutandis, med mindre noe annet er angitt i dette tillegget.\n2.2.\nHenvisning til en endring i klassifisering i primærreglene fastsatt nedenfor, får bare anvendelse på ikke-opprinnelsesmaterialer.\n2.3.\nMaterialer som har oppnådd opprinnelsesstatus i et land, anses som opprinnelsesmaterialer fra dette landet ved fastsettelsen av opprinnelsen til en vare som inneholder slike materialer, eller til en vare som er fremstilt av slike materialer ved ytterligere bearbeiding eller foredling i det landet.\n2.4.\nNår det ikke er kommersielt praktisk å holde separate lagre av utskiftbare materialer eller varer med opprinnelse i forskjellige land, kan opprinnelseslandet for sammenblandede materialer eller varer som er utskiftbare, tildeles på grunnlag av en lagerstyringsmetode som er anerkjent i det landet der materialene eller varene ble sammenblandet.\n2.5.\nVed anvendelsen av primærregler basert på endring i klassifisering skal det, med mindre annet er angitt i et bestemt kapittel, ses bort fra ikke-opprinnelsesmaterialer som ikke oppfyller primærregelen, forutsatt at den samlede verdien av slike materialer ikke overstiger 10 % av varens pris fra fabrikk.\n2.6.\nPrimærregler som er fastsatt på kapittelnivå (kapitlets primærregler), har samme verdi som primærregler fastsatt på inndelingsnivå og kan anvendes alternativt.\n3.\nOrdliste\nPrimærreglene på inndelingsnivå, når de er basert på en endring i klassifisering, kan uttrykkes ved hjelp av følgende forkortelser.\nCC: endring til det aktuelle kapittelet fra ethvert annet kapittel\nCTH: endring til den aktuelle posisjonen fra enhver annen posisjon\nCTSH: endring til den aktuelle underposisjonen fra enhver annen underposisjon eller fra enhver annen posisjon\nCTHS: endring til den aktuelle splittede posisjonen fra enhver annen splitt av denne posisjonen eller fra enhver annen posisjon\nCTSHS: endring til den aktuelle splittede underposisjonen fra enhver annen splitt av denne underposisjonen eller fra enhver annen underposisjon eller posisjon"
+      },
+      {
+       "type": "seksjon",
+       "id": "kapittel-2-kapittel-1-kapittel-1",
+       "navn": null,
+       "overskrift": "CBAM: Jern og stål",
+       "innhold": [
+        {
+         "type": "seksjon",
+         "id": "kapittel-2-kapittel-1-kapittel-1-kapittel-1",
+         "navn": "kap72",
+         "overskrift": "Kapittel 72\nJern og stål",
+         "innhold": [
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-1-kapittel-1-kapittel-1-kapittel-1",
+           "navn": null,
+           "overskrift": "Definisjon",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "I dette kapittelet menes med uttrykkene «kaldvalset (kaldredusert)» og «kaldformet» en kaldreduksjon som resulterer i endringer i arbeidsstykkets krystallinske struktur. Uttrykkene omfatter ikke svært lette kaldvalsings- og kaldformingsprosesser («skin pass» eller «pinch pass») som bare virker på materialets overflate og ikke fører til endring i dets krystallinske struktur."
+            }
+           ]
+          },
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-1-kapittel-1-kapittel-1-kapittel-2",
+           "navn": null,
+           "overskrift": "Kapittelnote",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "I dette kapittelet skal en endring av klassifisering som bare skyldes tilskjæring, ikke anses å gi opprinnelsesstatus."
+            }
+           ]
+          },
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-1-kapittel-1-kapittel-1-kapittel-3",
+           "navn": null,
+           "overskrift": "Kapittelrestregel:",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "Dersom opprinnelseslandet ikke kan fastsettes ved anvendelse av primærreglene, skal opprinnelseslandet for varene være det landet der hoveddelen av materialene har sin opprinnelse, fastsatt på grunnlag av materialenes verdi.\n| Kode | Beskrivelse | HS 2022-kode | Beskrivelse av varer | Primærregler\n| 72 | Jern og stål\nUnntatt:\n7202 2 – Ferrosilisium\n7202 30 00 – Ferrosilicomangan\n7202 50 00 – Ferrosilicokrom\n7202 70 00 – Ferromolybden\n7202 80 00 – Ferrowolfram og ferrosilicowolfram\n7202 91 00 – Ferrotitan og ferrosilicotitan\n7202 92 00 – Ferrovanadium\n7202 93 00 – Ferroniob\n7202 99 – ellers:\n7202 99 10 – Ferrofosfor\n7202 99 30 – Ferrosilicomagnesium\n| 72.01 | Råjern og speiljern i blokker eller andre ubearbeidede former. | CTH\n| 72.02 | Ferrolegeringer. | CTH\n| 72.03 | Jern- og stålprodukter fremstilt ved direkte reduksjon av jernmalm og andre jern- og stålsvamper, i klumper, pelleter eller liknende former; jern med en renhet av minst 99,94 vektprosent, i klumper, pelleter eller liknende former. | CTH\n| 72.05 | Granulater og pulver av råjern, speiljern, jern eller stål. | Som angitt for underposisjoner\n| 7205.10 | – Granulater | CTH\n| – Pulver: | |\n| 7205.21 | -- Av legert stål | Som angitt for splittede underposisjoner\n| ex7205.21(a) | --- Blandede pulver av legert stål | CTSH eller CTSHS, forutsatt omsmelting eller forstøvning av den støpte legeringen\n| ex7205.21(b) | --- Ublandede pulver av legert stål | CTSH\n| 7205.29 | -- Ellers | Som angitt for splittede underposisjoner\n| ex7205.29(a)\n| --- Andre blandede pulver\n| CTSH eller CTSHS, forutsatt omsmelting eller forstøvning av den støpte legeringen\n| ex7205.29(b) | --- Andre ublandede pulver | CTSH\n| 72.06 | Jern og ulegert stål i blokker (ingots) eller andre ubearbeidde former (unntatt jern som hører under posisjon 72.03). | CTH\n| 72.07 | Halvfabrikater av jern eller ulegert stål. | CTH, unntatt fra posisjon 72.06\n| 72.08 | Flatvalsede produkter av jern eller ulegert stål, med bredde minst 600 mm, varmvalsede, uten plettering, belegg eller overdrag. | CTH\n| 72.09 | Flatvalsede produkter av jern eller ulegert stål, med bredde minst 600 mm, kaldvalsede, uten plettering, belegg eller overdrag. | CTH\n| 72.10 | Flatvalsede produkter av jern eller ulegert stål, med bredde minst 600 mm, med plettering belegg eller overdrag. | Som angitt for splittede posisjoner\n| ex72.10(a) | – Plettert | CTHS\n| ex72.10(b) | – Belagt eller overtrukket med tinn, og trykt eller lakkert | CTH\n| ex72.10(c) | – Belagt eller overtrukket med sink, og korrugert | CTH\n| ex72.10(d) | – Andre | CTH\n| 72.11 | Flatvalsede produkter av jern eller ulegert stål, med bredde under 600 mm, uten plettering, belegg eller overdrag. | Som angitt for splittede posisjoner\n| ex72.11(a) | – Varmvalset | CTH, unntatt fra posisjon 72.08\n| ex72.11(b) | – Kaldvalset (kaldredusert) | CTHS, unntatt fra posisjon 72.09\n| 72.12 | Flatvalsede produkter av jern eller ulegert stål, med bredde under 600 mm, med plettering, belegg eller overdrag. | Som angitt for splittede posisjoner\n| ex72.12(a) | – Plettert | CTHS, unntatt fra posisjon 72.10\n| ex72.12(b) | – Andre | CTH, unntatt fra posisjon 72.10\n| 72.13 | Stenger av jern eller ulegert stål, varmvalsede, i uregelmessig oppkveilede ringer eller ruller. | CTH, unntatt fra posisjon 72.14\n| 72.14 | Andre stenger av jern eller ulegert stål, smidde, varmvalsede, varmtrukne eller varmstrengpressede, også de som er vridde etter valsingen, men ikke videre bearbeidde. | CTH, unntatt fra posisjon 72.13\n| 72.15 | Andre stenger av jern eller ulegert stål. | CTH\n| 72.16 | Profiler av jern eller ulegert stål. | Som angitt for splittede posisjoner\n| ex72.16(a) | – Ikke videre bearbeidet enn varmvalset | CTH, unntatt fra posisjon 72.08, 72.09, 72.10, 72.11 eller 72.12, og unntatt fra posisjon 72.13, 72.14 eller 72.15 når denne endringen skyldes tilskjæring eller bøying.\n| ex72.16(b) | – Ikke videre bearbeidet enn kaldvalset | CTH, unntatt fra posisjon 72.09 eller splittet posisjon ex72.11(b), og unntatt fra posisjon 72.15 når denne endringen skyldes tilskjæring eller bøying.\n| ex72.16(c) | – Plettert | CTHS\n| ex72.16(d) | – Andre | CTH, unntatt fra posisjon 72.08 til 72.15\n| 72.17 | Tråd av jern eller ulegert stål. | CTH, unntatt fra posisjon 72.13 til 72.15; eller endring fra posisjon 72.13 til 72.15, forutsatt at materialet er kaldbearbeidet.\n| 72.18 | Rustfritt stål i blokker (ingots) eller andre ubearbeidde former; halvfabrikater av rustfritt stål. | CTH\n| 72.19 | Flatvalsede produkter av rustfritt stål, med bredde på minst 600 mm. | Som angitt for splittede posisjoner\n| ex72.19(a) | – Ikke videre bearbeidet enn varmvalset | CTH\n| ex72.19(b) | – Ikke videre bearbeidet enn kaldvalset | CTHS\n| ex72.19(c) | – Plettert | CTHS\n| ex72.19(d) | – Andre | CTHS\n| 72.20 | Flatvalsede produkter av rustfritt stål, med bredde under 600 mm. | Som angitt for splittede posisjoner\n| ex72.20(a) | – Ikke videre bearbeidet enn varmvalset | CTH, unntatt fra 72.19\n| ex72.20(b) | – Ikke videre bearbeidet enn kaldvalset | CTHS\n| ex72.20(c) | – Plettert | CTHS\n| ex72.20(d) | – Andre | CTHS\n| 72.21 | Stenger av rustfritt stål, varmvalsede, i uregelmessig oppkveilede ringer eller ruller. | CTH, unntatt fra posisjon 72.22\n| 72.22 | Andre stenger av rustfritt stål; profiler av rustfritt stål. | Som angitt for splittede posisjoner\n| ex72.22(a) | – Stenger, ikke videre bearbeidet enn varmvalset | CTH, unntatt fra posisjon 72.21\n| ex72.22(b) | – Profiler, ikke videre bearbeidet enn varmvalset | CTH, unntatt fra posisjon 72.19 eller 72.20 og unntatt fra posisjon 72.21 eller splittet posisjon ex72.22(a) når denne endringen skyldes tilskjæring eller bøying.\n| ex72.22(c) | – Stenger og profiler, ikke videre bearbeidet enn kaldvalset | CTH, unntatt fra splittet posisjon ex72.19(b) eller ex72.20(b); eller CTHS fra splittet posisjon ex72.22(a)\n| ex72.22(d) | – Stenger og profiler, plettert | CTHS\n| ex72.22(e) | – Andre stenger | CTH, unntatt fra posisjon 72.21\n| ex72.22(f) | – Andre profiler | CTHS\n| 72.23 | Tråd av rustfritt stål. | CTH, unntatt fra posisjon 72.21 til 72.22; eller endring fra posisjon 72.21 til 72.22, forutsatt at materialet er kaldbearbeidet.\n| 72.24 | Annet legert stål i blokker (ingots) eller andre ubearbeidde former; halvfabrikater av annet legert stål. | CTH\n| 72.25\n| Flatvalsede produkter av annet legert stål, med bredde minst 600 mm. | Som angitt for splittede posisjoner\n| ex72.25(a) | – Ikke videre bearbeidet enn varmvalset | CTH\n| ex72.25(b) | – Ikke videre bearbeidet enn kaldvalset | CTHS\n| ex72.25(c) | – Plettert | CTHS\n| ex72.25(d) | – Andre | CTH\n| 72.26\n| Flatvalsede produkter av annet legert stål, med bredde under 600 mm. | Som angitt for splittede posisjoner\n| ex72.26(a) | – Ikke videre bearbeidet enn varmvalset | CTH, unntatt fra posisjon 72.25\n| ex72.26(b) | – Ikke videre bearbeidet enn kaldvalset | CTHS, unntatt fra kaldvalsede produkter under posisjon 72.25\n| ex72.26(c) | – Plettert | CTHS\n| ex72.26(d) | – Andre | CTHS, unntatt fra samme underposisjon\n| 72.27 | Stenger av annet legert stål, varmvalsede, i uregelmessig oppkveilede ringer eller ruller. | CTH, unntatt fra posisjon 72.28\n| 72.28 | Andre stenger av annet legert stål; profiler av annet legert stål; hule borstenger av legert eller ulegert stål. | Som angitt for splittede posisjoner\n| ex72.28(a) | – Stenger, ikke videre bearbeidet enn varmvalset | CTH, unntatt fra posisjon 72.27\n| ex72.28(b) | – Profiler, ikke videre bearbeidet enn varmvalset | CTH, unntatt fra posisjon 72.25 eller 72.26, og unntatt fra posisjon 72.27 eller splittet posisjon ex 72.28(a) når denne endringen skyldes tilskjæring eller bøying.\n| ex72.28(c) | – Stenger og profiler, ikke videre bearbeidet enn kaldvalset | CTH, unntatt fra splittet posisjon ex72.25(b) eller ex72.26(b), eller CTHS fra splittet posisjon ex 72.28(a)\n| ex72.28(d) | – Stenger og profiler, plettert | CTHS\n| ex72.28(e) | – Andre stenger | CTHS\n| ex72.28(f) | – Andre profiler | CTHS\n| 72.29 | Tråd av annet legert stål. | CTH, unntatt fra posisjon 72.27 til 72.28; eller endring fra posisjon 72.27 til 72.28, forutsatt at materialet er kaldformet."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "seksjon",
+         "id": "kapittel-2-kapittel-1-kapittel-1-kapittel-2",
+         "navn": "kap73",
+         "overskrift": "Kapittel 73\nVarer av jern eller stål",
+         "innhold": [
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-1-kapittel-1-kapittel-2-kapittel-1",
+           "navn": null,
+           "overskrift": "Kapittelnote",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "For posisjon 73.18 skal ren sammenføyning av bestanddeler uten formsliping, varmebehandling og overflatebehandling ikke anses å gi opprinnelsesstatus."
+            }
+           ]
+          },
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-1-kapittel-1-kapittel-2-kapittel-2",
+           "navn": null,
+           "overskrift": "Kapittelrestregel:",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "Dersom opprinnelseslandet ikke kan fastsettes ved anvendelse av primærreglene, skal opprinnelseslandet for varene være det landet der hoveddelen av materialene har sin opprinnelse, fastsatt på grunnlag av materialenes verdi.\n| Kode | Beskrivelse | HS 2022-kode | Beskrivelse av varer | Primærregler\n| 7301 | Spundveggjern av jern eller stål, også med hull eller sammensatte; sveisede profiler av jern eller stål | 73.01 | Spundveggjern av jern eller stål, også med hull eller sammensatte; sveisede profiler av jern eller stål. | CTH\n| 7302 | Følgende skinnemateriell av jern eller stål, til jernbaner eller sporveger: skinner, motskinner og tannskinner, sporvekseltunger, sporkryss, sporvekselstag og andre deler til sporveksler, sviller, lasker, skinnestoler, stolkiler, underlagsplater, klemplater, traversjern og annet spesielt materiell til sammenføyning eller festing av skinner | 73.02 | Følgende skinnemateriell av jern eller stål, til jernbaner eller sporveger: skinner, motskinner og tannskinner, sporvekseltunger, sporkryss, sporvekselstag og andre deler til sporveksler, sviller, lasker, skinnestoler, stolkiler, underlagsplater, klemplater, traversjern og annet spesielt materiell til sammenføyning eller festing av skinner. | CTH\n| 7303 00 | Rør og hule profiler, av støpejern | 73.03 | Rør og hule profiler, av støpejern. | CTH\n| 7304 | Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål | 73.04 | Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål. | Som angitt for underposisjoner\n| | – Rør av det slag som brukes til olje- eller gassledninger («pipelines»): |\n| 7304.11 | -- Av rustfritt stål | CTH\n| 7304.19 | -- Andre | CTH\n| | – Fôringsrør, produksjonsrør og borerør av det slag som brukes ved boring etter olje eller gass |\n| 7304.22 | -- Borerør av rustfritt stål | CTH\n| 7304.23 | -- Andre borerør | CTH\n| 7304.24 | -- Andre, av rustfritt stål | CTH\n| 7304.29 | -- Andre | CTH\n| | – Andre, med sirkelrundt tverrsnitt, av jern eller ulegert stål: |\n| 7304 31 | -- Kaldtrukne eller kaldvalsede | CTH; eller endring fra hule profiler i underposisjon 7304 39\n| 7304.39 | -- Andre | CTH\n| | – Andre, med sirkelrundt tverrsnitt, av rustfritt stål: |\n| 7304.41 | -- Kaldtrukne eller kaldvalsede |\n| 7304.49 | -- Ellers | CTH\n| | – Andre, med sirkelrundt tverrsnitt, av annet legert stål: |\n| 7304.51 | -- Kaldtrukne eller kaldvalsede | CTH; eller endring fra hule profiler i underposisjon 7304 59\n| 7304.59 | -- Ellers | CTH\n| 7304.90 | – Andre | CTH\n| 7305 | Andre rør (f.eks. sveisede, naglede eller falsede) med sirkelrundt tverrsnitt og med ytre diameter over 406,4 mm, av jern eller stål | 73.05 | Andre rør (f.eks. sveisede, naglede eller falsede) med sirkelrundt tverrsnitt og med ytre diameter over 406,4 mm, av jern eller stål. | CTH\n| 7306 | Andre rør og hule profiler (f.eks. med åpen søm, sveisede, naglede eller falsede), av jern eller stål | 73.06 | Andre rør og hule profiler (f.eks. med åpen søm, sveisede, naglede eller falsede), av jern eller stål. | CTH\n| 7307 | Rørdeler (fittings) (f.eks. forbindelsesstykker, knær, muffer) av jern eller stål | 73.07 | Rørdeler (fittings) (f.eks. forbindelsesstykker, knær, muffer) av jern eller stål. | CTH\n| 7308 | Jern og stålkonstruksjoner (unntatt prefabrikkerte bygninger som hører under posisjon 94.06) og deler dertil (f.eks. bruer og bruseksjoner, sluseporter, tårn, master, tak, taksperrer, dører og vinduer samt rammer og karmer dertil og dørterskler, skodder, rekkverk, søyler og pilarer), av jern eller stål; plater, stenger, profiler, rør og liknende av jern eller stål, bearbeidde til bruk i konstruksjoner | 73.08 | Jern- og stålkonstruksjoner (unntatt prefabrikkerte bygninger som hører under posisjon 94.06) og deler dertil (f.eks. bruer og bruseksjoner, sluseporter, tårn, master, tak, taksperrer, dører og vinduer samt rammer og karmer dertil og dørterskler, skodder, rekkverk, søyler og pilarer), av jern eller stål; plater, stenger, profiler, rør og liknende av jern eller stål, bearbeidde til bruk i konstruksjoner. | Som angitt for splittede posisjoner\n| ex73.08(a) | – Konstruksjoner | CTHS\n| ex73.08(b) | – Deler til konstruksjoner | CTH\n| ex73.08(c) | – Andre | CTH, unntatt fra posisjon 72.08 til 72.16, 73.01, 73.04 til 73.06\n| 7309 00 | Tanker, kar og liknende beholdere, av jern eller stål, for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold over 300 liter, også fôret eller varmeisolert, men uten mekanisk eller termisk utstyr | 7309.00 | Tanker, kar og liknende beholdere, av jern eller stål, for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold over 300 liter, også fôret eller varmeisolert, men uten mekanisk eller termisk utstyr. | CTH\n| 7310 | Tanker, fat, tromler, spann, bokser, esker og liknende beholdere, av jern eller stål, for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold høyst 300 liter, også fôret eller varmeisolert, men uten mekanisk eller termisk utstyr | 73.10 | Tanker, fat, tromler, spann, bokser, esker og liknende beholdere, av jern eller stål, for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold høyst 300 liter, også fôret eller varmeisolert, men uten mekanisk eller termisk utstyr. | CTH\n| 7311 00 | Beholdere av jern eller stål for komprimerte eller flytende gasser | 73.11 | Beholdere av jern eller stål for komprimerte eller flytende gasser. | CTH\n| 7318 | Skruer, bolter, muttere, skinneskruer (franske treskruer), skruekroker, nagler, kiler, splittpinner, underlagsskiver (herunder sprengskiver) og liknende varer, av jern eller stål | 73.18 | Skruer, bolter, muttere, skinneskruer (franske treskruer), skruekroker, nagler, kiler, splittpinner, underlagsskiver (herunder sprengskiver) og liknende varer, av jern eller stål. | CTH\n| 7326 | Andre varer av jern eller stål | 73.26 | Andre varer av jern eller stål. | CTH"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "seksjon",
+     "id": "kapittel-2-kapittel-2",
+     "navn": null,
+     "overskrift": "Tillegg 2 til vedlegg 2. Ikke-bindende produktspesifikke regler",
+     "innhold": [
+      {
+       "type": "tekst",
+       "tekst": "Dette tillegget inneholder ikke-bindende veiledning for vurderingen av hvor varer som ikke omfattes av tillegg 1, har gjennomgått sin siste vesentlige og økonomisk berettigede bearbeiding eller foredling."
+      },
+      {
+       "type": "seksjon",
+       "id": "kapittel-2-kapittel-2-kapittel-1",
+       "navn": null,
+       "overskrift": "CBAM: Sement",
+       "innhold": [
+        {
+         "type": "seksjon",
+         "id": "kapittel-2-kapittel-2-kapittel-1-kapittel-1",
+         "navn": "kap25",
+         "overskrift": "Kapittel 25\nSalt; svovel; jord og stein; gips, kalk og sement",
+         "innhold": [
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-1-kapittel-1-kapittel-1",
+           "navn": null,
+           "overskrift": "Restregel for underposisjon 2523.21-2523.90",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "For sement fremstilt av en blanding av klinker med ulik opprinnelse skal opprinnelsen være opprinnelseslandet for den største andelen av klinker, regnet etter vekt av den totale klinkermengden i sementen."
+            }
+           ]
+          },
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-1-kapittel-1-kapittel-2",
+           "navn": null,
+           "overskrift": "Kapittelrestregel:",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "Dersom opprinnelseslandet ikke kan fastsettes ved anvendelse av primærreglene og de øvrige restregler i kapittelet, skal opprinnelseslandet for varene være det landet der hoveddelen av materialene har sin opprinnelse, fastsatt på grunnlag av materialenes vekt.\n| Kode | Beskrivelse | HS 2022-kode | Beskrivelse av varer | Primærregler\n| 2507 00 80 | Annen kaolinholdig leire | 25.07 | Kaolin og annen kaolinholdig leire, også brent. | Som angitt for splittede posisjoner\n| | | ex25.07(a) | – Brent | CTHS\n| | | ex25.07(b) | – Andre | Opprinnelsen skal være det landet der mineralene under denne splittede posisjonen er utvunnet i sin naturlige eller ubearbeidede tilstand.\n| 2523 10 00 | Sementklinker | 25.23 | Portlandsement, aluminatsement, slaggsement, supersulfatsement og liknende hydraulisk sement, også farget eller i form av klinker | CTH\n| 2523 21 00 | Hvit portlandsement, også kunstig farget\n| 2523 29 00 | Annen portlandsement\n| 2523 30 00 | Aluminatsement\n| 2523 90 00 | Annen hydraulisk sement"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "seksjon",
+       "id": "kapittel-2-kapittel-2-kapittel-2",
+       "navn": null,
+       "overskrift": "CBAM: Elektrisitet",
+       "innhold": [
+        {
+         "type": "seksjon",
+         "id": "kapittel-2-kapittel-2-kapittel-2-kapittel-1",
+         "navn": "kap27",
+         "overskrift": "Kapittel 27\nMineralsk brensel, mineralske oljer og destillasjonsprodukter derav; bituminøse stoffer; mineralsk voks",
+         "innhold": [
+          {
+           "type": "tekst",
+           "tekst": "| Kode | Beskrivelse | HS 2022-kode | Beskrivelse av varer | Primærregler\n| 2716 00 00 | Elektrisk energi | 27.16 | Elektrisk energi. | Opprinnelsen skal være det landet der den elektriske energien under denne posisjonen genereres."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "seksjon",
+       "id": "kapittel-2-kapittel-2-kapittel-3",
+       "navn": null,
+       "overskrift": "CBAM: Gjødsel",
+       "innhold": [
+        {
+         "type": "seksjon",
+         "id": "kapittel-2-kapittel-2-kapittel-3-kapittel-1",
+         "navn": "kap28",
+         "overskrift": "Kapittel 28\nUorganiske kjemikalier; organiske eller uorganiske forbindelser av edle metaller, av sjeldne jordmetaller, av radioaktive stoffer eller av isotoper",
+         "innhold": [
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-3-kapittel-1-kapittel-1",
+           "navn": null,
+           "overskrift": "Primærregel 1: Kjemisk reaksjon",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "En kjemisk reaksjon skal anses å gi opprinnelsesstatus når den tilsvarer følgende definisjon.\nEn «kjemisk reaksjon» er en prosess (herunder en biokjemisk prosess) som resulterer i et molekyl med en ny struktur ved å bryte intramolekylære bindinger og danne nye intramolekylære bindinger, eller ved å endre atomenes plassering i et molekyl.\nFølgende regnes ikke som kjemiske reaksjoner i henhold til denne definisjonen:\na. oppløsning i vann eller andre løsemidler;\nb. fjerning av løsemidler, herunder vann, eller\nc. tilsetning eller fjerning av krystallvann."
+            }
+           ]
+          },
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-3-kapittel-1-kapittel-2",
+           "navn": null,
+           "overskrift": "Primærregel 2: Blandinger",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "a. Den bevisste og forholdsmessig kontrollerte blanding (herunder dispergering) av materialer for å oppfylle forhåndsbestemte spesifikasjoner, som resulterer i fremstilling av en vare med fysiske eller kjemiske egenskaper som er relevante for varens formål eller bruk, og som er forskjellige fra innsatsmaterialene, skal anses å gi opprinnelsesstatus.\nb. Det skal imidlertid ses bort fra tilsetning, også i kombinasjon, av kun fortynningsmidler eller av de tilsetningsstoffer som er nevnt i HS-kapittelnote 1(d) og 1(e) til kapittel 28 for de formål som er angitt der, ved fastsettelsen av varens opprinnelse."
+            }
+           ]
+          },
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-3-kapittel-1-kapittel-3",
+           "navn": null,
+           "overskrift": "Primærregel 3: Rensing",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "Rensing skal anses å gi opprinnelsesstatus forutsatt at ett av følgende kriterier er oppfylt:\na. rensing av en vare som fører til fjerning av 80 prosent av innholdet av eksisterende urenheter;\neller\nb. reduksjon eller fjerning av urenheter som resulterer i en vare egnet for én eller flere av følgende anvendelser:\ni. stoffer av farmasøytisk, medisinsk, kosmetisk, veterinær eller næringsmiddelkvalitet;\nii. kjemiske produkter og reagenser til analytiske, diagnostiske eller laboratoriemessige formål;\niii. grunnstoffer og komponenter til bruk i mikroelektronikk;\niv. spesialiserte optiske formål\nv. bioteknisk bruk (f.eks. i cellekulturer, i genteknologi eller som katalysator);\nvi. bærere brukt i en separasjonsprosess, eller\nvii. anvendelser av atomkraftkvalitet."
+            }
+           ]
+          },
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-3-kapittel-1-kapittel-4",
+           "navn": null,
+           "overskrift": "Primærregel 4: Endring i partikkelstørrelse",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "Den bevisste og kontrollerte endringen av en vares partikkelstørrelse, på annen måte enn ved ren knusing eller pressing, som resulterer i en vare med en definert partikkelstørrelse, definert partikkelstørrelsesfordeling eller definert overflateareal, som er relevant for formålet med den resulterende varen, og som har andre fysiske eller kjemiske egenskaper enn innsatsmaterialene, skal anses å gi opprinnelsesstatus."
+            }
+           ]
+          },
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-3-kapittel-1-kapittel-5",
+           "navn": null,
+           "overskrift": "Primærregel 5: Standardmaterialer",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "Standardmaterialer (herunder standardløsninger) er preparater egnet for analytiske, kalibrerende eller referanseformål med presise renhetsgrader eller proporsjoner som er sertifisert av produsenten. Fremstilling av standardmaterialer skal anses å gi opprinnelsesstatus."
+            }
+           ]
+          },
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-3-kapittel-1-kapittel-6",
+           "navn": null,
+           "overskrift": "Kapittelrestregel:",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "Dersom opprinnelseslandet ikke kan fastsettes ved anvendelse av primærreglene, skal opprinnelseslandet for varene være det landet der hoveddelen av materialene har sin opprinnelse, fastsatt på grunnlag av materialenes vekt.\n| Kode | Beskrivelse | HS 2022-kode | Beskrivelse av varer | Primærregler\n| 2808 00 00 | Salpetersyre; nitrersyrer | 28.08 | Salpetersyre; nitrersyrer. | CTH\n| 2814 | Ammoniakk, vannfri eller i vandig oppløsning | 28.14 | Ammoniakk, vannfri eller i vandig oppløsning. | Som angitt for underposisjoner\n| | | 2814.10 | – Vannfri ammoniakk | CTSH\n| | | 2814.20 | – Ammoniakk i vandig oppløsning | CTH\n| 2834 21 00 | Nitrater av kalium | 28.34 | Nitritter; nitrater | CTSH"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "seksjon",
+         "id": "kapittel-2-kapittel-2-kapittel-3-kapittel-2",
+         "navn": "kap31",
+         "overskrift": "Kapittel 31\nGjødsel",
+         "innhold": [
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-3-kapittel-2-kapittel-1",
+           "navn": null,
+           "overskrift": "Primærregel 1: Kjemisk reaksjon",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "En kjemisk reaksjon skal anses å gi opprinnelse når den tilsvarer følgende definisjon.\nEn «kjemisk reaksjon» er en prosess (herunder en biokjemisk prosess) som resulterer i et molekyl med en ny struktur ved å bryte intramolekylære bindinger og danne nye intramolekylære bindinger, eller ved å endre atomenes plassering i et molekyl.\nFølgende regnes ikke som kjemiske reaksjoner i henhold til denne definisjonen:\na. oppløsning i vann eller andre løsemidler;\nb. fjerning av løsemidler, herunder vann, eller\nc. tilsetning eller fjerning av krystallvann."
+            }
+           ]
+          },
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-3-kapittel-2-kapittel-2",
+           "navn": null,
+           "overskrift": "Primærregel 2: Blandinger",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "Den bevisste og forholdsmessig kontrollerte blanding (herunder dispergering) av materialer – annet enn ren tilsetning av fortynningsmidler – for å oppfylle forhåndsbestemte spesifikasjoner, som resulterer i fremstilling av en vare med fysiske eller kjemiske egenskaper som er relevante for varens formål eller bruk, og som er forskjellige fra innsatsmaterialene, skal anses å gi opprinnelsesstatus."
+            }
+           ]
+          },
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-3-kapittel-2-kapittel-3",
+           "navn": null,
+           "overskrift": "Primærregel 3: Rensing",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "Rensing skal anses å gi opprinnelsesstatus forutsatt at ett av følgende kriterier er oppfylt:\na. rensing av en vare som fører til at 80 prosent av innholdet av eksisterende urenheter fjernes;\neller\nb. reduksjon eller fjerning av urenheter som resulterer i en vare egnet for én eller flere av følgende anvendelser:\ni. stoffer av farmasøytisk, medisinsk, kosmetisk, veterinær eller næringsmidler;\nii. kjemiske produkter og reagenser til analytiske, diagnostiske eller laboratorieformål;\niii. grunnstoffer og komponenter til bruk i mikroelektronikk;\niv. spesialiserte optiske formål;\nv. bioteknisk bruk (f.eks. i cellekulturer, i genteknologi eller som katalysator);\nvi. bærere brukt i en separasjonsprosess, eller\nvii. anvendelser av atomkraftkvalitet"
+            }
+           ]
+          },
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-3-kapittel-2-kapittel-4",
+           "navn": null,
+           "overskrift": "Primærregel 4: Standardmaterialer",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "Standardmaterialer (herunder standardløsninger) er preparater egnet for analytiske, kalibrerende eller referanseformål med presise renhetsgrader eller proporsjoner som er sertifisert av produsenten. Fremstilling av standardmaterialer skal anses å gi opprinnelsesstatus."
+            }
+           ]
+          },
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-3-kapittel-2-kapittel-5",
+           "navn": null,
+           "overskrift": "Kapittelrestregel:",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "Dersom opprinnelseslandet ikke kan fastsettes ved anvendelse av primærreglene og de øvrige restregler i kapittelet, skal opprinnelseslandet for varene være det landet der hoveddelen av materialene har sin opprinnelse, fastsatt på grunnlag av materialenes vekt.\n| Kode | Beskrivelse | HS 2022-kode | Beskrivelse av varer | Primærregler\n| 3102 | Nitrogengjødsel, mineralsk eller kjemisk | 31.02 | Nitrogengjødsel, mineralsk eller kjemisk. | CTH\n| 3105 | - Mineralsk eller kjemisk gjødsel som inneholder to eller tre av gjødselelementene nitrogen, fosfor og kalium; annen gjødsel; varer som hører under dette kapittel, i form av tabletter eller liknende former eller i pakninger med bruttovekt høyst 10 kg\nUnntatt: 3105 60 00 Mineralsk eller kjemisk gjødsel som inneholder de to gjødselselementene fosfor og kalium | 31.05 | Mineralsk eller kjemisk gjødsel som inneholder to eller tre av gjødselelementene nitrogen, fosfor og kalium; annen gjødsel; varer som hører under dette kapittel, i form av tabletter eller liknende former eller i pakninger med bruttovekt høyst 10 kg. | Som angitt for underposisjoner\n| 3105.10 | – Varer som hører under dette kapittel, i form av tabletter eller liknende former eller i pakninger med bruttovekt høyst 10 kg | CTSH, unntatt når dette skyldes pakking i tabletter eller liknende former eller i pakninger.\n| 3105.20 | – Mineralsk eller kjemisk gjødsel som inneholder de tre gjødselelementene nitrogen, fosfor og kalium | CTH\n| 3105.30 | – Diammonium hydrogenortofosfat (di-ammoniumfosfat) | CTH\n| 3105.40 | – Ammonium dihydrogenortofosfat (monoammoniumfosfat) og blandinger derav med diammonium hydrogenortofosfat (diammoniumfosfat) | CTH\n| | – Annen mineralsk eller kjemisk gjødsel som inneholder de to gjødselelementene nitrogen og fosfor: |\n| 3105.51 | -- Med innhold av nitrater og fosfater | CTH\n| 3105.59 | -- annen | CTH\n| | – |\n| 3105.90 | – ellers | CTH"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "seksjon",
+       "id": "kapittel-2-kapittel-2-kapittel-4",
+       "navn": null,
+       "overskrift": "CBAM: Jern og stål",
+       "innhold": [
+        {
+         "type": "seksjon",
+         "id": "kapittel-2-kapittel-2-kapittel-4-kapittel-1",
+         "navn": "kap26",
+         "overskrift": "Kapittel 26\nMalm, slagg og aske",
+         "innhold": [
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-4-kapittel-1-kapittel-1",
+           "navn": null,
+           "overskrift": "Kapittelrestregel:",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "Dersom opprinnelseslandet ikke kan fastsettes ved anvendelse av primærreglene og de øvrige restregler i kapittelet, skal opprinnelseslandet for varene være det landet der hoveddelen av materialene har sin opprinnelse, fastsatt på grunnlag av materialenes vekt.\n| Kode | Beskrivelse | HS 2022-kode | Beskrivelse av varer | Primærregler\n| 2601 12 00 | Agglomerert jernmalm, også konsentrert, unntatt røstet svovelkis (kisavbrann) | 26.01 | Jernmalm også konsentrert, herunder røstet svovelkis (kisavbrann). | Som angitt for splittede posisjoner\n| ex26.01(a) | – Konsentrert | CTHS\n| ex26.01(b) | – annet | Opprinnelsen skal være det landet der metallmalmene er utvunnet i sin naturlige eller ubearbeidede tilstand."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "seksjon",
+       "id": "kapittel-2-kapittel-2-kapittel-5",
+       "navn": null,
+       "overskrift": "CBAM: Aluminium",
+       "innhold": [
+        {
+         "type": "seksjon",
+         "id": "kapittel-2-kapittel-2-kapittel-5-kapittel-1",
+         "navn": "kap76",
+         "overskrift": "Kapittel 76\nAluminium og varer derav",
+         "innhold": [
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-5-kapittel-1-kapittel-1",
+           "navn": null,
+           "overskrift": "Kapittelnote",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "En endring av klassifisering som utelukkende skyldes oppvikling av stenger til tråd eller avvikling av tråd til stenger, skal ikke anses å gi opprinnelse."
+            }
+           ]
+          },
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-5-kapittel-1-kapittel-2",
+           "navn": null,
+           "overskrift": "Kapittelrestregel:",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "Dersom opprinnelseslandet ikke kan fastsettes ved anvendelse av primærreglene, skal opprinnelseslandet for varene være det landet der hoveddelen av materialene har sin opprinnelse, fastsatt på grunnlag av materialenes verdi.\n| Kode | Beskrivelse | HS 2022-kode | Beskrivelse av varer | Primærregler\n| 7601 | Ubearbeidet aluminium | 76.01 | Ubearbeidet aluminium | Som angitt for underposisjoner\n| 7601.10 | – Ulegert aluminium | Som angitt for splittede underposisjoner\n| ex7601.10(a) | – Med en renhet på minst 99,9 % | CTSHS\n| ex7601.10(b) | – Andre | CTH\n| 7601.20 | – Aluminiumlegeringer | CTSH\n| 7603 | Pulver og flak av aluminium | 76.03 | Pulver og flak av aluminium | Som angitt for underposisjoner\n| 7603.10 | – Pulver uten bladstruktur | CTSHS, unntatt fra splittet posisjon ex7603 20(a)\n| 7603.20 | – Pulver med bladstruktur; flak | Som angitt for splittede underposisjoner\n| ex7603.20(a) | -- Pulver med bladstruktur | CTH\n| ex7603.20(b) | -- Flak | CTH\n| 7604 | Stenger og profiler av aluminium | 76.04 | Stenger og profiler av aluminium | CTH\n| 7605 | Tråd av aluminium | 76.05 | Tråd av aluminium | CTH\n| 7606 | Plater og bånd av aluminium med tykkelse over 0,2 mm | 76.06 | Plater og bånd av aluminium med tykkelse over 0,2 mm | CTH\n| 7607 | Folier av aluminium (også trykte eller med underlag av papir, papp, plast eller liknende materiale), med tykkelse høyst 0,2 mm (underlag ikke medregnet) | 76.07 | Folier av aluminium (også trykte eller med underlag av papir, papp, plast eller liknende materiale), med tykkelse høyst 0,2 mm (underlag ikke medregnet) | Som angitt for underposisjoner\n| | – Uten underlag: |\n| 7607.11 | -- Valsede, men ikke videre bearbeidete | CTH\n| 7607.19 | -- Andre | CTH\n| 7607.20 | – Med underlag | CTH\n| 7608 | Rør av aluminium | 76.08 | Rør av aluminium | CTH\n| 7609 00 00 | Rørdeler (fittings) (f.eks. forbindelsesstykker, knær, muffer) av aluminium | 76.09 | Rørdeler (fittings) (f.eks. forbindelsesstykker, knær, muffer) av aluminium. | CTH\n| 7610 | Konstruksjoner av aluminium (unntatt prefabrikkerte bygninger som hører under posisjon 94.06) og deler dertil (f.eks. bruer, bruseksjoner, tårn, master, tak, taksperrer, dører og vinduer samt rammer og karmer dertil og dørterskler, rekkverk, søyler og pilarer); plater, stenger, profiler, rør og liknende av aluminium, bearbeidet til bruk i konstruksjoner | 76.10 | Konstruksjoner av aluminium (unntatt prefabrikkerte bygninger som hører under posisjon 94.06) og deler dertil (f.eks. bruer, bruseksjoner, tårn, master, tak, taksperrer, dører og vinduer samt rammer og karmer dertil og dørterskler, rekkverk, søyler og pilarer); plater, stenger, profiler, rør og liknende av aluminium, bearbeidete til bruk i konstruksjoner. | Som angitt for splittede posisjoner\n| ex76.10(a) | Konstruksjoner | CTHS\n| ex76.10(b) | Deler til konstruksjoner | CTH\n| ex76.10(c) | Andre | CTH, unntatt fra posisjon 7604, 7605, 7606, 7608 eller 7609\n| 7611 00 00 | Tanker, kar og liknende beholdere, av aluminium, for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold over 300 liter, også fôret eller varmeisolert, men uten mekanisk eller termisk utstyr | 76.11 | Tanker, kar og liknende beholdere, av aluminium, for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold over 300 liter, også fôret eller varmeisolert, men uten mekanisk eller termisk utstyr. | CTH\n| 7612 | Tanker, fat, tromler, spann, bokser, esker og liknende beholdere, av aluminium (herunder rørformede beholdere og tuber), for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold høyst 300 liter, også fôret eller varmeisolert, men uten mekanisk eller termisk utstyr | 76.12 | Tanker, fat, tromler, spann, bokser, esker og liknende beholdere, av aluminium (herunder rørformede beholdere og tuber), for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold høyst 300 liter, også fôret eller varmeisolert, men uten mekanisk eller termisk utstyr. | CTH\n| 7613 00 00 | Beholdere av aluminium for komprimerte eller flytende gasser | 76.13 | Beholdere av aluminium for komprimerte eller flytende gasser | CTH\n| 7614 | Tau, liner, kabler, flettede bånd og liknende varer, av aluminium, uten elektrisk isolasjon | 76.14 | Tau, liner, kabler, flettede bånd og liknende varer, av aluminium, uten elektrisk isolasjon. | CTH\n| 7616 | Andre varer av aluminium | 76.16 | Andre varer av aluminium | Som angitt for underposisjoner\n| 7616.10 | – Spiker, stifter, kramper (unntatt de hakestifter som hører under posisjon 83.05), skruer, bolter, muttere, skruekroker, nagler, kiler, splittpinner, underlagsskiver og liknende varer | CTH\n| | – Andre: |\n| 7616.91 | -- Duk, gitter og netting, av aluminiumtråd | CTH\n| 7616.99 | -- Ellers | CTSH"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "seksjon",
+       "id": "kapittel-2-kapittel-2-kapittel-6",
+       "navn": null,
+       "overskrift": "CBAM: Kjemikalier",
+       "innhold": [
+        {
+         "type": "seksjon",
+         "id": "kapittel-2-kapittel-2-kapittel-6-kapittel-1",
+         "navn": "kap28",
+         "overskrift": "Kapittel 28\nUorganiske kjemikalier; organiske eller uorganiske forbindelser av edle metaller, av sjeldne jordmetaller, av radioaktive stoffer eller av isotoper",
+         "innhold": [
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-6-kapittel-1-kapittel-1",
+           "navn": null,
+           "overskrift": "Primærregel 1: Kjemisk reaksjon",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "En kjemisk reaksjon skal anses å gi opprinnelse når den tilsvarer følgende definisjon.\nEn «kjemisk reaksjon» er en prosess (herunder en biokjemisk prosess) som resulterer i et molekyl med en ny struktur ved å bryte intramolekylære bindinger og danne nye intramolekylære bindinger, eller ved å endre den romlige anordningen av atomer i et molekyl.\nFølgende regnes ikke som kjemiske reaksjoner i henhold til denne definisjonen:\na. oppløsning i vann eller andre løsemidler;\nb. fjerning av løsemidler, herunder løsemiddelvann, eller\nc. tilsetning eller fjerning av krystallvann."
+            }
+           ]
+          },
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-6-kapittel-1-kapittel-2",
+           "navn": null,
+           "overskrift": "Primærregel 2: Blandinger",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "a. Den bevisste og forholdsmessig kontrollerte blanding (herunder dispergering) av materialer for å oppfylle forhåndsbestemte spesifikasjoner, som resulterer i fremstilling av en vare med fysiske eller kjemiske egenskaper som er relevante for varens formål eller bruk, og som er forskjellige fra innsatsmaterialene, skal anses å gi opprinnelse.\nb. Det skal imidlertid ses bort fra tilsetning, også i kombinasjon, av kun fortynningsmidler eller av de tilsetningsstoffer som er nevnt i HS-kapittelnote 1(d) og 1(e) til kapittel 28 for de formål som er angitt der, ved fastsettelsen av varens opprinnelse."
+            }
+           ]
+          },
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-6-kapittel-1-kapittel-3",
+           "navn": null,
+           "overskrift": "Primærregel 3: Rensing",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "Rensing skal anses å gi opprinnelse forutsatt at ett av følgende kriterier er oppfylt:\na. rensing av en vare som fører til fjerning av 80 prosent av innholdet av eksisterende urenheter;\neller\nb. reduksjon eller fjerning av urenheter som resulterer i en vare egnet for én eller flere av følgende anvendelser:\ni. stoffer av farmasøytisk, medisinsk, kosmetisk, veterinær eller næringsmiddelkvalitet;\nii. kjemiske produkter og reagenser til analytiske, diagnostiske eller laboratorieformål;\niii. grunnstoffer og komponenter til bruk i mikroelektronikk;\niv. spesialiserte optiske formål;\nv. bioteknisk bruk (f.eks. i cellekulturer, i genteknologi eller som katalysator);\nvi. bærere brukt i en separasjonsprosess, eller\nvii. anvendelser av atomkraftkvalitet."
+            }
+           ]
+          },
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-6-kapittel-1-kapittel-4",
+           "navn": null,
+           "overskrift": "Primærregel 5: Standardmaterialer",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "Standardmaterialer (herunder standardløsninger) er preparater egnet for analytiske, kalibrerende eller referanseformål med presise renhetsgrader eller proporsjoner som er sertifisert av produsenten. Fremstilling av standardmaterialer skal anses å gi opprinnelse."
+            }
+           ]
+          },
+          {
+           "type": "seksjon",
+           "id": "kapittel-2-kapittel-2-kapittel-6-kapittel-1-kapittel-5",
+           "navn": null,
+           "overskrift": "Kapittelrestregel:",
+           "innhold": [
+            {
+             "type": "tekst",
+             "tekst": "Dersom opprinnelseslandet ikke kan fastsettes ved anvendelse av primærreglene, skal opprinnelseslandet for varene være det landet der hoveddelen av materialene har sin opprinnelse, fastsatt på grunnlag av materialenes vekt.\n| Kode | Beskrivelse | HS 2022-kode | Beskrivelse av varer | Primærregler\n| 2804 10 00 | Hydrogen | 28.04 | Hydrogen, edelgasser og andre ikke-metaller. | CTSH"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

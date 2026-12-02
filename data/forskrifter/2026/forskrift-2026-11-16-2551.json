@@ -1,0 +1,67 @@
+{
+ "skjema": "1.0",
+ "type": "forskrift",
+ "datokode": "FOR-2026-11-16-2551",
+ "dokumentid": "SF/forskrift/2026-11-16-2551",
+ "departement": [
+  "Energidepartementet"
+ ],
+ "etat": [
+  "Energi- og vannressursavdelingen"
+ ],
+ "ikraft": "2027-01-01",
+ "endrer": "forskrift/2011-12-16-1398",
+ "hjemmel": [
+  {
+   "ref": "lov/2011-06-24-39/§17",
+   "tekst": "lov/2011-06-24-39/§17"
+  },
+  {
+   "ref": "lov/2011-06-24-39/§17a",
+   "tekst": "lov/2011-06-24-39/§17a"
+  }
+ ],
+ "kunngjort": "2026-11-30 15:30",
+ "tittel": "Forskrift om endring i forskrift om elsertifikater",
+ "annet": "Hjemmel: Fastsatt av Energidepartementet 16. november 2026 med hjemmel i lov 24. juni 2011 nr. 39 om elsertifikater § 17 og § 17a.",
+ "refid": "forskrift/2026-11-16-2551",
+ "eli": "/eli/forskrift/2026/11/16/2551",
+ "url": "https://lovdata.no/dokument/SF/forskrift/2026-11-16-2551",
+ "innhold": [
+  {
+   "type": "seksjon",
+   "id": "kapittel-1",
+   "navn": "kapI",
+   "overskrift": "I",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "I forskrift 16. desember 2011 nr. 1398 om elsertifikater gjøres følgende endring:\n§ 19a skal lyde:"
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-foreslåttparagraf-1",
+     "nummer": null,
+     "tittel": null,
+     "ledd": [
+      "§ 19a. Årlige elsertifikatkvoter",
+      "Den årlige elsertifikatkvoten for den elsertifikatpliktige er et forholdstall oppgitt i følgende tabell:\n| Beregningsår for elsertifikatkvoten | Elsertifikatkvoten\n| 2024 | 0,183\n| 2025 | 0,190\n| 2026 | 0,172\n| 2027 | 0,143\n| 2028 | 0,125\n| 2029 | 0,101\n| 2030 | 0,083\n| 2031 | 0,066\n| 2032 | 0,049\n| 2033 | 0,033\n| 2034 | 0,016\n| 2035 | 0,008"
+     ],
+     "fremtidig": true
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-2",
+   "navn": "kapII",
+   "overskrift": "II",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "Forskriften trer i kraft 1. januar 2027."
+    }
+   ]
+  }
+ ]
+}

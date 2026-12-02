@@ -1,5 +1,5 @@
 {
- "dataversjon": "2026-12-01.4016605c",
+ "dataversjon": "2026-12-02.64e30fa2",
  "dokumenter": {
   "DEL/forskrift/1957-06-07-3391": {
    "fil": "data/delegeringer/1957/del-forskrift-1957-06-07-3391.json",
@@ -11465,6 +11465,14 @@
    "sha256": "ae495fe0cc588eb57134d25b8fb8a592ff4f5be67776af2e531c84db92f08d06",
    "endret": "2026-12-01"
   },
+  "DEL/forskrift/2026-11-27-2562": {
+   "fil": "data/delegeringer/2026/del-forskrift-2026-11-27-2562.json",
+   "type": "delegering",
+   "tittel": "Overføring av forvaltningsansvaret for ansvarlig myndighets oppgaver etter artikkel 5 og 17 for autorisering av CBAM-deklaranter i forordning (EU) 2023/956 (CBAM-forordningen) fra Klima- og miljødepartementet til Finansdepartementet",
+   "korttittel": null,
+   "sha256": "45308bccb18b7b0f0153b8a3d063abd4950f1580795cde422eb53c6892635f84",
+   "endret": "2026-12-02"
+  },
   "INS/forskrift/1905-11-15-1": {
    "fil": "data/instrukser/1905/ins-forskrift-1905-11-15-1.json",
    "type": "instruks",
@@ -15550,8 +15558,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om sikringstiltak mot brann og eksplosjon på flyttbare innretninger",
    "korttittel": "Forskrift om brannsikring, flyttbare innretninger",
-   "sha256": "0a46980f95b54840479ee6d23de4547662ae328fb6f9c12d16fd6e297b096a68",
-   "endret": "2026-11-13"
+   "sha256": "add4f1f9e6294f51eb21b3d7c6562b58e18db73b96979a8ebc5d95702d351257",
+   "endret": "2026-12-02"
   },
   "forskrift/1984-02-13-427": {
    "fil": "data/forskrifter/1984/forskrift-1984-02-13-427.json",
@@ -16038,8 +16046,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om bygging av flyttbare innretninger",
    "korttittel": "Forskrift om flyttbare innretninger",
-   "sha256": "c733ac16b1508ffd71ac1a156e64b0bd5f22c12f129c0ca46840f88973d32363",
-   "endret": "2026-11-13"
+   "sha256": "bdafedf1d1a86922672bacb1a2421922191b32c0c8176735be459c9064bc60c6",
+   "endret": "2026-12-02"
   },
   "forskrift/1987-09-04-859": {
    "fil": "data/forskrifter/1987/forskrift-1987-09-04-859.json",
@@ -17142,8 +17150,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om risikoanalyse for flyttbare innretninger",
    "korttittel": "Forskrift om risikoanalyse, flyttb. innr.",
-   "sha256": "78d9e60b915da2b2d584c754246fba701c8d093650db0f4140c0464b21c5e52c",
-   "endret": "2026-11-13"
+   "sha256": "4f81839fe15fc350d8ae4a2ca7e0d485869774eeebf3d9b8402cb34c270caf44",
+   "endret": "2026-12-02"
   },
   "forskrift/1993-12-23-1251": {
    "fil": "data/forskrifter/1993/forskrift-1993-12-23-1251.json",
@@ -17878,8 +17886,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om kringkasting og audiovisuelle bestillingstjenester mv. (kringkastingsforskriften)",
    "korttittel": "Kringkastingsforskriften",
-   "sha256": "75292c34b525f1a53197a4f51022ac6ac9afb371f13ca006005c6fb2a42e6a14",
-   "endret": "2026-12-01"
+   "sha256": "9961a8f22abfd869466c234a868e7c2c0bef1c85b4f37994aaff6f3b78ceb77b",
+   "endret": "2026-12-02"
   },
   "forskrift/1997-03-11-202": {
    "fil": "data/forskrifter/1997/forskrift-1997-03-11-202.json",
@@ -25822,8 +25830,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om elsertifikater",
    "korttittel": null,
-   "sha256": "e1210383730ac35a90e5f6712121eecc23af6f752463fef3446ef015a591f9cc",
-   "endret": "2026-11-13"
+   "sha256": "ed65ec31f743c35ab282884a49ac4cc6714b9413f9878d0f0ddf2269b5832e6d",
+   "endret": "2026-12-02"
   },
   "forskrift/2011-12-20-1434": {
    "fil": "data/forskrifter/2011/forskrift-2011-12-20-1434.json",
@@ -26709,9 +26717,9 @@
    "fil": "data/forskrifter/2013/forskrift-2013-06-19-718.json",
    "type": "forskrift",
    "tittel": "Forskrift om eksport av forsvarsmateriell, flerbruksvarer, teknologi og tjenester",
-   "korttittel": "Forskrift om eksport av forsvarsmateriell mv.",
-   "sha256": "20fd140bc5321bd288776cb7dd31767029edcad9d50031d4a33665f060283814",
-   "endret": "2026-11-13"
+   "korttittel": "Eksportkontrollforskriften – ekf.",
+   "sha256": "a2de4544c4c934206132bba50ce4a281d771f9f0f12931e7a2daed1688876d04",
+   "endret": "2026-12-02"
   },
   "forskrift/2013-06-19-739": {
    "fil": "data/forskrifter/2013/forskrift-2013-06-19-739.json",
@@ -27518,8 +27526,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (CRR/CRD-forskriften)",
    "korttittel": "CRR/CRD-forskriften",
-   "sha256": "389b27e6f4445242e308af85e6234e08f5fceabddf7d4ca6baee92ac5dcfa7fe",
-   "endret": "2026-11-24"
+   "sha256": "a7a3e2dcc43b799f0cd22a248e931c3421bc0c1310b3e48fca3fe0d42abfe1df",
+   "endret": "2026-12-02"
   },
   "forskrift/2014-08-22-1121": {
    "fil": "data/forskrifter/2014/forskrift-2014-08-22-1121.json",
@@ -33582,8 +33590,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om våpen, skytevåpen, våpendelar og ammunisjon (våpenforskrifta)",
    "korttittel": "Våpenforskrifta",
-   "sha256": "f0eed6b89d77f7397a982c9b7cccaebad8b798ab005494da3cca86b9e5a3cc7d",
-   "endret": "2026-11-13"
+   "sha256": "900e7b46428c959d622451fa2b989017be15ee840bdf114e20a28f34276c1cc5",
+   "endret": "2026-12-02"
   },
   "forskrift/2021-05-09-1476": {
    "fil": "data/forskrifter/2021/forskrift-2021-05-09-1476.json",
@@ -36310,8 +36318,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om 12/65 for mobilkran, betongpumpebil og liftbil på riks-, fylkes- og kommunale veger (veglister 12/65 mobilkran m.m.)",
    "korttittel": "Veglister 12/65 mobilkran m.m.",
-   "sha256": "39fe7dc91fa91b3ff2d4955e5f62e8bbedc57d9b185865362ac7776cbab7026d",
-   "endret": "2026-12-01"
+   "sha256": "aec9527409d97c6490d933d745f98c1aa52d777f2b95dd9c4b8cf244529a526b",
+   "endret": "2026-12-02"
   },
   "forskrift/2023-10-27-1706": {
    "fil": "data/forskrifter/2023/forskrift-2023-10-27-1706.json",
@@ -39086,8 +39094,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om tilskudd til naturrestaurering",
    "korttittel": null,
-   "sha256": "eb0c0b060327c1e9ad1315817f30d033e63de0e27839478d76f49028a2ede713",
-   "endret": "2026-11-13"
+   "sha256": "bdcc5cae584873d35485a3d575b2b4fa583a544bc3e07e490ebe2fdc922d303a",
+   "endret": "2026-12-02"
   },
   "forskrift/2025-11-04-2265": {
    "fil": "data/forskrifter/2025/forskrift-2025-11-04-2265.json",
@@ -39193,14 +39201,6 @@
    "sha256": "bfb5659936ab0c092ff980fa6507c14b18c62f0e7ee0abc874deefb43e78e90b",
    "endret": "2026-11-13"
   },
-  "forskrift/2025-12-01-2374": {
-   "fil": "data/forskrifter/2025/forskrift-2025-12-01-2374.json",
-   "type": "forskrift",
-   "tittel": "Forskrift om endring i ERS-forskriften og opphevelse av forskrift om kystfiskeappen",
-   "korttittel": null,
-   "sha256": "6a09a5d1b75b61b39732b105fb4931fd3e6eed057c440ce3c73c1c208bb1db69",
-   "endret": "2026-11-13"
-  },
   "forskrift/2025-12-01-2404": {
    "fil": "data/forskrifter/2025/forskrift-2025-12-01-2404.json",
    "type": "forskrift",
@@ -39231,14 +39231,6 @@
    "tittel": "Utvidelse av det geografiske virkeområdet for havne- og farvannsloven",
    "korttittel": null,
    "sha256": "e65e8c3f7f663f0a4023dac518ffe2b16fe2f59e69a062af5a9373f577e8ba63",
-   "endret": "2026-11-13"
-  },
-  "forskrift/2025-12-08-2457": {
-   "fil": "data/forskrifter/2025/forskrift-2025-12-08-2457.json",
-   "type": "forskrift",
-   "tittel": "Forskrift om endring i forskrift om taubaner (taubaneforskriften)",
-   "korttittel": "Endr. i taubaneforskriften",
-   "sha256": "0bf0db63cfe293dae79a87c84c6f51dba8d1a30e58cb37c7969bd37398ee7914",
    "endret": "2026-11-13"
   },
   "forskrift/2025-12-08-2458": {
@@ -39415,14 +39407,6 @@
    "tittel": "Forskrift om dokumentasjon og arkiv (arkivforskrifta)",
    "korttittel": "Arkivforskrifta",
    "sha256": "8cd2a679ded60953b65fc62f624049e044a5ec52a4b2a34b850e77dfa26e7b7c",
-   "endret": "2026-11-13"
-  },
-  "forskrift/2025-12-17-2649": {
-   "fil": "data/forskrifter/2025/forskrift-2025-12-17-2649.json",
-   "type": "forskrift",
-   "tittel": "Forskrift om endring i rettsgebyrforskriften",
-   "korttittel": "Endr. i rettsgebyrforskriften",
-   "sha256": "4cb32cfe1c93f0d43425b34e84d26f3ef7d384163a5ec4fc32f38032b8a466c4",
    "endret": "2026-11-13"
   },
   "forskrift/2025-12-17-2654": {
@@ -39825,14 +39809,6 @@
    "sha256": "cf8d89a0d913d06aacc7a057fb9eed6ee0ce349ab23133fd4222eae1870ac866",
    "endret": "2026-11-13"
   },
-  "forskrift/2026-01-21-71": {
-   "fil": "data/forskrifter/2026/forskrift-2026-01-21-71.json",
-   "type": "forskrift",
-   "tittel": "Forskrift om endring i forskrift om bruk av kjøretøy",
-   "korttittel": null,
-   "sha256": "8b0c25074cefdadef98c304e364ab2e825fc6d268aebc7970aa64cf04126e0c8",
-   "endret": "2026-11-13"
-  },
   "forskrift/2026-01-23-83": {
    "fil": "data/forskrifter/2026/forskrift-2026-01-23-83.json",
    "type": "forskrift",
@@ -39863,14 +39839,6 @@
    "tittel": "Forskrift for graden philosophiae doctor (ph.d.) ved Høgskolen i Molde, Vitenskapelig høgskole i logistikk",
    "korttittel": null,
    "sha256": "d68f28e76bf0416bd6873f16fb6420268b4032f2de1f488d6242189c760b6618",
-   "endret": "2026-11-13"
-  },
-  "forskrift/2026-01-29-108": {
-   "fil": "data/forskrifter/2026/forskrift-2026-01-29-108.json",
-   "type": "forskrift",
-   "tittel": "Forskrift om endring i forskrift om yrkestransport med motorvogn og fartøy (yrkestransportforskriften)",
-   "korttittel": "Endr. i yrkestransportforskriften",
-   "sha256": "742e8f6a2bacb0487579cc268902f632dabb5ca58466aaa4d7ee1335b42d6424",
    "endret": "2026-11-13"
   },
   "forskrift/2026-02-03-128": {
@@ -39991,14 +39959,6 @@
    "tittel": "Forskrift om regulering av fangst av vågehval i 2026",
    "korttittel": null,
    "sha256": "ea3bef6c9bf64627ba0a7a2f7fd015cccd51ad0c5cab3fa74135ac9dcef5666a",
-   "endret": "2026-11-13"
-  },
-  "forskrift/2026-03-11-396": {
-   "fil": "data/forskrifter/2026/forskrift-2026-03-11-396.json",
-   "type": "forskrift",
-   "tittel": "Forskrift om endring i forskrift om graden philosophiae doctor (ph.d.) ved Handelshøyskolen BI",
-   "korttittel": null,
-   "sha256": "bd379796611b6f982984d92ce1fb0ee43bceb00db00677d8c30a9428a46d4b81",
    "endret": "2026-11-13"
   },
   "forskrift/2026-03-11-448": {
@@ -40175,14 +40135,6 @@
    "tittel": "Forskrift for graden philosophiae doctor (ph.d.) ved Nord universitet",
    "korttittel": null,
    "sha256": "1342deb3f982e479d3b6edbd36a5e700ee469b79e219cc846ab643d638f7bd94",
-   "endret": "2026-11-13"
-  },
-  "forskrift/2026-05-07-763": {
-   "fil": "data/forskrifter/2026/forskrift-2026-05-07-763.json",
-   "type": "forskrift",
-   "tittel": "Forskrift om endring i forskrift om sikkerhet ved leketøy (leketøyforskriften)",
-   "korttittel": "Endr. i leketøyforskriften",
-   "sha256": "23687c2f9017494df61b9b0932172dc32359e56d7959fd7ee483b58ae25e9080",
    "endret": "2026-11-13"
   },
   "forskrift/2026-05-08-1479": {
@@ -40463,14 +40415,6 @@
    "tittel": "Forskrift om tilskudd til avløsning ved siidaandelsleders sykdom",
    "korttittel": null,
    "sha256": "b0171d5b50f3705a46875c62a7e8b0fa140e5227842cd7a54d0bee21efbc7328",
-   "endret": "2026-11-13"
-  },
-  "forskrift/2026-06-22-1210": {
-   "fil": "data/forskrifter/2026/forskrift-2026-06-22-1210.json",
-   "type": "forskrift",
-   "tittel": "Forskrift om endring i forskrift om krav til utdanning, etterutdanning og godkjenning av trafikklærere (trafikklærerforskriften)",
-   "korttittel": "Endr. i trafikklærerforskriften",
-   "sha256": "21ba92787f882b2d6bf652b105c3928574bff8d8292a3be595e85bd23d242c33",
    "endret": "2026-11-13"
   },
   "forskrift/2026-06-22-1211": {
@@ -41249,6 +41193,14 @@
    "sha256": "d407f4729e084409a2bff113a1d681b13234741170aae67b336bfadd998294aa",
    "endret": "2026-11-18"
   },
+  "forskrift/2026-11-16-2551": {
+   "fil": "data/forskrifter/2026/forskrift-2026-11-16-2551.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om elsertifikater",
+   "korttittel": null,
+   "sha256": "08a82e1cb73fcbbef07e4ce17207705b29afef38c79dac7de866ba8759ac8232",
+   "endret": "2026-12-02"
+  },
   "forskrift/2026-11-18-2405": {
    "fil": "data/forskrifter/2026/forskrift-2026-11-18-2405.json",
    "type": "forskrift",
@@ -41256,6 +41208,14 @@
    "korttittel": "Satsforskriften 2027",
    "sha256": "50561445b9d4486d28af7066df0a0bd74f9c55c6606142546f85d3092bdba974",
    "endret": "2026-11-20"
+  },
+  "forskrift/2026-11-18-2552": {
+   "fil": "data/forskrifter/2026/forskrift-2026-11-18-2552.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om gebyr for behandling av private planforslag i Longyearbyen",
+   "korttittel": null,
+   "sha256": "73d921613a81478056f425c99ea954e7949979e8d22fc4bc3106e22befb2aa6f",
+   "endret": "2026-12-02"
   },
   "forskrift/2026-11-19-2431": {
    "fil": "data/forskrifter/2026/forskrift-2026-11-19-2431.json",
@@ -41297,53 +41257,13 @@
    "sha256": "70215c93b55b3485a6a41e42e851e0247c006dedc11ea2c7a690cdaa02c13c1b",
    "endret": "2026-11-28"
   },
-  "forskrift/2026-11-25-2500": {
-   "fil": "data/forskrifter/2026/forskrift-2026-11-25-2500.json",
+  "forskrift/2026-11-25-2553": {
+   "fil": "data/forskrifter/2026/forskrift-2026-11-25-2553.json",
    "type": "forskrift",
-   "tittel": "Forskrift om endring i forskrift om normaltransport på riks-, fylkes- og kommunale veger",
-   "korttittel": "Endr. i veglister normaltransport",
-   "sha256": "0aa7a7ccd7be521308334efc80b3c7c12ad361e1e29feac4f2f21063c86b03a7",
-   "endret": "2026-12-01"
-  },
-  "forskrift/2026-11-25-2501": {
-   "fil": "data/forskrifter/2026/forskrift-2026-11-25-2501.json",
-   "type": "forskrift",
-   "tittel": "Forskrift om endring i forskrift om tømmertransport på riks-, fylkes- og kommunale veger",
-   "korttittel": "Endr. i veglister tømmertransport",
-   "sha256": "52a02a95b799268b6f9e1c0b14af5dcbbf544e307ef1d15f84f75bfb73e66a2b",
-   "endret": "2026-12-01"
-  },
-  "forskrift/2026-11-25-2502": {
-   "fil": "data/forskrifter/2026/forskrift-2026-11-25-2502.json",
-   "type": "forskrift",
-   "tittel": "Forskrift om endring i forskrift om modulvogntog på riks-, fylkes- og kommunale veger",
-   "korttittel": "Endr. i veglister modulvogntog",
-   "sha256": "22940ac45e1dfbc0b8e4b4c058925a2cd4c10cc8cdf77e8213e125df9a760452",
-   "endret": "2026-12-01"
-  },
-  "forskrift/2026-11-25-2503": {
-   "fil": "data/forskrifter/2026/forskrift-2026-11-25-2503.json",
-   "type": "forskrift",
-   "tittel": "Forskrift om endring i forskrift om spesialtransport på riks-, fylkes- og kommunale veger",
-   "korttittel": "Endr. i veglister spesialtransport",
-   "sha256": "9406992c7f1ec2654802997d4e6fdfae2c4d8884d932a2024551d9b065d4cad9",
-   "endret": "2026-12-01"
-  },
-  "forskrift/2026-11-25-2504": {
-   "fil": "data/forskrifter/2026/forskrift-2026-11-25-2504.json",
-   "type": "forskrift",
-   "tittel": "Forskrift om endring i forskrift om 12/100 for spesialtransport på riks-, fylkes- og kommunale veger",
-   "korttittel": "Endr. i veglister 12/100 spesialtransport",
-   "sha256": "26c6c3097307e4e7810b2204bb0fa49bf02a9d561dc8926a070ea8ecba61f43b",
-   "endret": "2026-12-01"
-  },
-  "forskrift/2026-11-25-2505": {
-   "fil": "data/forskrifter/2026/forskrift-2026-11-25-2505.json",
-   "type": "forskrift",
-   "tittel": "Forskrift om endring i forskrift om 12/65 for mobilkran, betongpumpebil og liftbil på riks-, fylkes- og kommunale veger",
-   "korttittel": "Endr. i veglister 12/65 mobilkran m.m.",
-   "sha256": "901f843f21ca734bbf1ff0d211a4e6f3dcd9334ea22e009c8c50f74e12b2f24c",
-   "endret": "2026-12-01"
+   "tittel": "Forskrift om endring i forskrift om bygging av flyttbare innretninger, forskrift om risikoanalyse for flyttbare innretninger og forskrift om sikringstiltak mot brann og eksplosjon på flyttbare innretninger",
+   "korttittel": null,
+   "sha256": "a5ed4e79d8ab0ecbb6d270182da2f2e6a8776e6ca240fd73714f00565f69c457",
+   "endret": "2026-12-02"
   },
   "forskrift/2026-11-27-2507": {
    "fil": "data/forskrifter/2026/forskrift-2026-11-27-2507.json",
@@ -41368,6 +41288,22 @@
    "korttittel": "Endr. i kringkastingsforskriften",
    "sha256": "95c3da1f2f6fc2aa4852af1e1371e7d01d269f9567a464183fa25aef4ccef647",
    "endret": "2026-11-28"
+  },
+  "forskrift/2026-11-27-2556": {
+   "fil": "data/forskrifter/2026/forskrift-2026-11-27-2556.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om justering av karbonpris ved import av varer til EØS (CBAM-forskriften)",
+   "korttittel": "CBAM-forskriften",
+   "sha256": "8f6020caae0287f23018a75ace071339d40cecc50c038632dfdd904ae7a5dedb",
+   "endret": "2026-12-02"
+  },
+  "forskrift/2026-11-30-2560": {
+   "fil": "data/forskrifter/2026/forskrift-2026-11-30-2560.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om midlertidig bruk av utenlandsregistrert motorvogn (midlertidigforskriften)",
+   "korttittel": "Midlertidigforskriften",
+   "sha256": "95984ed2eb9ce2b469b9bb372fa41e54fb25d73917200161980417f240e972fb",
+   "endret": "2026-12-02"
   },
   "lov/1687-04-15": {
    "fil": "data/lover/1687/lov-1687-04-15.json",
@@ -44654,8 +44590,8 @@
    "type": "lov",
    "tittel": "Lov om verdipapirhandel (verdipapirhandelloven)",
    "korttittel": "Verdipapirhandelloven – vphl",
-   "sha256": "fbb8458d83bf9c64e732c89f0c9f0b867571e5cc4063a8b96232c2dd96cd5588",
-   "endret": "2026-11-13"
+   "sha256": "e8c69f94eb34d6c2f750a8eb6c2a01fd1aba7fcf6a7a2e7fc7336b01a5c8c753",
+   "endret": "2026-12-02"
   },
   "lov/2007-06-29-81": {
    "fil": "data/lover/2007/lov-2007-06-29-81.json",
@@ -45246,8 +45182,8 @@
    "type": "lov",
    "tittel": "Lov om forvaltning av alternative investeringsfond",
    "korttittel": "AIF-loven",
-   "sha256": "3ce4d8c8fd1d1797629682ef664469be2e907f182005f0fa8e77b94f7f8da4b9",
-   "endret": "2026-11-14"
+   "sha256": "60d9347326af62a90c96cadab8b42573b8c6a642a028040f25700cddf5a3de73",
+   "endret": "2026-12-02"
   },
   "lov/2014-06-20-30": {
    "fil": "data/lover/2014/lov-2014-06-20-30.json",
@@ -45518,8 +45454,8 @@
    "type": "lov",
    "tittel": "Lov om EØS-finanstilsyn",
    "korttittel": "Lov om EØS-finanstilsyn",
-   "sha256": "53558460256505cf79d20c231d3c07af18acfb9ae21bfc5f66a775e1055ea786",
-   "endret": "2026-11-13"
+   "sha256": "7226e3c270d5f96ee10270ff317d699f74f93f6c746595e93a8f435253fd1f4b",
+   "endret": "2026-12-02"
   },
   "lov/2016-06-17-44": {
    "fil": "data/lover/2016/lov-2016-06-17-44.json",
@@ -47118,8 +47054,8 @@
    "type": "lov",
    "tittel": "Lov om endringer i verdipapirhandelloven mv. (kapitalkrav for verdipapirforetak)",
    "korttittel": "Endringslov til verdipapirhandelloven mv.",
-   "sha256": "6b19b0d91a9ea8030bb0aa1863ef64624931e27380099cfd2b4500e424cebd33",
-   "endret": "2026-11-13"
+   "sha256": "187a6a676cc23028eac4a36b3ff9f87ce607169ddb11998b99cf7494c2793033",
+   "endret": "2026-12-02"
   },
   "lov/2026-03-06-8": {
    "fil": "data/lover/2026/lov-2026-03-06-8.json",

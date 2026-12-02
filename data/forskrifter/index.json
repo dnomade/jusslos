@@ -725,7 +725,7 @@
   "id": "forskrift/2023-10-24-1699",
   "fil": "2023/forskrift-2023-10-24-1699.json",
   "sist_endret": "2026-12-01",
-  "endret_i_repo": "2026-12-01"
+  "endret_i_repo": "2026-12-02"
  },
  {
   "tittel": "Forskrift om adgang for viderekomne veterinærstudenter til å utføre kortvarig assistenttjeneste",
@@ -3077,7 +3077,7 @@
   "id": "forskrift/1987-09-04-856",
   "fil": "1987/forskrift-1987-09-04-856.json",
   "sist_endret": "2025-06-26",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-02"
  },
  {
   "tittel": "Forskrift om bygging av skip",
@@ -3785,11 +3785,11 @@
  },
  {
   "tittel": "Forskrift om eksport av forsvarsmateriell, flerbruksvarer, teknologi og tjenester",
-  "korttittel": "Forskrift om eksport av forsvarsmateriell mv.",
+  "korttittel": "Eksportkontrollforskriften – ekf.",
   "id": "forskrift/2013-06-19-718",
   "fil": "2013/forskrift-2013-06-19-718.json",
-  "sist_endret": "2026-07-13",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-11-26",
+  "endret_i_repo": "2026-12-02"
  },
  {
   "tittel": "Forskrift om eksport av luftfartøy, flymotor og flypropell",
@@ -3981,7 +3981,7 @@
   "id": "forskrift/2011-12-16-1398",
   "fil": "2011/forskrift-2011-12-16-1398.json",
   "sist_endret": "2026-01-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-02"
  },
  {
   "tittel": "Forskrift om elsikkerhet i elektronisk kommunikasjonsnett",
@@ -4088,14 +4088,6 @@
   "endret_i_repo": "2026-11-18"
  },
  {
-  "tittel": "Forskrift om endring i ERS-forskriften og opphevelse av forskrift om kystfiskeappen",
-  "korttittel": null,
-  "id": "forskrift/2025-12-01-2374",
-  "fil": "2025/forskrift-2025-12-01-2374.json",
-  "sist_endret": "2026-01-01",
-  "endret_i_repo": "2026-11-13"
- },
- {
   "tittel": "Forskrift om endring i forordning om Den europeiske banktilsynsmyndighet om lokalisering av tilsynsmyndigheten",
   "korttittel": "Endr. i forordning om Den europeiske banktilsynsmyndighet om lokalisering av tilsynsmyndigheten",
   "id": "forskrift/2021-07-02-2339",
@@ -4136,22 +4128,6 @@
   "endret_i_repo": "2026-11-13"
  },
  {
-  "tittel": "Forskrift om endring i forskrift om 12/100 for spesialtransport på riks-, fylkes- og kommunale veger",
-  "korttittel": "Endr. i veglister 12/100 spesialtransport",
-  "id": "forskrift/2026-11-25-2504",
-  "fil": "2026/forskrift-2026-11-25-2504.json",
-  "sist_endret": "2026-12-01",
-  "endret_i_repo": "2026-12-01"
- },
- {
-  "tittel": "Forskrift om endring i forskrift om 12/65 for mobilkran, betongpumpebil og liftbil på riks-, fylkes- og kommunale veger",
-  "korttittel": "Endr. i veglister 12/65 mobilkran m.m.",
-  "id": "forskrift/2026-11-25-2505",
-  "fil": "2026/forskrift-2026-11-25-2505.json",
-  "sist_endret": "2026-12-01",
-  "endret_i_repo": "2026-12-01"
- },
- {
   "tittel": "Forskrift om endring i forskrift om adopsjon",
   "korttittel": null,
   "id": "forskrift/2026-10-19-2079",
@@ -4184,14 +4160,6 @@
   "endret_i_repo": "2026-11-13"
  },
  {
-  "tittel": "Forskrift om endring i forskrift om bruk av kjøretøy",
-  "korttittel": null,
-  "id": "forskrift/2026-01-21-71",
-  "fil": "2026/forskrift-2026-01-21-71.json",
-  "sist_endret": "2026-02-01",
-  "endret_i_repo": "2026-11-13"
- },
- {
   "tittel": "Forskrift om endring i forskrift om bruk av personlig verneutstyr under kjøring med motorvogn",
   "korttittel": null,
   "id": "forskrift/2026-11-03-2260",
@@ -4206,6 +4174,22 @@
   "fil": "2022/forskrift-2022-12-22-2501.json",
   "sist_endret": "2022-12-22 – 2023-07-01",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Forskrift om endring i forskrift om bygging av flyttbare innretninger, forskrift om risikoanalyse for flyttbare innretninger og forskrift om sikringstiltak mot brann og eksplosjon på flyttbare innretninger",
+  "korttittel": null,
+  "id": "forskrift/2026-11-25-2553",
+  "fil": "2026/forskrift-2026-11-25-2553.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-02"
+ },
+ {
+  "tittel": "Forskrift om endring i forskrift om elsertifikater",
+  "korttittel": null,
+  "id": "forskrift/2026-11-16-2551",
+  "fil": "2026/forskrift-2026-11-16-2551.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-02"
  },
  {
   "tittel": "Forskrift om endring i forskrift om EU-gjødselvarer",
@@ -4293,14 +4277,6 @@
   "id": "forskrift/2026-10-02-1999",
   "fil": "2026/forskrift-2026-10-02-1999.json",
   "sist_endret": "2026-10-02, 2027-07-01",
-  "endret_i_repo": "2026-11-13"
- },
- {
-  "tittel": "Forskrift om endring i forskrift om graden philosophiae doctor (ph.d.) ved Handelshøyskolen BI",
-  "korttittel": null,
-  "id": "forskrift/2026-03-11-396",
-  "fil": "2026/forskrift-2026-03-11-396.json",
-  "sist_endret": "2026-08-01",
   "endret_i_repo": "2026-11-13"
  },
  {
@@ -4400,14 +4376,6 @@
   "endret_i_repo": "2026-11-13"
  },
  {
-  "tittel": "Forskrift om endring i forskrift om krav til utdanning, etterutdanning og godkjenning av trafikklærere (trafikklærerforskriften)",
-  "korttittel": "Endr. i trafikklærerforskriften",
-  "id": "forskrift/2026-06-22-1210",
-  "fil": "2026/forskrift-2026-06-22-1210.json",
-  "sist_endret": "2026-07-01",
-  "endret_i_repo": "2026-11-13"
- },
- {
   "tittel": "Forskrift om endring i forskrift om luftromsorganisering",
   "korttittel": null,
   "id": "forskrift/2026-09-28-1930",
@@ -4424,14 +4392,6 @@
   "endret_i_repo": "2026-11-13"
  },
  {
-  "tittel": "Forskrift om endring i forskrift om modulvogntog på riks-, fylkes- og kommunale veger",
-  "korttittel": "Endr. i veglister modulvogntog",
-  "id": "forskrift/2026-11-25-2502",
-  "fil": "2026/forskrift-2026-11-25-2502.json",
-  "sist_endret": "2026-12-01",
-  "endret_i_repo": "2026-12-01"
- },
- {
   "tittel": "Forskrift om endring i forskrift om nasjonal løsning for tilgjengeliggjøring av helsedata",
   "korttittel": null,
   "id": "forskrift/2026-11-03-2261",
@@ -4446,14 +4406,6 @@
   "fil": "2025/forskrift-2025-06-13-1017.json",
   "sist_endret": "2026-01-01, 2027-01-01",
   "endret_i_repo": "2026-11-13"
- },
- {
-  "tittel": "Forskrift om endring i forskrift om normaltransport på riks-, fylkes- og kommunale veger",
-  "korttittel": "Endr. i veglister normaltransport",
-  "id": "forskrift/2026-11-25-2500",
-  "fil": "2026/forskrift-2026-11-25-2500.json",
-  "sist_endret": "2026-12-01",
-  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om endring i forskrift om offentlige kontrollprogrammer for rester av plantevernmidler i næringsmidler og fôrvarer og forskrift om rester av plantevernmidler i næringsmidler og fôrvarer",
@@ -4536,28 +4488,12 @@
   "endret_i_repo": "2026-11-13"
  },
  {
-  "tittel": "Forskrift om endring i forskrift om sikkerhet ved leketøy (leketøyforskriften)",
-  "korttittel": "Endr. i leketøyforskriften",
-  "id": "forskrift/2026-05-07-763",
-  "fil": "2026/forskrift-2026-05-07-763.json",
-  "sist_endret": "2026-08-29",
-  "endret_i_repo": "2026-11-13"
- },
- {
   "tittel": "Forskrift om endring i forskrift om sikkerhetsklarering og annen klarering (klareringsforskriften)",
   "korttittel": "Endr. i klareringsforskriften",
   "id": "forskrift/2026-10-16-2069",
   "fil": "2026/forskrift-2026-10-16-2069.json",
   "sist_endret": "2027-01-01",
   "endret_i_repo": "2026-11-13"
- },
- {
-  "tittel": "Forskrift om endring i forskrift om spesialtransport på riks-, fylkes- og kommunale veger",
-  "korttittel": "Endr. i veglister spesialtransport",
-  "id": "forskrift/2026-11-25-2503",
-  "fil": "2026/forskrift-2026-11-25-2503.json",
-  "sist_endret": "2026-12-01",
-  "endret_i_repo": "2026-12-01"
  },
  {
   "tittel": "Forskrift om endring i forskrift om statlige fartsgrenser på sjøen",
@@ -4597,14 +4533,6 @@
   "id": "forskrift/2026-09-21-2199",
   "fil": "2026/forskrift-2026-09-21-2199.json",
   "sist_endret": "2027-01-01",
-  "endret_i_repo": "2026-11-13"
- },
- {
-  "tittel": "Forskrift om endring i forskrift om taubaner (taubaneforskriften)",
-  "korttittel": "Endr. i taubaneforskriften",
-  "id": "forskrift/2025-12-08-2457",
-  "fil": "2025/forskrift-2025-12-08-2457.json",
-  "sist_endret": "2026-01-01",
   "endret_i_repo": "2026-11-13"
  },
  {
@@ -4664,14 +4592,6 @@
   "endret_i_repo": "2026-11-13"
  },
  {
-  "tittel": "Forskrift om endring i forskrift om tømmertransport på riks-, fylkes- og kommunale veger",
-  "korttittel": "Endr. i veglister tømmertransport",
-  "id": "forskrift/2026-11-25-2501",
-  "fil": "2026/forskrift-2026-11-25-2501.json",
-  "sist_endret": "2026-12-01",
-  "endret_i_repo": "2026-12-01"
- },
- {
   "tittel": "Forskrift om endring i forskrift om utføring av aktiviteter i petroleumsvirksomheten (aktivitetsforskriften)",
   "korttittel": "Endr. i aktivitetsforskriften",
   "id": "forskrift/2024-12-18-3263",
@@ -4685,14 +4605,6 @@
   "id": "forskrift/2019-12-06-1646",
   "fil": "2019/forskrift-2019-12-06-1646.json",
   "sist_endret": "2020-10-15",
-  "endret_i_repo": "2026-11-13"
- },
- {
-  "tittel": "Forskrift om endring i forskrift om yrkestransport med motorvogn og fartøy (yrkestransportforskriften)",
-  "korttittel": "Endr. i yrkestransportforskriften",
-  "id": "forskrift/2026-01-29-108",
-  "fil": "2026/forskrift-2026-01-29-108.json",
-  "sist_endret": "2026-02-01",
   "endret_i_repo": "2026-11-13"
  },
  {
@@ -4742,14 +4654,6 @@
   "fil": "2026/forskrift-2026-11-19-2431.json",
   "sist_endret": "2027-01-01",
   "endret_i_repo": "2026-11-24"
- },
- {
-  "tittel": "Forskrift om endring i rettsgebyrforskriften",
-  "korttittel": "Endr. i rettsgebyrforskriften",
-  "id": "forskrift/2025-12-17-2649",
-  "fil": "2025/forskrift-2025-12-17-2649.json",
-  "sist_endret": "2026-01-01",
-  "endret_i_repo": "2026-11-13"
  },
  {
   "tittel": "Forskrift om endring i skattebetalingsforskriften",
@@ -7512,6 +7416,14 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Forskrift om gebyr for behandling av private planforslag i Longyearbyen",
+  "korttittel": null,
+  "id": "forskrift/2026-11-18-2552",
+  "fil": "2026/forskrift-2026-11-18-2552.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-02"
+ },
+ {
   "tittel": "Forskrift om gebyr for brudd på røykeforbudet i private kjøretøy med barn til stede",
   "korttittel": null,
   "id": "forskrift/2025-12-12-2511",
@@ -10264,6 +10176,14 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Forskrift om justering av karbonpris ved import av varer til EØS (CBAM-forskriften)",
+  "korttittel": "CBAM-forskriften",
+  "id": "forskrift/2026-11-27-2556",
+  "fil": "2026/forskrift-2026-11-27-2556.json",
+  "sist_endret": "2026-12-01",
+  "endret_i_repo": "2026-12-02"
+ },
+ {
   "tittel": "Forskrift om justering av konsesjonsavgifter, årlige erstatninger og fond m.v. i medhold av vassdragslovgivningen",
   "korttittel": "Konsesjonsavgifter m.v. etter vassdragslovgivningen",
   "id": "forskrift/1987-12-04-945",
@@ -10372,8 +10292,8 @@
   "korttittel": "CRR/CRD-forskriften",
   "id": "forskrift/2014-08-22-1097",
   "fil": "2014/forskrift-2014-08-22-1097.json",
-  "sist_endret": "2026-11-19",
-  "endret_i_repo": "2026-11-24"
+  "sist_endret": "2026-11-27",
+  "endret_i_repo": "2026-12-02"
  },
  {
   "tittel": "Forskrift om kart over underjords- og dagbruddsanlegg",
@@ -11797,7 +11717,7 @@
   "id": "forskrift/1997-02-28-153",
   "fil": "1997/forskrift-1997-02-28-153.json",
   "sist_endret": "2026-01-01",
-  "endret_i_repo": "2026-12-01"
+  "endret_i_repo": "2026-12-02"
  },
  {
   "tittel": "Forskrift om kryptosikkerhet",
@@ -12758,6 +12678,14 @@
   "fil": "2023/forskrift-2023-08-08-1312.json",
   "sist_endret": "2024-01-01",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Forskrift om midlertidig bruk av utenlandsregistrert motorvogn (midlertidigforskriften)",
+  "korttittel": "Midlertidigforskriften",
+  "id": "forskrift/2026-11-30-2560",
+  "fil": "2026/forskrift-2026-11-30-2560.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-02"
  },
  {
   "tittel": "Forskrift om midlertidig bruk av utenlandsregistrert motorvogn i Norge",
@@ -18325,7 +18253,7 @@
   "id": "forskrift/1993-12-22-1239",
   "fil": "1993/forskrift-1993-12-22-1239.json",
   "sist_endret": "2022-01-24",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-02"
  },
  {
   "tittel": "Forskrift om risikostyring og internkontroll",
@@ -19341,7 +19269,7 @@
   "id": "forskrift/1984-01-31-227",
   "fil": "1984/forskrift-1984-01-31-227.json",
   "sist_endret": "2025-06-26",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-02"
  },
  {
   "tittel": "Forskrift om sikringstiltak mot brann på fiske- og fangstfartøy",
@@ -22092,8 +22020,8 @@
   "korttittel": null,
   "id": "forskrift/2025-11-02-2228",
   "fil": "2025/forskrift-2025-11-02-2228.json",
-  "sist_endret": "2025-11-10",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-01",
+  "endret_i_repo": "2026-12-02"
  },
  {
   "tittel": "Forskrift om tilskudd til nitrogenfjerning ved avløpsrenseanlegg",
@@ -24788,8 +24716,8 @@
   "korttittel": "Våpenforskrifta",
   "id": "forskrift/2021-05-07-1452",
   "fil": "2021/forskrift-2021-05-07-1452.json",
-  "sist_endret": "2026-07-02",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-01",
+  "endret_i_repo": "2026-12-02"
  },
  {
   "tittel": "Forskrift om York–Antwerpen-reglene 2016 som fravikelige regler for felleshavarioppgjør",

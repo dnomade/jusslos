@@ -6,7 +6,7 @@
  "departement": [
   "Finansdepartementet"
  ],
- "ikraft": "Kongen bestemmer",
+ "ikraft": "2027-01-01, Kongen bestemmer",
  "endrer": "lov/2007-06-29-75\nlov/2014-06-20-28\nlov/2015-04-10-17\nlov/2016-06-17-30",
  "rettsomrade": [
   "Bank, finans og regnskapsrett > Banker",
@@ -90,9 +90,15 @@
    "innhold": [
     {
      "type": "tekst",
-     "tekst": "1. Loven gjelder fra den tid Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelsene til forskjellig tid.\n2. Departementet kan gi overgangsregler."
+     "tekst": "1. Loven gjelder fra den tid[1] Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelsene til forskjellig tid.\n2. Departementet kan gi overgangsregler."
     }
    ]
+  }
+ ],
+ "fotnoter": [
+  {
+   "nr": "1",
+   "tekst": "Fra 1. januar 2027 for del I, II, IV og V iflg. res. 27 nov 2026 nr. 2561."
   }
  ]
 }
