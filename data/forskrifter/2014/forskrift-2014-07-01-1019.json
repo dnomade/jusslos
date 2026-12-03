@@ -11,11 +11,11 @@
  ],
  "kunngjort_i": "I 2014 hefte 11",
  "ikraft": "2014-09-15",
- "siste_endring_ikraft": "2026-01-01",
+ "siste_endring_ikraft": "2026-11-25",
  "sist_endret_ved": [
   {
-   "ref": "forskrift/2025-12-16-2652",
-   "tekst": "forskrift/2025-12-16-2652 fra 2026-01-01"
+   "ref": "forskrift/2026-11-25-2586",
+   "tekst": "forskrift/2026-11-25-2586"
   }
  ],
  "endrer": "forskrift/2004-12-17-1855\nforskrift/2004-10-11-1341\nforskrift/1992-09-15-700",
@@ -73,7 +73,7 @@
  "kunngjort": "2014-08-05 14:30",
  "siste_rettelse": "2024-01-18 (oppdatert versjon av SOLAS kapittel III)",
  "tittel": "Forskrift om redningsredskaper på skip",
- "annet": "Hjemmel: Fastsatt av Sjøfartsdirektoratet 1. juli 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 6, § 9, § 11, § 19, § 20, § 41 tredje ledd, § 55, § 56, § 59 og § 60, jf. delegeringsvedtak 16. februar 2007 nr. 171 og delegeringsvedtak 31. mai 2007 nr. 590.\nEØS-henvisninger: Melding om tekniske regler er sendt på høring i EØS-området i henhold til kravene i lov 17. desember 2004 nr. 101 om europeisk meldeplikt for tekniske regler m.m. (EØS-høringsloven) § 4 og § 5, jf. forskrift 16 aug 2016 nr. 984. Stillstandsplikten oppheves 17. november 2016.\nEØS-avtalen vedlegg II kap. XIX nr. 1 (direktiv 98/34/EF, som endret ved direktiv 98/48/EF).\nEndret ved forskrifter 5 sep 2014 nr. 1158, 16 des 2014 nr. 1768, 16 aug 2016 nr. 984 (EØS-høring), 14 okt 2016 nr. 1211, 30 aug 2017 nr. 1346 (stadfestelse etter gjennomført EØS-høring), 20 des 2017 nr. 2379, 18 des 2019 nr. 1988 (i kraft 1 jan 2020), 27 mars 2023 nr. 459, 18 des 2023 nr. 2173 (i kraft 1 jan 2024), 26 juni 2025 nr. 1372, 16 des 2025 nr. 2652 (i kraft 1 jan 2026).\nRettelser: 27.08.2015 (ny SOLAS 74 kap III), 25.10.2016 (§ 6 justering av tekst i tabellhodet), 22.07.2019 (SOLAS 74 kapittel III del B regel 7 nr. 2.2 første punktum), 23.10.2019 (SOLAS 74 kapittel III del B regel 6 nr. 2.1.1 og 5.1), 01.09.2021 (SOLAS 74 kapittel III del B avsnitt V regel 37 nr. 9), 18.01.2024 (oppdatert versjon av SOLAS kapittel III).",
+ "annet": "Hjemmel: Fastsatt av Sjøfartsdirektoratet 1. juli 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 6, § 9, § 11, § 19, § 20, § 41 tredje ledd, § 55, § 56, § 59 og § 60, jf. delegeringsvedtak 16. februar 2007 nr. 171 og delegeringsvedtak 31. mai 2007 nr. 590.\nEØS-henvisninger: Melding om tekniske regler er sendt på høring i EØS-området i henhold til kravene i lov 17. desember 2004 nr. 101 om europeisk meldeplikt for tekniske regler m.m. (EØS-høringsloven) § 4 og § 5, jf. forskrift 16 aug 2016 nr. 984. Stillstandsplikten oppheves 17. november 2016.\nEØS-avtalen vedlegg II kap. XIX nr. 1 (direktiv 98/34/EF, som endret ved direktiv 98/48/EF).\nEndret ved forskrifter 5 sep 2014 nr. 1158, 16 des 2014 nr. 1768, 16 aug 2016 nr. 984 (EØS-høring), 14 okt 2016 nr. 1211, 30 aug 2017 nr. 1346 (stadfestelse etter gjennomført EØS-høring), 20 des 2017 nr. 2379, 18 des 2019 nr. 1988 (i kraft 1 jan 2020), 27 mars 2023 nr. 459, 18 des 2023 nr. 2173 (i kraft 1 jan 2024), 26 juni 2025 nr. 1372, 16 des 2025 nr. 2652 (i kraft 1 jan 2026), 25 nov 2026 nr. 2586.\nRettelser: 27.08.2015 (ny SOLAS 74 kap III), 25.10.2016 (§ 6 justering av tekst i tabellhodet), 22.07.2019 (SOLAS 74 kapittel III del B regel 7 nr. 2.2 første punktum), 23.10.2019 (SOLAS 74 kapittel III del B regel 6 nr. 2.1.1 og 5.1), 01.09.2021 (SOLAS 74 kapittel III del B avsnitt V regel 37 nr. 9), 18.01.2024 (oppdatert versjon av SOLAS kapittel III).",
  "refid": "forskrift/2014-07-01-1019",
  "eli": "/eli/forskrift/2014/07/01/1019",
  "url": "https://lovdata.no/dokument/SF/forskrift/2014-07-01-1019",
@@ -111,10 +111,10 @@
    "ledd": [
     "Lasteskip med bruttotonnasje under 200 skal kunne gi alarmsignal for å kalle alle om bord til mønstringsstasjoner og for å sette i gang tiltak som omfattes av alarminstruksen. Alarmsignalet kan gis med skipets fløyte, skipets sirene eller annen tilsvarende lydalarm.",
     "Lasteskip med bruttotonnasje 200 eller mer og alle passasjerskip skal være utstyrt med et hovedalarmsystem som skal oppfylle kravene i SOLAS regel III/6.4.",
-    "Passasjerskip med lengde under 24 meter i innenriksfart unntas kravet i første ledd når alarmsignalet kan gis med skipets fløyte eller sirene."
+    "Passasjerskip med lengde under 24 meter i innenriksfart unntas kravet i andre ledd når alarmsignalet kan gis med skipets fløyte eller sirene."
    ],
    "endringer": [
-    "Endret ved forskrifter 16 des 2014 nr. 1768 (i kraft 1 jan 2015), 16 des 2025 nr. 2652 (i kraft 1 jan 2026)."
+    "Endret ved forskrifter 16 des 2014 nr. 1768 (i kraft 1 jan 2015), 16 des 2025 nr. 2652 (i kraft 1 jan 2026), 25 nov 2026 nr. 2586."
    ]
   },
   {
@@ -318,7 +318,7 @@
    "innhold": [
     {
      "type": "endring",
-     "tekst": "Oppdatert med endringer uten kunngjøring i Norsk Lovtidend 27 aug 2015 og 23 okt 2019, endret ved forskrifter 18 des 2019 nr. 1988 (i kraft 1 jan 2020), 18 des 2023 nr. 2173 (i kraft 1 jan 2024), 26 juni 2025 nr. 1372."
+     "tekst": "Oppdatert med endringer uten kunngjøring i Norsk Lovtidend 27 aug 2015 og 23 okt 2019, endret ved forskrifter 18 des 2019 nr. 1988 (i kraft 1 jan 2020), 18 des 2023 nr. 2173 (i kraft 1 jan 2024), 26 juni 2025 nr. 1372, 25 nov 2026 nr. 2586."
     },
     {
      "type": "tekst",
@@ -998,7 +998,7 @@
   },
   {
    "nr": "33",
-   "tekst": "Det vises til «Revised guidelines for a structure of an integrated system of contingency planning for shipboard emergencies» (resolusjon A.1078(28) og Corr.1)."
+   "tekst": "Det vises til «Revised guidelines for a structure of an integrated system of contingency planning for shipboard emergencies» (resolusjon A.1072(28) og Corr.1)."
   },
   {
    "nr": "34",

@@ -1,5 +1,5 @@
 {
- "dataversjon": "2026-12-02.64e30fa2",
+ "dataversjon": "2026-12-03.5b16d19b",
  "dokumenter": {
   "DEL/forskrift/1957-06-07-3391": {
    "fil": "data/delegeringer/1957/del-forskrift-1957-06-07-3391.json",
@@ -15558,8 +15558,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om sikringstiltak mot brann og eksplosjon på flyttbare innretninger",
    "korttittel": "Forskrift om brannsikring, flyttbare innretninger",
-   "sha256": "add4f1f9e6294f51eb21b3d7c6562b58e18db73b96979a8ebc5d95702d351257",
-   "endret": "2026-12-02"
+   "sha256": "c44c3b7a8a2c47d5805f3394dc9206b5a7ae4fe48451536e5c23a8d4add4a0f6",
+   "endret": "2026-12-03"
   },
   "forskrift/1984-02-13-427": {
    "fil": "data/forskrifter/1984/forskrift-1984-02-13-427.json",
@@ -16006,8 +16006,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om sikkerhetstiltak m.m. på passasjerskip, lasteskip og lektere",
    "korttittel": "Forskrift om sikkerhetstiltak m.m. på skip",
-   "sha256": "0a28af7f0d395053b02542e72e57beb248e6d688eec6796fdeb3942960225db8",
-   "endret": "2026-11-13"
+   "sha256": "45ec33069b75c1ce257585921e790dc1ba601df2e0721ef917598505562d94f7",
+   "endret": "2026-12-03"
   },
   "forskrift/1987-06-30-579": {
    "fil": "data/forskrifter/1987/forskrift-1987-06-30-579.json",
@@ -16022,8 +16022,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om vakthold for dekksavdelingen og maskinavdelingen på norske fiske- og fangstfartøy",
    "korttittel": "Forskrift om vakthold på norske skip",
-   "sha256": "a39007ee54c36203334ae2c81e2123cd32682f3e94feb4fb22dec1a86d75b224",
-   "endret": "2026-11-13"
+   "sha256": "ffb86ea2f81b3f1c3256cbdb717761fe25a2bd59a7d47f10766ae9620c028589",
+   "endret": "2026-12-03"
   },
   "forskrift/1987-07-07-4148": {
    "fil": "data/forskrifter/1987/forskrift-1987-07-07-4148.json",
@@ -18814,8 +18814,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om opptelling og registrering av ombordværende på passasjerskip",
    "korttittel": "Forskrift om passasjerregistrering på skip",
-   "sha256": "40fabfadbd6a255d3a532862d4199b21fc44ba06d27d0cdafae18839794d1cdf",
-   "endret": "2026-11-13"
+   "sha256": "4be678aec8e498c7133c2ba65a579eda776c29085c3eca8ab7b35e2e13e838b1",
+   "endret": "2026-12-03"
   },
   "forskrift/1999-09-07-1048": {
    "fil": "data/forskrifter/1999/forskrift-1999-09-07-1048.json",
@@ -19102,8 +19102,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om konstruksjon, utstyr og drift av fiskefartøy med lengde 15 meter eller mer",
    "korttittel": "Forskrift om konstruksjon, utstyr og drift av fiskefartøy med lengde 15 meter eller mer",
-   "sha256": "34f4659562aee649efec5c0519917c2a99a4f567a946d57c29f516f01f930759",
-   "endret": "2026-11-13"
+   "sha256": "3b5520b1d38eaa934a83ae30e2491819d9aff10551097667d45347668d6a85e0",
+   "endret": "2026-12-03"
   },
   "forskrift/2000-06-23-589": {
    "fil": "data/forskrifter/2000/forskrift-2000-06-23-589.json",
@@ -20886,8 +20886,8 @@
    "type": "forskrift",
    "tittel": "Forskrift til lov om felles regler for det indre marked for naturgass (naturgassforskriften)",
    "korttittel": "Naturgassforskriften",
-   "sha256": "fcdb2f563ace8b8072a9e3d53384926733af2dd70198ca9d58917a588c09ad7b",
-   "endret": "2026-11-13"
+   "sha256": "d09f6ff4b19dc5be0e817f5522d73787e5ceceac4d278d8cffcea4137821b8ba",
+   "endret": "2026-12-03"
   },
   "forskrift/2003-11-14-1353": {
    "fil": "data/forskrifter/2003/forskrift-2003-11-14-1353.json",
@@ -27286,8 +27286,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om helseundersøkelse av arbeidstakere på norske skip og flyttbare innretninger",
    "korttittel": "Forskrift om helseundersøkelse på skip",
-   "sha256": "f55047d5855717d4165b3c325de210dbf7ceec97fcc7f722063645757e5f328a",
-   "endret": "2026-11-13"
+   "sha256": "12298c4a4e48251503e655599900907190fe3f9599ed6526cfff50b1030b05a9",
+   "endret": "2026-12-03"
   },
   "forskrift/2014-06-13-724": {
    "fil": "data/forskrifter/2014/forskrift-2014-06-13-724.json",
@@ -27310,8 +27310,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om særlige regler for skip som er vernet eller fredet og fører flere enn 12 passasjerer",
    "korttittel": "Forskrift om særlige regler for vernede skip mv.",
-   "sha256": "cf1b98c5e6dd73dd63a8715d1926733646011b18855f0a5415235bb34bfc2865",
-   "endret": "2026-11-13"
+   "sha256": "5fea8fb1f84d31ca7fb1dd470b22edd99433a001ba46a3247bef496ce5788f9a",
+   "endret": "2026-12-03"
   },
   "forskrift/2014-06-18-837": {
    "fil": "data/forskrifter/2014/forskrift-2014-06-18-837.json",
@@ -27406,40 +27406,40 @@
    "type": "forskrift",
    "tittel": "Forskrift om redningsredskaper på skip",
    "korttittel": null,
-   "sha256": "fd4b7fa462093b3733114f51f6d904f034e5773c95b6698a6ecfe190f3a9d890",
-   "endret": "2026-11-13"
+   "sha256": "829577321861287e52943b08e6e01d24c69639d389da9fad19120972cfc203a3",
+   "endret": "2026-12-03"
   },
   "forskrift/2014-07-01-1072": {
    "fil": "data/forskrifter/2014/forskrift-2014-07-01-1072.json",
    "type": "forskrift",
    "tittel": "Forskrift om bygging av skip",
    "korttittel": null,
-   "sha256": "eef30862e5a3af0fe96c0026663c4d72db13a1135025b744b5c37a73e171ccb7",
-   "endret": "2026-11-13"
+   "sha256": "16906a96c04e166f4a6b488cbb7b3036fb6456b98c26b7bbd2a9c2b4fe89259d",
+   "endret": "2026-12-03"
   },
   "forskrift/2014-07-01-1099": {
    "fil": "data/forskrifter/2014/forskrift-2014-07-01-1099.json",
    "type": "forskrift",
    "tittel": "Forskrift om brannsikring på skip",
    "korttittel": "Forskrift om brannsikring på skip",
-   "sha256": "eb6f4b16edd1ca7a6b44d62d730eb09c919158420b41d9611f5130dad7788635",
-   "endret": "2026-11-13"
+   "sha256": "2f2a1190d368eac3802733371b009e421fc2c01e7d2c22991341296bc393be4d",
+   "endret": "2026-12-03"
   },
   "forskrift/2014-07-01-944": {
    "fil": "data/forskrifter/2014/forskrift-2014-07-01-944.json",
    "type": "forskrift",
    "tittel": "Forskrift om farlig last på norske skip",
    "korttittel": "Forskrift om farlig last på norske skip",
-   "sha256": "78a0c0c0784aa5eb792b090c5b5a4ba7ef3c8f7db99c3921aee5a02ae3f4afef",
-   "endret": "2026-11-13"
+   "sha256": "c27a4eb4f542be8b35a11ad8fdb582728adbf83c4a24ba779582b12d455b057e",
+   "endret": "2026-12-03"
   },
   "forskrift/2014-07-01-945": {
    "fil": "data/forskrifter/2014/forskrift-2014-07-01-945.json",
    "type": "forskrift",
    "tittel": "Forskrift om frakt av last på norske skip og lektere",
    "korttittel": null,
-   "sha256": "4346e0c423923db57d60f3b388487a72b73c0a11cc637978ab53f32d3f297d6b",
-   "endret": "2026-11-13"
+   "sha256": "70d6bbf2a5a4c70db475b7a91ab9bc57d003b3886c98b147de5bad1e366f4c59",
+   "endret": "2026-12-03"
   },
   "forskrift/2014-07-01-955": {
    "fil": "data/forskrifter/2014/forskrift-2014-07-01-955.json",
@@ -27526,8 +27526,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (CRR/CRD-forskriften)",
    "korttittel": "CRR/CRD-forskriften",
-   "sha256": "a7a3e2dcc43b799f0cd22a248e931c3421bc0c1310b3e48fca3fe0d42abfe1df",
-   "endret": "2026-12-02"
+   "sha256": "f43f18225378df66b02d254ad50217fae9651288681c65740ab79ce63d65f7b4",
+   "endret": "2026-12-03"
   },
   "forskrift/2014-08-22-1121": {
    "fil": "data/forskrifter/2014/forskrift-2014-08-22-1121.json",
@@ -27558,8 +27558,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om navigasjon og navigasjonshjelpemidler for skip og flyttbare innretninger",
    "korttittel": "Forskrift om navigasjonshjelpemidler for skip mv.",
-   "sha256": "3ab91de97b765d4f9ef44b8a878bee58b3bb36c6ed22f243a41fb7d510c8ca75",
-   "endret": "2026-11-13"
+   "sha256": "1ed2348d4cf11057748ae1d7ebd40f7813ac176112da14ed4f65e48341e360dd",
+   "endret": "2026-12-03"
   },
   "forskrift/2014-09-05-1191": {
    "fil": "data/forskrifter/2014/forskrift-2014-09-05-1191.json",
@@ -28430,8 +28430,8 @@
    "type": "forskrift",
    "tittel": "Forskrift til finansforetaksloven om gjennomføring av Solvens II-direktivet (Solvens II-forskriften)",
    "korttittel": "Solvens II-forskriften",
-   "sha256": "a1ff3e06e4428e91eb0cf95642f4673e55a29403b97292d9d7524fa2915164a9",
-   "endret": "2026-11-13"
+   "sha256": "818ec35bbbadb90256dce3ccc3c567504482745c71a8edcb88d5924f0e8682f9",
+   "endret": "2026-12-03"
   },
   "forskrift/2015-09-04-1032": {
    "fil": "data/forskrifter/2015/forskrift-2015-09-04-1032.json",
@@ -28870,8 +28870,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om produksjon og omsetning av fritidsfartøy og vannscootere mv.",
    "korttittel": "Forskrift om produksjon m.m. av fritidsfartøy mv.",
-   "sha256": "0a7548d1e615aaf3c11561e639c1a6b90cd247481f0377eea2849ebf04a85307",
-   "endret": "2026-11-13"
+   "sha256": "8187263499fc696de3657dcb467494f475cb9dde005aef03dac2d7d1aa758570",
+   "endret": "2026-12-03"
   },
   "forskrift/2016-01-19-39": {
    "fil": "data/forskrifter/2016/forskrift-2016-01-19-39.json",
@@ -29310,8 +29310,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om skipsutstyr",
    "korttittel": null,
-   "sha256": "bca4e447e9f0cb5d1d95826a83774460150122e4f40ab765e7dce169e5c4b423",
-   "endret": "2026-11-13"
+   "sha256": "ed7dfa81891630af83a65b49f85b5863e6aabc7c1fd1378dd31facf3d52d6022",
+   "endret": "2026-12-03"
   },
   "forskrift/2016-09-05-1035": {
    "fil": "data/forskrifter/2016/forskrift-2016-09-05-1035.json",
@@ -29494,8 +29494,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om finansforetak og finanskonsern (finansforetaksforskriften)",
    "korttittel": "Finansforetaksforskriften",
-   "sha256": "4c0f472a1e334c07ff6004075600bc9ad52b08b4a9818af977a1b32de6c78014",
-   "endret": "2026-11-13"
+   "sha256": "d335a063f06e022d4917f8bd78429b85c874177aefc0731ee08da5405bedc8eb",
+   "endret": "2026-12-03"
   },
   "forskrift/2016-12-09-1503": {
    "fil": "data/forskrifter/2016/forskrift-2016-12-09-1503.json",
@@ -30174,8 +30174,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om ballastvannbehandling på skip og flyttbare innretninger",
    "korttittel": "Forskrift om ballastvannbehandling på skip mv.",
-   "sha256": "45e4746ecd2319f767e0c639870b5089eb1a21f9f32e69858c3099d13f3c96a6",
-   "endret": "2026-11-13"
+   "sha256": "1f31c2541dada31477f56891d9de2f6e8068758ed7d5bad8be09e05bd8e1f273",
+   "endret": "2026-12-03"
   },
   "forskrift/2017-09-14-1405": {
    "fil": "data/forskrifter/2017/forskrift-2017-09-14-1405.json",
@@ -31430,8 +31430,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om bygging, utrustning og drift av skip i territorialfarvannet ved Svalbard",
    "korttittel": null,
-   "sha256": "f58935b18264b572cd4b29e2e69924f5486db2f77f7f8bf7f163ead9bd930412",
-   "endret": "2026-11-13"
+   "sha256": "2ccdc6c42d9bfa76208829eefa4524ea57efba6bcfed695fa5d0cb73fd4e4f75",
+   "endret": "2026-12-03"
   },
   "forskrift/2019-06-07-714": {
    "fil": "data/forskrifter/2019/forskrift-2019-06-07-714.json",
@@ -34222,8 +34222,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om organisering, bemanning og utrustning av brann- og redningsvesen og nødmeldesentralene (brann- og redningsvesenforskriften)",
    "korttittel": "Brann- og redningsvesenforskriften",
-   "sha256": "d8d8eef51c082928c683743a6ee234b991004bcd74d590ff3becdccacccfc23f",
-   "endret": "2026-11-13"
+   "sha256": "8ea201b9e604d0747f9bc81860fcbf4e30457f9f7f6b8e2050a989fd8e3859f9",
+   "endret": "2026-12-03"
   },
   "forskrift/2021-09-15-2777": {
    "fil": "data/forskrifter/2021/forskrift-2021-09-15-2777.json",
@@ -35678,8 +35678,8 @@
    "type": "forskrift",
    "tittel": "Forskrift til lov om regnskapsførere (regnskapsførerforskriften)",
    "korttittel": "Regnskapsførerforskriften",
-   "sha256": "b074de77233eb48616b9b5488747213dd90aaa659c43905089ac15c6880c05d4",
-   "endret": "2026-11-13"
+   "sha256": "1a405c18ee0194cf0054788d62f61b1725b75f2937328f363f889d884ef05b6a",
+   "endret": "2026-12-03"
   },
   "forskrift/2022-12-16-2272": {
    "fil": "data/forskrifter/2022/forskrift-2022-12-16-2272.json",
@@ -38390,8 +38390,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om innkreving av statlige krav mv. (innkrevingsforskriften)",
    "korttittel": "Innkrevingsforskriften",
-   "sha256": "f7930c71792004eb8c6567b700c3c654488cf7140e7b679c93b17777318bd9fe",
-   "endret": "2026-11-24"
+   "sha256": "022f51259b67daf7906bfba23e123e64bfc925ee2a97568e312363cd608ff740",
+   "endret": "2026-12-03"
   },
   "forskrift/2025-07-01-1397": {
    "fil": "data/forskrifter/2025/forskrift-2025-07-01-1397.json",
@@ -38966,8 +38966,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om opptak til høgare utdanning (opptaksforskrifta)",
    "korttittel": "Opptaksforskrifta",
-   "sha256": "7096cc2495322c37b418e8fd455469d0b089e3bfcc79dc2ee9e32956653c3cb2",
-   "endret": "2026-11-27"
+   "sha256": "4a28ca6b7922d2aee28bfbf5bc3c479fc810caaf9008d3748359c55674f91e32",
+   "endret": "2026-12-03"
   },
   "forskrift/2025-09-15-1843": {
    "fil": "data/forskrifter/2025/forskrift-2025-09-15-1843.json",
@@ -39582,8 +39582,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om regulering av fisket etter torsk, hyse og sei nord for 62 grader nord i 2026",
    "korttittel": null,
-   "sha256": "4da0464239207ba989a755c66fb015d7861a5ca544708271b79e86828ee03523",
-   "endret": "2026-11-13"
+   "sha256": "f07cd35836a314b887c72d930f0ebee69e3e2437eaab33b76db534e1356a3dd9",
+   "endret": "2026-12-03"
   },
   "forskrift/2025-12-19-2828": {
    "fil": "data/forskrifter/2025/forskrift-2025-12-19-2828.json",
@@ -41217,6 +41217,14 @@
    "sha256": "73d921613a81478056f425c99ea954e7949979e8d22fc4bc3106e22befb2aa6f",
    "endret": "2026-12-02"
   },
+  "forskrift/2026-11-18-2585": {
+   "fil": "data/forskrifter/2026/forskrift-2026-11-18-2585.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift til lov om felles regler for det indre marked for naturgass (naturgassforskriften)",
+   "korttittel": "Endr. i naturgassforskriften",
+   "sha256": "574569e85d7d4f59f942f28c6cccc19567d67e5e970c6d6f7f1c76a92e5d723f",
+   "endret": "2026-12-03"
+  },
   "forskrift/2026-11-19-2431": {
    "fil": "data/forskrifter/2026/forskrift-2026-11-19-2431.json",
    "type": "forskrift",
@@ -41304,6 +41312,38 @@
    "korttittel": "Midlertidigforskriften",
    "sha256": "95984ed2eb9ce2b469b9bb372fa41e54fb25d73917200161980417f240e972fb",
    "endret": "2026-12-02"
+  },
+  "forskrift/2026-11-30-2590": {
+   "fil": "data/forskrifter/2026/forskrift-2026-11-30-2590.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om finansforetak og finanskonsern (finansforetaksforskriften)",
+   "korttittel": "Endr. i finansforetaksforskriften",
+   "sha256": "59c0744c7d8e61cc5198e1c4d52891999b43172aca9fcf93dd8bec97fa259655",
+   "endret": "2026-12-03"
+  },
+  "forskrift/2026-12-01-2593": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-01-2593.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om regulering av fisket etter dyphavsarter i NEAFCs reguleringsområde i 2027",
+   "korttittel": null,
+   "sha256": "3af5a949d4c7793b9a8a647c2ce3f9da18b71498c76b8c8e2dbae84a8ffb61d5",
+   "endret": "2026-12-03"
+  },
+  "forskrift/2026-12-01-2595": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-01-2595.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i innkrevingsforskriften",
+   "korttittel": "Endr. i innkrevingsforskriften",
+   "sha256": "f1b76482b7439512f50e380eddbc1887a5c8abf240dead4241d5d1ff2eb4b18c",
+   "endret": "2026-12-03"
+  },
+  "forskrift/2026-12-01-2596": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-01-2596.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift til lov om regnskapsførere (regnskapsførerforskriften)",
+   "korttittel": "Endr. i regnskapsførerforskriften",
+   "sha256": "9e1553adcba3486e95433d3ec99e0109c9f34ad14ae04680e59e60e4cf89665a",
+   "endret": "2026-12-03"
   },
   "lov/1687-04-15": {
    "fil": "data/lover/1687/lov-1687-04-15.json",

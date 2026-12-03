@@ -11,11 +11,11 @@
  ],
  "kunngjort_i": "I 2014 hefte 11",
  "ikraft": "2014-09-15",
- "siste_endring_ikraft": "2026-01-01",
+ "siste_endring_ikraft": "2026-11-25",
  "sist_endret_ved": [
   {
-   "ref": "forskrift/2025-12-19-2841",
-   "tekst": "forskrift/2025-12-19-2841 fra 2026-01-01"
+   "ref": "forskrift/2026-11-25-2586",
+   "tekst": "forskrift/2026-11-25-2586"
   }
  ],
  "endrer": "forskrift/1992-09-15-695\nforskrift/1987-06-15-505",
@@ -73,7 +73,7 @@
  "kunngjort": "2014-08-15 16:00",
  "siste_rettelse": "2026-01-21 (SOLAS 74 kapittel II-1 oppdatert)",
  "tittel": "Forskrift om bygging av skip",
- "annet": "Hjemmel: Fastsatt av Sjøfartsdirektoratet 1. juli 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 2, § 6, § 9, § 11, § 21, § 28a, § 29, § 30 og § 45 jf. delegeringsvedtak 16. februar 2007 nr. 171, delegeringsvedtak 31. mai 2007 nr. 590 og delegeringsvedtak 19. august 2013 nr. 1002.\nEØS-henvisninger: EØS-avtalen vedlegg II kap. XIX nr. 1 (direktiv 98/34/EF som endret ved direktiv 98/48/EF),\nvedlegg XIII nr. 55b (direktiv 2009/15/EF endret ved direktiv 2014/111/EU, nr. 56cb (direktiv 2003/25/EF som endret ved direktiv 2005/12/EF og direktiv (EU) 2023/946) og nr. 56f (direktiv 2009/45/EF som endret ved direktiv 2010/36/EU).\nEndret ved forskrifter 5 sep 2014 nr. 1158, 19 des 2014 nr. 1853, 7 des 2015 nr. 1628, 18 des 2015 nr. 1769, 29 juni 2016 nr. 850, 27 des 2016 nr. 1884, 19 des 2019 nr. 2214 (i kraft 1 jan 2020), 24 jan 2022 nr. 118, 27 mars 2023 nr. 459, 18 des 2023 nr. 2173 (i kraft 1 jan 2024), 3 des 2024 nr. 3131 (i kraft 5 des 2024), 26 juni 2025 nr. 1372, 24 juni 2025 nr. 1309 (i kraft 1 aug 2025, EØS-henvisninger), 24 sep 2025 nr. 1917 (EØS-henvisninger), 19 des 2025 nr. 2841 (i kraft 1 jan 2026, bl.a hjemmel).\nRettelser: 27.01.2016 (oppdatert SOLAS-vedlegg), 18.10.2021 (tegnsetting i lister tilpasset universell utforming), 20.10.2021 (tilføyd Norsk ikke-autorativ oversettelse av MSC.1 Circ.735), 11.08.2023 (matematiske formler tilpasset universell utforming), 26.02.2024 (SOLAS 74 kapittel II-1 oppdatert), 21.01.2026 (SOLAS 74 kapittel II-1 oppdatert).",
+ "annet": "Hjemmel: Fastsatt av Sjøfartsdirektoratet 1. juli 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 2, § 6, § 9, § 11, § 21, § 28a, § 29, § 30 og § 45 jf. delegeringsvedtak 16. februar 2007 nr. 171, delegeringsvedtak 31. mai 2007 nr. 590 og delegeringsvedtak 19. august 2013 nr. 1002.\nEØS-henvisninger: EØS-avtalen vedlegg II kap. XIX nr. 1 (direktiv 98/34/EF som endret ved direktiv 98/48/EF),\nvedlegg XIII nr. 55b (direktiv 2009/15/EF endret ved direktiv 2014/111/EU, nr. 56cb (direktiv 2003/25/EF som endret ved direktiv 2005/12/EF og direktiv (EU) 2023/946) og nr. 56f (direktiv 2009/45/EF som endret ved direktiv 2010/36/EU).\nEndret ved forskrifter 5 sep 2014 nr. 1158, 19 des 2014 nr. 1853, 7 des 2015 nr. 1628, 18 des 2015 nr. 1769, 29 juni 2016 nr. 850, 27 des 2016 nr. 1884, 19 des 2019 nr. 2214 (i kraft 1 jan 2020), 24 jan 2022 nr. 118, 27 mars 2023 nr. 459, 18 des 2023 nr. 2173 (i kraft 1 jan 2024), 3 des 2024 nr. 3131 (i kraft 5 des 2024), 26 juni 2025 nr. 1372, 24 juni 2025 nr. 1309 (i kraft 1 aug 2025, EØS-henvisninger), 24 sep 2025 nr. 1917 (EØS-henvisninger), 19 des 2025 nr. 2841 (i kraft 1 jan 2026, bl.a hjemmel), 25 nov 2026 nr. 2586.\nRettelser: 27.01.2016 (oppdatert SOLAS-vedlegg), 18.10.2021 (tegnsetting i lister tilpasset universell utforming), 20.10.2021 (tilføyd Norsk ikke-autorativ oversettelse av MSC.1 Circ.735), 11.08.2023 (matematiske formler tilpasset universell utforming), 26.02.2024 (SOLAS 74 kapittel II-1 oppdatert), 21.01.2026 (SOLAS 74 kapittel II-1 oppdatert).",
  "refid": "forskrift/2014-07-01-1072",
  "eli": "/eli/forskrift/2014/07/01/1072",
  "url": "https://lovdata.no/dokument/SF/forskrift/2014-07-01-1072",
@@ -1167,35 +1167,27 @@
    "innhold": [
     {
      "type": "endring",
-     "tekst": "Endret ved forskrifter 7 des 2015 nr. 1628 (i kraft 1 jan 2016), 19 des 2019 nr. 2214 (i kraft 1 jan 2020), 18 des 2023 nr. 2173 (i kraft 1 jan 2024), 26 juni 2025 nr. 1372, 19 des 2025 nr. 2841 (i kraft 1 jan 2026)."
+     "tekst": "Endret ved forskrifter 7 des 2015 nr. 1628 (i kraft 1 jan 2016), 19 des 2019 nr. 2214 (i kraft 1 jan 2020), 18 des 2023 nr. 2173 (i kraft 1 jan 2024), 26 juni 2025 nr. 1372, 19 des 2025 nr. 2841 (i kraft 1 jan 2026), 25 nov 2026 nr. 2586."
+    },
+    {
+     "type": "tekst",
+     "tekst": "Nedenfor gjengis til informasjon Sjøfartsdirektoratets oversettelse av den internasjonale konvensjonen om sikkerhet for menneskeliv til sjøs, 1974 (SOLAS) kapittel II-1 om bygging – konstruksjon, oppdeling og stabilitet, maskineri og elektriske anlegg, tatt inn i konsolidert utgave 2024 med endringer til og med IMO-resolusjon MSC.532(107)."
     },
     {
      "type": "seksjon",
      "id": "kapittel-14-kapittel-1",
      "navn": "kapI-1",
-     "overskrift": "Norsk ikke-autorativ oversettelse av SOLAS 1974 kapittel II-1 sist endret ved IMO-resolusjon MSC.532(107)",
-     "innhold": [
-      {
-       "type": "tekst",
-       "tekst": "Nedenfor gjengis til informasjon Sjøfartsdirektoratets oversettelse av den internasjonale konvensjonen om sikkerhet for menneskeliv til sjøs, 1974 (SOLAS) kapittel II-1 om bygging – konstruksjon, oppdeling og stabilitet, maskineri og elektriske anlegg, tatt inn i konsolidert utgave 2024 med endringer til og med IMO-resolusjon MSC.532(107)."
-      }
-     ]
-    },
-    {
-     "type": "seksjon",
-     "id": "kapittel-14-kapittel-2",
-     "navn": "kapI-1",
      "overskrift": "KAPITTEL II-1\nBYGGING – KONSTRUKSJON, OPPDELING OG STABILITET, MASKINERI OG ELEKTRISKE ANLEGG",
      "innhold": [
       {
        "type": "seksjon",
-       "id": "kapittel-14-kapittel-2-kapittel-1",
+       "id": "kapittel-14-kapittel-1-kapittel-1",
        "navn": "delA",
        "overskrift": "Del A\nGenerelle bestemmelser",
        "innhold": [
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-1-kapittel-1",
+         "id": "kapittel-14-kapittel-1-kapittel-1-kapittel-1",
          "navn": "regel1",
          "overskrift": "Regel 1 Anvendelse",
          "innhold": [
@@ -1207,7 +1199,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-1-kapittel-2",
+         "id": "kapittel-14-kapittel-1-kapittel-1-kapittel-2",
          "navn": "regel2",
          "overskrift": "Regel 2 Definisjoner",
          "innhold": [
@@ -1219,7 +1211,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-1-kapittel-3",
+         "id": "kapittel-14-kapittel-1-kapittel-1-kapittel-3",
          "navn": "regel3",
          "overskrift": "Regel 3 Definisjoner til del C, D og E",
          "innhold": [
@@ -1233,13 +1225,13 @@
       },
       {
        "type": "seksjon",
-       "id": "kapittel-14-kapittel-2-kapittel-2",
+       "id": "kapittel-14-kapittel-1-kapittel-2",
        "navn": "kapA-1",
        "overskrift": "Del A-1\nSkipskonstruksjon",
        "innhold": [
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-1",
+         "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-1",
          "navn": "regel3-1",
          "overskrift": "Regel 3-1 Strukturelle, mekaniske og elektriske krav til skip",
          "innhold": [
@@ -1251,7 +1243,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-2",
+         "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-2",
          "navn": "regel3-2",
          "overskrift": "Regel 3-2 Beskyttende overflatebehandling av dedikerte sjøvannsballasttanker i alle typer skip og dobbeltsiderom i bulkskip",
          "innhold": [
@@ -1263,7 +1255,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-3",
+         "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-3",
          "navn": "regel3-3",
          "overskrift": "Regel 3-3 Sikker atkomst til baugen på tankskip",
          "innhold": [
@@ -1275,13 +1267,13 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-4",
+         "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-4",
          "navn": "regel3-4",
          "overskrift": "Regel 3-4 Nødslepearrangementer og -prosedyrer",
          "innhold": [
           {
            "type": "seksjon",
-           "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-4-kapittel-1",
+           "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-4-kapittel-1",
            "navn": "kap1",
            "overskrift": "1 Nødslepearrangementer på tankskip",
            "innhold": [
@@ -1293,7 +1285,7 @@
           },
           {
            "type": "seksjon",
-           "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-4-kapittel-2",
+           "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-4-kapittel-2",
            "navn": "kap2",
            "overskrift": "2 Nødslepeprosedyrer på skip",
            "innhold": [
@@ -1307,7 +1299,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-5",
+         "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-5",
          "navn": "regel3-5",
          "overskrift": "Regel 3-5 Installering av nye materialer som inneholder asbest",
          "innhold": [
@@ -1319,13 +1311,13 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-6",
+         "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-6",
          "navn": "regel3-6",
          "overskrift": "Regel 3-6 Atkomst til og innenfor rom i og forut for lasteområdet på oljetankskip og bulkskip",
          "innhold": [
           {
            "type": "seksjon",
-           "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-6-kapittel-1",
+           "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-6-kapittel-1",
            "navn": "kap1",
            "overskrift": "1 Anvendelse",
            "innhold": [
@@ -1337,7 +1329,7 @@
           },
           {
            "type": "seksjon",
-           "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-6-kapittel-2",
+           "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-6-kapittel-2",
            "navn": "kap2",
            "overskrift": "2 Atkomst til lasterom og andre rom",
            "innhold": [
@@ -1349,7 +1341,7 @@
           },
           {
            "type": "seksjon",
-           "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-6-kapittel-3",
+           "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-6-kapittel-3",
            "navn": "kap3",
            "overskrift": "3 Sikker atkomst til lasterom, lastetanker, ballasttanker og andre rom",
            "innhold": [
@@ -1361,7 +1353,7 @@
           },
           {
            "type": "seksjon",
-           "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-6-kapittel-4",
+           "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-6-kapittel-4",
            "navn": "kap4",
            "overskrift": "4 Atkomstanvisning for skipskonstruksjonen",
            "innhold": [
@@ -1373,7 +1365,7 @@
           },
           {
            "type": "seksjon",
-           "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-6-kapittel-5",
+           "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-6-kapittel-5",
            "navn": "kap5",
            "overskrift": "5 Generelle tekniske spesifikasjoner",
            "innhold": [
@@ -1387,7 +1379,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-7",
+         "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-7",
          "navn": "regel3-7",
          "overskrift": "Regel 3-7 Byggetegninger oppbevart om bord og på land",
          "innhold": [
@@ -1399,7 +1391,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-8",
+         "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-8",
          "navn": "regel3-8",
          "overskrift": "Regel 3-8 Slepe- og fortøyningsutstyr",
          "innhold": [
@@ -1411,7 +1403,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-9",
+         "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-9",
          "navn": "regel3-9",
          "overskrift": "Regel 3-9 Midler for ombord- og ilandstigning",
          "innhold": [
@@ -1423,7 +1415,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-10",
+         "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-10",
          "navn": "regel3-10",
          "overskrift": "Regel 3-10 Målbaserte skipsbyggingsstandarder for bulkskip og oljetankskip",
          "innhold": [
@@ -1435,7 +1427,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-11",
+         "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-11",
          "navn": "regel3-11",
          "overskrift": "Regel 3-11 Korrosjonsbeskyttelse av lasteoljetanker på råoljetankskip",
          "innhold": [
@@ -1447,7 +1439,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-12",
+         "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-12",
          "navn": "regel3-12",
          "overskrift": "Regel 3-12 Vern mot støy",
          "innhold": [
@@ -1459,13 +1451,13 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-13",
+         "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-13",
          "navn": "regel3-13",
          "overskrift": "Regel 3-13[21] Løfteinnretninger og ankerhåndteringsvinsjer",
          "innhold": [
           {
            "type": "seksjon",
-           "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-13-kapittel-1",
+           "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-13-kapittel-1",
            "navn": "kap1",
            "overskrift": "1 Anvendelse",
            "innhold": [
@@ -1477,7 +1469,7 @@
           },
           {
            "type": "seksjon",
-           "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-13-kapittel-2",
+           "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-13-kapittel-2",
            "navn": "kap2",
            "overskrift": "2 Utforming, konstruksjon og installasjon",
            "innhold": [
@@ -1489,7 +1481,7 @@
           },
           {
            "type": "seksjon",
-           "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-13-kapittel-3",
+           "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-13-kapittel-3",
            "navn": "kap3",
            "overskrift": "3 Vedlikehold, drift, inspeksjon og testing",
            "innhold": [
@@ -1501,7 +1493,7 @@
           },
           {
            "type": "seksjon",
-           "id": "kapittel-14-kapittel-2-kapittel-2-kapittel-13-kapittel-4",
+           "id": "kapittel-14-kapittel-1-kapittel-2-kapittel-13-kapittel-4",
            "navn": "kap4",
            "overskrift": "4 Ikke-funksjonelle løfteinnretninger og ankerhåndteringsvinsjer",
            "innhold": [
@@ -1517,13 +1509,13 @@
       },
       {
        "type": "seksjon",
-       "id": "kapittel-14-kapittel-2-kapittel-3",
+       "id": "kapittel-14-kapittel-1-kapittel-3",
        "navn": "delB",
        "overskrift": "Del B\nOppdeling og stabilitet",
        "innhold": [
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-3-kapittel-1",
+         "id": "kapittel-14-kapittel-1-kapittel-3-kapittel-1",
          "navn": "regel4",
          "overskrift": "Regel 4 Generelle bestemmelser",
          "innhold": [
@@ -1537,13 +1529,13 @@
       },
       {
        "type": "seksjon",
-       "id": "kapittel-14-kapittel-2-kapittel-4",
+       "id": "kapittel-14-kapittel-1-kapittel-4",
        "navn": "kapB-1",
        "overskrift": "Del B-1\nStabilitet",
        "innhold": [
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-4-kapittel-1",
+         "id": "kapittel-14-kapittel-1-kapittel-4-kapittel-1",
          "navn": "regel5",
          "overskrift": "Regel 5 Intaktstabilitet",
          "innhold": [
@@ -1555,7 +1547,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-4-kapittel-2",
+         "id": "kapittel-14-kapittel-1-kapittel-4-kapittel-2",
          "navn": "regel5-1",
          "overskrift": "Regel 5-1 Stabilitetsopplysninger som skipsføreren skal motta[32]",
          "innhold": [
@@ -1567,7 +1559,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-4-kapittel-3",
+         "id": "kapittel-14-kapittel-1-kapittel-4-kapittel-3",
          "navn": "regel6",
          "overskrift": "Regel 6 Påkrevd oppdelingsindeks R[34]",
          "innhold": [
@@ -1579,7 +1571,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-4-kapittel-4",
+         "id": "kapittel-14-kapittel-1-kapittel-4-kapittel-4",
          "navn": "regel7",
          "overskrift": "Regel 7 Oppnådd oppdelingsindeks A",
          "innhold": [
@@ -1591,7 +1583,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-4-kapittel-5",
+         "id": "kapittel-14-kapittel-1-kapittel-4-kapittel-5",
          "navn": "regel7-1",
          "overskrift": "Regel 7-1 Beregning av faktor pi",
          "innhold": [
@@ -1603,7 +1595,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-4-kapittel-6",
+         "id": "kapittel-14-kapittel-1-kapittel-4-kapittel-6",
          "navn": "regel7-2",
          "overskrift": "Regel 7-2 Beregning av faktor si",
          "innhold": [
@@ -1615,7 +1607,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-4-kapittel-7",
+         "id": "kapittel-14-kapittel-1-kapittel-4-kapittel-7",
          "navn": "regel7-3",
          "overskrift": "Regel 7-3 Fyllingsgrad",
          "innhold": [
@@ -1627,7 +1619,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-4-kapittel-8",
+         "id": "kapittel-14-kapittel-1-kapittel-4-kapittel-8",
          "navn": "regel8",
          "overskrift": "Regel 8 Særlige stabilitetskrav for passasjerskip",
          "innhold": [
@@ -1639,13 +1631,13 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-4-kapittel-9",
+         "id": "kapittel-14-kapittel-1-kapittel-4-kapittel-9",
          "navn": "regel8-1",
          "overskrift": "Regel 8-1 Systemytelse etter en fyllingsulykke på passasjerskip",
          "innhold": [
           {
            "type": "seksjon",
-           "id": "kapittel-14-kapittel-2-kapittel-4-kapittel-9-kapittel-1",
+           "id": "kapittel-14-kapittel-1-kapittel-4-kapittel-9-kapittel-1",
            "navn": "kap1",
            "overskrift": "1 Anvendelse",
            "innhold": [
@@ -1657,7 +1649,7 @@
           },
           {
            "type": "seksjon",
-           "id": "kapittel-14-kapittel-2-kapittel-4-kapittel-9-kapittel-2",
+           "id": "kapittel-14-kapittel-1-kapittel-4-kapittel-9-kapittel-2",
            "navn": "kap2",
            "overskrift": "2 Tilgang til viktige systemer ved fyllingsskade[37]",
            "innhold": [
@@ -1669,7 +1661,7 @@
           },
           {
            "type": "seksjon",
-           "id": "kapittel-14-kapittel-2-kapittel-4-kapittel-9-kapittel-3",
+           "id": "kapittel-14-kapittel-1-kapittel-4-kapittel-9-kapittel-3",
            "navn": "kap3",
            "overskrift": "3 Driftsinformasjon etter en fyllingsulykke",
            "innhold": [
@@ -1685,13 +1677,13 @@
       },
       {
        "type": "seksjon",
-       "id": "kapittel-14-kapittel-2-kapittel-5",
+       "id": "kapittel-14-kapittel-1-kapittel-5",
        "navn": "kapB-2",
        "overskrift": "Del B-2\nOppdeling, vanntett og værtett integritet",
        "innhold": [
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-5-kapittel-1",
+         "id": "kapittel-14-kapittel-1-kapittel-5-kapittel-1",
          "navn": "regel9",
          "overskrift": "Regel 9 Dobbeltbunner i passasjerskip og andre lasteskip enn tankskip",
          "innhold": [
@@ -1703,7 +1695,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-5-kapittel-2",
+         "id": "kapittel-14-kapittel-1-kapittel-5-kapittel-2",
          "navn": "regel10",
          "overskrift": "Regel 10 Konstruksjon av vanntette skott",
          "innhold": [
@@ -1715,7 +1707,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-5-kapittel-3",
+         "id": "kapittel-14-kapittel-1-kapittel-5-kapittel-3",
          "navn": "regel11",
          "overskrift": "Regel 11 Førstegangsprøving av vanntette skott osv.",
          "innhold": [
@@ -1727,7 +1719,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-5-kapittel-4",
+         "id": "kapittel-14-kapittel-1-kapittel-5-kapittel-4",
          "navn": "regel12",
          "overskrift": "Regel 12 Skarpskott og maskinromskott, akseltunneler osv.",
          "innhold": [
@@ -1739,7 +1731,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-5-kapittel-5",
+         "id": "kapittel-14-kapittel-1-kapittel-5-kapittel-5",
          "navn": "regel13",
          "overskrift": "Regel 13 Åpninger i vanntette avgrensninger under skottdekket på passasjerskip",
          "innhold": [
@@ -1751,7 +1743,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-5-kapittel-6",
+         "id": "kapittel-14-kapittel-1-kapittel-5-kapittel-6",
          "navn": "regel13-1",
          "overskrift": "Regel 13-1 Åpninger i vanntette skott og innvendige dekk på lasteskip",
          "innhold": [
@@ -1763,7 +1755,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-5-kapittel-7",
+         "id": "kapittel-14-kapittel-1-kapittel-5-kapittel-7",
          "navn": "regel14",
          "overskrift": "Regel 14 Passasjerskip som transporterer godskjøretøyer og medfølgende personale",
          "innhold": [
@@ -1775,7 +1767,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-5-kapittel-8",
+         "id": "kapittel-14-kapittel-1-kapittel-5-kapittel-8",
          "navn": "regel15",
          "overskrift": "Regel 15 Åpninger i platehuden under skottdekket på passasjerskip og fribordsdekket på lasteskip",
          "innhold": [
@@ -1787,7 +1779,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-5-kapittel-9",
+         "id": "kapittel-14-kapittel-1-kapittel-5-kapittel-9",
          "navn": "regel15-1",
          "overskrift": "Regel 15-1 Utvendige åpninger på lasteskip",
          "innhold": [
@@ -1799,7 +1791,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-5-kapittel-10",
+         "id": "kapittel-14-kapittel-1-kapittel-5-kapittel-10",
          "navn": "regel16",
          "overskrift": "Regel 16 Konstruksjon og førstegangsprøving av vanntette lukninger",
          "innhold": [
@@ -1811,7 +1803,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-5-kapittel-11",
+         "id": "kapittel-14-kapittel-1-kapittel-5-kapittel-11",
          "navn": "regel16-1",
          "overskrift": "Regel 16-1 Konstruksjon og førstegangsprøving av vanntette dekk, sjakter osv.",
          "innhold": [
@@ -1823,7 +1815,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-5-kapittel-12",
+         "id": "kapittel-14-kapittel-1-kapittel-5-kapittel-12",
          "navn": "regel17",
          "overskrift": "Regel 17 Innvendig vanntett integritet over skottdekket på passasjerskip",
          "innhold": [
@@ -1835,7 +1827,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-5-kapittel-13",
+         "id": "kapittel-14-kapittel-1-kapittel-5-kapittel-13",
          "navn": "regel17-1",
          "overskrift": "Regel 17-1 Skrogets og overbygningers integritet, skadeforhindring og skadekontroll på roro-passasjerskip",
          "innhold": [
@@ -1849,13 +1841,13 @@
       },
       {
        "type": "seksjon",
-       "id": "kapittel-14-kapittel-2-kapittel-6",
+       "id": "kapittel-14-kapittel-1-kapittel-6",
        "navn": "kapB-3",
        "overskrift": "Del B-3\nFastsettelse av oppdelingslastelinje for passasjerskip",
        "innhold": [
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-6-kapittel-1",
+         "id": "kapittel-14-kapittel-1-kapittel-6-kapittel-1",
          "navn": "regel18",
          "overskrift": "Regel 18 Fastsettelse, avmerking og innføring av oppdelingslastelinjer for passasjerskip",
          "innhold": [
@@ -1869,13 +1861,13 @@
       },
       {
        "type": "seksjon",
-       "id": "kapittel-14-kapittel-2-kapittel-7",
+       "id": "kapittel-14-kapittel-1-kapittel-7",
        "navn": "kapB-4",
        "overskrift": "Del B-4\nStabilitetsstyring",
        "innhold": [
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-7-kapittel-1",
+         "id": "kapittel-14-kapittel-1-kapittel-7-kapittel-1",
          "navn": "regel19",
          "overskrift": "Regel 19 Skadekontrollopplysninger[42]",
          "innhold": [
@@ -1887,7 +1879,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-7-kapittel-2",
+         "id": "kapittel-14-kapittel-1-kapittel-7-kapittel-2",
          "navn": "regel19-1",
          "overskrift": "Regel 19-1 Skadekontrolløvelser for passasjerskip",
          "innhold": [
@@ -1899,7 +1891,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-7-kapittel-3",
+         "id": "kapittel-14-kapittel-1-kapittel-7-kapittel-3",
          "navn": "regel20",
          "overskrift": "Regel 20 Lasting av skip",
          "innhold": [
@@ -1911,7 +1903,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-7-kapittel-4",
+         "id": "kapittel-14-kapittel-1-kapittel-7-kapittel-4",
          "navn": "regel21",
          "overskrift": "Regel 21 Periodisk betjening og inspeksjon av vanntette dører osv. på passasjerskip",
          "innhold": [
@@ -1923,7 +1915,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-7-kapittel-5",
+         "id": "kapittel-14-kapittel-1-kapittel-7-kapittel-5",
          "navn": "regel22",
          "overskrift": "Regel 22 Hindring av og kontroll med vanninntrenging osv.",
          "innhold": [
@@ -1935,7 +1927,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-7-kapittel-6",
+         "id": "kapittel-14-kapittel-1-kapittel-7-kapittel-6",
          "navn": "regel22-1",
          "overskrift": "Regel 22-1 Fyllingsdeteksjonssystem for passasjerskip som fører 36 personer eller mer",
          "innhold": [
@@ -1947,7 +1939,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-7-kapittel-7",
+         "id": "kapittel-14-kapittel-1-kapittel-7-kapittel-7",
          "navn": "regel23",
          "overskrift": "Regel 23 Særlige krav til roro-passasjerskip",
          "innhold": [
@@ -1959,7 +1951,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-7-kapittel-8",
+         "id": "kapittel-14-kapittel-1-kapittel-7-kapittel-8",
          "navn": "regel24",
          "overskrift": "Regel 24 Tilleggskrav til hindring av og kontroll med vanninntrenging osv. på lasteskip",
          "innhold": [
@@ -1971,7 +1963,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-7-kapittel-9",
+         "id": "kapittel-14-kapittel-1-kapittel-7-kapittel-9",
          "navn": "regel25",
          "overskrift": "Regel 25 Vannstandsdetektorer på lasteskip med ett enkelt lasterom, unntatt bulkskip",
          "innhold": [
@@ -1983,7 +1975,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-7-kapittel-10",
+         "id": "kapittel-14-kapittel-1-kapittel-7-kapittel-10",
          "navn": "regel25-1",
          "overskrift": "Regel 25-1 Vannstandsdetektorer på lasteskip med flere lasterom, unntatt bulkskip og tankskip",
          "innhold": [
@@ -1997,7 +1989,7 @@
       },
       {
        "type": "seksjon",
-       "id": "kapittel-14-kapittel-2-kapittel-8",
+       "id": "kapittel-14-kapittel-1-kapittel-8",
        "navn": "delC",
        "overskrift": "Del C\nMaskinerianlegg",
        "innhold": [
@@ -2007,7 +1999,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-8-kapittel-1",
+         "id": "kapittel-14-kapittel-1-kapittel-8-kapittel-1",
          "navn": "regel26",
          "overskrift": "Regel 26 Generelle bestemmelser",
          "innhold": [
@@ -2019,7 +2011,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-8-kapittel-2",
+         "id": "kapittel-14-kapittel-1-kapittel-8-kapittel-2",
          "navn": "regel27",
          "overskrift": "Regel 27 Maskineri",
          "innhold": [
@@ -2031,7 +2023,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-8-kapittel-3",
+         "id": "kapittel-14-kapittel-1-kapittel-8-kapittel-3",
          "navn": "regel28",
          "overskrift": "Regel 28 Midler for gang akterover[49]",
          "innhold": [
@@ -2043,7 +2035,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-8-kapittel-4",
+         "id": "kapittel-14-kapittel-1-kapittel-8-kapittel-4",
          "navn": "regel29",
          "overskrift": "Regel 29 Styremaskin[50]",
          "innhold": [
@@ -2055,7 +2047,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-8-kapittel-5",
+         "id": "kapittel-14-kapittel-1-kapittel-8-kapittel-5",
          "navn": "regel30",
          "overskrift": "Regel 30 Tilleggskrav for elektriske og elektrohydrauliske styremaskiner",
          "innhold": [
@@ -2067,7 +2059,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-8-kapittel-6",
+         "id": "kapittel-14-kapittel-1-kapittel-8-kapittel-6",
          "navn": "regel31",
          "overskrift": "Regel 31 Betjeningsinnretninger for maskineri på skip bygget 1. juli 1998 eller senere",
          "innhold": [
@@ -2079,7 +2071,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-8-kapittel-7",
+         "id": "kapittel-14-kapittel-1-kapittel-8-kapittel-7",
          "navn": "regel32",
          "overskrift": "Regel 32 Dampkjeler og fødevannssystemer",
          "innhold": [
@@ -2091,7 +2083,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-8-kapittel-8",
+         "id": "kapittel-14-kapittel-1-kapittel-8-kapittel-8",
          "navn": "regel33",
          "overskrift": "Regel 33 Damprørsystemer",
          "innhold": [
@@ -2103,7 +2095,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-8-kapittel-9",
+         "id": "kapittel-14-kapittel-1-kapittel-8-kapittel-9",
          "navn": "regel34",
          "overskrift": "Regel 34 Trykkluftsystemer",
          "innhold": [
@@ -2115,7 +2107,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-8-kapittel-10",
+         "id": "kapittel-14-kapittel-1-kapittel-8-kapittel-10",
          "navn": "regel35",
          "overskrift": "Regel 35 Ventilasjonssystemer i maskinrom",
          "innhold": [
@@ -2127,7 +2119,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-8-kapittel-11",
+         "id": "kapittel-14-kapittel-1-kapittel-8-kapittel-11",
          "navn": "regel35-1",
          "overskrift": "Regel 35-1 Lensepumpearrangementer",
          "innhold": [
@@ -2139,14 +2131,14 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-8-kapittel-12",
+         "id": "kapittel-14-kapittel-1-kapittel-8-kapittel-12",
          "navn": "regel36",
          "overskrift": "Regel 36[52] Vern mot støy",
          "innhold": []
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-8-kapittel-13",
+         "id": "kapittel-14-kapittel-1-kapittel-8-kapittel-13",
          "navn": "regel37",
          "overskrift": "Regel 37 Samband mellom kommandobro og maskinrom",
          "innhold": [
@@ -2158,7 +2150,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-8-kapittel-14",
+         "id": "kapittel-14-kapittel-1-kapittel-8-kapittel-14",
          "navn": "regel38",
          "overskrift": "Regel 38 Maskinistalarm",
          "innhold": [
@@ -2170,7 +2162,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-8-kapittel-15",
+         "id": "kapittel-14-kapittel-1-kapittel-8-kapittel-15",
          "navn": "regel39",
          "overskrift": "Regel 39 Plassering av nødinstallasjoner i passasjerskip",
          "innhold": [
@@ -2184,7 +2176,7 @@
       },
       {
        "type": "seksjon",
-       "id": "kapittel-14-kapittel-2-kapittel-9",
+       "id": "kapittel-14-kapittel-1-kapittel-9",
        "navn": "delD",
        "overskrift": "Del D\nElektriske installasjoner",
        "innhold": [
@@ -2194,7 +2186,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-9-kapittel-1",
+         "id": "kapittel-14-kapittel-1-kapittel-9-kapittel-1",
          "navn": "regel40",
          "overskrift": "Regel 40 Generelle bestemmelser",
          "innhold": [
@@ -2206,7 +2198,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-9-kapittel-2",
+         "id": "kapittel-14-kapittel-1-kapittel-9-kapittel-2",
          "navn": "regel41",
          "overskrift": "Regel 41 Elektrisk hovedkraftkilde og belysningsanlegg",
          "innhold": [
@@ -2218,7 +2210,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-9-kapittel-3",
+         "id": "kapittel-14-kapittel-1-kapittel-9-kapittel-3",
          "navn": "regel42",
          "overskrift": "Regel 42 Elektrisk nødkraftkilde på passasjerskip",
          "innhold": [
@@ -2230,7 +2222,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-9-kapittel-4",
+         "id": "kapittel-14-kapittel-1-kapittel-9-kapittel-4",
          "navn": "regel42-1",
          "overskrift": "Regel 42-1 Ekstra nødbelysning for roro-passasjerskip",
          "innhold": [
@@ -2242,7 +2234,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-9-kapittel-5",
+         "id": "kapittel-14-kapittel-1-kapittel-9-kapittel-5",
          "navn": "regel43",
          "overskrift": "Regel 43 Elektrisk nødkraftkilde på lasteskip",
          "innhold": [
@@ -2254,7 +2246,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-9-kapittel-6",
+         "id": "kapittel-14-kapittel-1-kapittel-9-kapittel-6",
          "navn": "regel44",
          "overskrift": "Regel 44 Startarrangementer for nødgeneratorsett",
          "innhold": [
@@ -2266,7 +2258,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-9-kapittel-7",
+         "id": "kapittel-14-kapittel-1-kapittel-9-kapittel-7",
          "navn": "regel45",
          "overskrift": "Regel 45 Sikkerhetstiltak mot støt, brann og andre farer som skyldes elektrisitet",
          "innhold": [
@@ -2280,7 +2272,7 @@
       },
       {
        "type": "seksjon",
-       "id": "kapittel-14-kapittel-2-kapittel-10",
+       "id": "kapittel-14-kapittel-1-kapittel-10",
        "navn": "delE",
        "overskrift": "Del E\nTilleggskrav for periodisk ubemannede maskinrom",
        "innhold": [
@@ -2290,7 +2282,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-10-kapittel-1",
+         "id": "kapittel-14-kapittel-1-kapittel-10-kapittel-1",
          "navn": "regel46",
          "overskrift": "Regel 46 Generelle bestemmelser",
          "innhold": [
@@ -2302,7 +2294,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-10-kapittel-2",
+         "id": "kapittel-14-kapittel-1-kapittel-10-kapittel-2",
          "navn": "regel47",
          "overskrift": "Regel 47 Brannsikring",
          "innhold": [
@@ -2314,7 +2306,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-10-kapittel-3",
+         "id": "kapittel-14-kapittel-1-kapittel-10-kapittel-3",
          "navn": "regel48",
          "overskrift": "Regel 48 Beskyttelse mot fylling",
          "innhold": [
@@ -2326,7 +2318,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-10-kapittel-4",
+         "id": "kapittel-14-kapittel-1-kapittel-10-kapittel-4",
          "navn": "regel49",
          "overskrift": "Regel 49 Betjening av framdriftsmaskineriet fra kommandobroen",
          "innhold": [
@@ -2338,7 +2330,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-10-kapittel-5",
+         "id": "kapittel-14-kapittel-1-kapittel-10-kapittel-5",
          "navn": "regel50",
          "overskrift": "Regel 50 Kommunikasjon",
          "innhold": [
@@ -2350,7 +2342,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-10-kapittel-6",
+         "id": "kapittel-14-kapittel-1-kapittel-10-kapittel-6",
          "navn": "regel51",
          "overskrift": "Regel 51 Alarmsystem",
          "innhold": [
@@ -2362,7 +2354,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-10-kapittel-7",
+         "id": "kapittel-14-kapittel-1-kapittel-10-kapittel-7",
          "navn": "regel52",
          "overskrift": "Regel 52 Sikkerhetssystemer",
          "innhold": [
@@ -2374,7 +2366,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-10-kapittel-8",
+         "id": "kapittel-14-kapittel-1-kapittel-10-kapittel-8",
          "navn": "regel53",
          "overskrift": "Regel 53 Særlige krav til maskineri, kjeler og elektriske installasjoner",
          "innhold": [
@@ -2386,7 +2378,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-10-kapittel-9",
+         "id": "kapittel-14-kapittel-1-kapittel-10-kapittel-9",
          "navn": "regel54",
          "overskrift": "Regel 54 Særskilt vurdering av passasjerskip",
          "innhold": [
@@ -2400,19 +2392,19 @@
       },
       {
        "type": "seksjon",
-       "id": "kapittel-14-kapittel-2-kapittel-11",
+       "id": "kapittel-14-kapittel-1-kapittel-11",
        "navn": "delF",
        "overskrift": "Del F\nAlternative utforminger og arrangementer",
        "innhold": [
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-11-kapittel-1",
+         "id": "kapittel-14-kapittel-1-kapittel-11-kapittel-1",
          "navn": "regel55",
          "overskrift": "Regel 55 Alternative utforminger og arrangementer",
          "innhold": [
           {
            "type": "seksjon",
-           "id": "kapittel-14-kapittel-2-kapittel-11-kapittel-1-kapittel-1",
+           "id": "kapittel-14-kapittel-1-kapittel-11-kapittel-1-kapittel-1",
            "navn": "kap1",
            "overskrift": "1 Formål",
            "innhold": [
@@ -2424,7 +2416,7 @@
           },
           {
            "type": "seksjon",
-           "id": "kapittel-14-kapittel-2-kapittel-11-kapittel-1-kapittel-2",
+           "id": "kapittel-14-kapittel-1-kapittel-11-kapittel-1-kapittel-2",
            "navn": "kap2",
            "overskrift": "2 Generelle bestemmelser",
            "innhold": [
@@ -2436,7 +2428,7 @@
           },
           {
            "type": "seksjon",
-           "id": "kapittel-14-kapittel-2-kapittel-11-kapittel-1-kapittel-3",
+           "id": "kapittel-14-kapittel-1-kapittel-11-kapittel-1-kapittel-3",
            "navn": "kap3",
            "overskrift": "3 Teknisk analyse",
            "innhold": [
@@ -2448,7 +2440,7 @@
           },
           {
            "type": "seksjon",
-           "id": "kapittel-14-kapittel-2-kapittel-11-kapittel-1-kapittel-4",
+           "id": "kapittel-14-kapittel-1-kapittel-11-kapittel-1-kapittel-4",
            "navn": "kap4",
            "overskrift": "4 Evaluering av de alternative utformingene og arrangementene",
            "innhold": [
@@ -2460,7 +2452,7 @@
           },
           {
            "type": "seksjon",
-           "id": "kapittel-14-kapittel-2-kapittel-11-kapittel-1-kapittel-5",
+           "id": "kapittel-14-kapittel-1-kapittel-11-kapittel-1-kapittel-5",
            "navn": "kap5",
            "overskrift": "5 Utveksling av opplysninger",
            "innhold": [
@@ -2472,7 +2464,7 @@
           },
           {
            "type": "seksjon",
-           "id": "kapittel-14-kapittel-2-kapittel-11-kapittel-1-kapittel-6",
+           "id": "kapittel-14-kapittel-1-kapittel-11-kapittel-1-kapittel-6",
            "navn": "kap6",
            "overskrift": "6 Ny evaluering på grunn av endrede forhold",
            "innhold": [
@@ -2488,13 +2480,13 @@
       },
       {
        "type": "seksjon",
-       "id": "kapittel-14-kapittel-2-kapittel-12",
+       "id": "kapittel-14-kapittel-1-kapittel-12",
        "navn": "delG",
        "overskrift": "Del G\nSkip som bruker drivstoff med lavt flammepunkt",
        "innhold": [
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-12-kapittel-1",
+         "id": "kapittel-14-kapittel-1-kapittel-12-kapittel-1",
          "navn": "regel56",
          "overskrift": "Regel 56 Anvendelse",
          "innhold": [
@@ -2506,7 +2498,7 @@
         },
         {
          "type": "seksjon",
-         "id": "kapittel-14-kapittel-2-kapittel-12-kapittel-2",
+         "id": "kapittel-14-kapittel-1-kapittel-12-kapittel-2",
          "navn": "regel57",
          "overskrift": "Regel 57 Krav til skip som bruker drivstoff med lavt flammepunkt",
          "innhold": [
