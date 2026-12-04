@@ -1,5 +1,5 @@
 {
- "dataversjon": "2026-12-03.5b16d19b",
+ "dataversjon": "2026-12-04.0a408e6b",
  "dokumenter": {
   "DEL/forskrift/1957-06-07-3391": {
    "fil": "data/delegeringer/1957/del-forskrift-1957-06-07-3391.json",
@@ -14686,8 +14686,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om dokumentavgift.",
    "korttittel": "Forskrift om dokumentavgift",
-   "sha256": "991442ee06c228da502efbcefaf5c14372b62017299865f35120893f4a42ac87",
-   "endret": "2026-11-13"
+   "sha256": "fa0599411802431fb2423f5f516eac24ee124efae2d890e21841fb274e73236c",
+   "endret": "2026-12-04"
   },
   "forskrift/1975-12-19-26": {
    "fil": "data/forskrifter/1975/forskrift-1975-12-19-26.json",
@@ -15910,16 +15910,16 @@
    "type": "forskrift",
    "tittel": "Forskrift om omregistreringsavgift",
    "korttittel": null,
-   "sha256": "144a68de6ca31e19a97ec0f25a4f79f40c5fa66c937bfdb779110224b383489f",
-   "endret": "2026-11-13"
+   "sha256": "d3ca05fab1c2826992b603414d21a821b8004a58b5807166b414e3911362fa7e",
+   "endret": "2026-12-04"
   },
   "forskrift/1986-07-04-1433": {
    "fil": "data/forskrifter/1986/forskrift-1986-07-04-1433.json",
    "type": "forskrift",
    "tittel": "Forskrift om årsavgift for motorvogn",
    "korttittel": "Forskrift om årsavgift for motorvogn",
-   "sha256": "3dcf340a5ebb79741fcd5a1ef1485243f7895f9f67a957f94b4d645d80f06b3a",
-   "endret": "2026-11-13"
+   "sha256": "03f45cac8c6ae82af993f9059b043cd8a4abf6961780a2ef8003c35302c1b43f",
+   "endret": "2026-12-04"
   },
   "forskrift/1986-09-05-1802": {
    "fil": "data/forskrifter/1986/forskrift-1986-09-05-1802.json",
@@ -16606,8 +16606,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om midlertidig bruk av utenlandsregistrert motorvogn i Norge",
    "korttittel": "Forskrift om utenlandsregistrert motorvogn",
-   "sha256": "62b55b0501b0d124fcba59599938fa3254a083e95c9874cce3e8978f85bfb600",
-   "endret": "2026-11-26"
+   "sha256": "ff53da35da09845522cd08c470ad20c6cf8a6c6f2283270d887d7f4be6242655",
+   "endret": "2026-12-04"
   },
   "forskrift/1991-07-02-507": {
    "fil": "data/forskrifter/1991/forskrift-1991-07-02-507.json",
@@ -19118,8 +19118,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om vektårsavgift",
    "korttittel": "Forskrift om vektårsavgift",
-   "sha256": "20f4b7a56ab763a1aea908f99fdbe84184702b614eba0d5c5c57aab2ef60607d",
-   "endret": "2026-11-13"
+   "sha256": "fa079bd38426fd455253b5249c9c7285aeca576af091124301159ec82ddcd421",
+   "endret": "2026-12-04"
   },
   "forskrift/2000-07-06-726": {
    "fil": "data/forskrifter/2000/forskrift-2000-07-06-726.json",
@@ -19534,8 +19534,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om engangsavgift på motorvogner",
    "korttittel": null,
-   "sha256": "39b3c58404d13398b0a2db59732002f74c8efe94ea16223d7c82c525b9f803e8",
-   "endret": "2026-11-13"
+   "sha256": "ba527aa1f6c19d9b85401545f5f4d8a3591bacdf85e4a18e9f85e8638d7b7883",
+   "endret": "2026-12-04"
   },
   "forskrift/2001-03-20-504": {
    "fil": "data/forskrifter/2001/forskrift-2001-03-20-504.json",
@@ -19559,14 +19559,6 @@
    "tittel": "Forskrift om utenlandsk vitenskapelig havforskning i Norges indre farvann, sjøterritorium, økonomiske sone og på kontinentalsokkelen.",
    "korttittel": "Forskr. om utenlandsk vitenskapelig havforskning",
    "sha256": "98db9fa9cddffd7bae30357ba356feb3507e577efe8e211b64f7062522d70496",
-   "endret": "2026-11-13"
-  },
-  "forskrift/2001-04-18-426": {
-   "fil": "data/forskrifter/2001/forskrift-2001-04-18-426.json",
-   "type": "forskrift",
-   "tittel": "Forskrift om avlsfremmende tiltak på bier",
-   "korttittel": "Forskrift om avlsfremmende tiltak på bier",
-   "sha256": "43ffcd9cb4bd47eca26db23b99784da737a6fb34731a7c25645b42f171f71866",
    "endret": "2026-11-13"
   },
   "forskrift/2001-05-04-468": {
@@ -19782,8 +19774,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om særavgifter",
    "korttittel": null,
-   "sha256": "42182547931ea76844e61cb87ea3f297b79d4528945f44816521abdcafa9993a",
-   "endret": "2026-11-13"
+   "sha256": "83af7491216fba83bf8f6c3a75b3e267f76094431ecc40878300bd11cc1b61c4",
+   "endret": "2026-12-04"
   },
   "forskrift/2001-12-12-1494": {
    "fil": "data/forskrifter/2001/forskrift-2001-12-12-1494.json",
@@ -23166,8 +23158,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om innsendelse og offentliggjøring i forbindelse med flaggepliktig verdipapirhandel, samt delegering av myndighet til å unnta fra språkkrav etter verdipapirhandelloven",
    "korttittel": "Forskrift om innsendelse av flaggemeldinger mv",
-   "sha256": "623f09aecbcbc721f5f78922c25ea87554daa138c7fe56d0035f5ec39c395c92",
-   "endret": "2026-11-13"
+   "sha256": "1f1911720ecd42ccef80b4c4abb69b7107b335eff2f7008e2cf8d0ec64229711",
+   "endret": "2026-12-04"
   },
   "forskrift/2007-12-07-1389": {
    "fil": "data/forskrifter/2007/forskrift-2007-12-07-1389.json",
@@ -28726,16 +28718,16 @@
    "type": "forskrift",
    "tittel": "Forskrift om endring av motorvogners avgiftsmessige status",
    "korttittel": "Forskrift om endring av motorvogners avgiftsmessige status",
-   "sha256": "32a66b08fd722b4fa66c539a307f90d584d6f3ae65639df3d2b2b4857a6930d1",
-   "endret": "2026-11-13"
+   "sha256": "6389c674d8ccbc2abcb4ca8a37745172d003b2331caebff32d053d565aff8c73",
+   "endret": "2026-12-04"
   },
   "forskrift/2015-12-16-1686": {
    "fil": "data/forskrifter/2015/forskrift-2015-12-16-1686.json",
    "type": "forskrift",
    "tittel": "Forskrift om godkjenning av denaturering av teknisk etanol og etanolholdige preparater",
    "korttittel": "Forskrift om godkjenning av denaturering av etanolholdige preparater",
-   "sha256": "4a92627dda91cecc2a80c51046dad81f2d75af5c668d642f2df0f291908f5abf",
-   "endret": "2026-11-13"
+   "sha256": "6fbfb578e988c16acba92c1e836293296139daa64ba096fdca49638753b1f728",
+   "endret": "2026-12-04"
   },
   "forskrift/2015-12-16-1691": {
    "fil": "data/forskrifter/2015/forskrift-2015-12-16-1691.json",
@@ -34734,8 +34726,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om sivilforsvar (sivilforsvarsforskriften)",
    "korttittel": "Sivilforsvarsforskriften",
-   "sha256": "0657e59268302b0bf2ee0115190464014cd8465dd8d0cdd0a885ace96a3647d3",
-   "endret": "2026-11-13"
+   "sha256": "74d09046c046360d46fb1901628e50e57c1fda6f6a88c6c5924d2abb426c992c",
+   "endret": "2026-12-04"
   },
   "forskrift/2022-03-04-323": {
    "fil": "data/forskrifter/2022/forskrift-2022-03-04-323.json",
@@ -34870,8 +34862,8 @@
    "type": "forskrift",
    "tittel": "Forskrift som utfyller dyrehelseforskriften med bestemmelser om import av visse levende dyr, avlsmateriale og animalske produkter fra tredjestater (dyreimportforskriften)",
    "korttittel": "Dyreimportforskriften",
-   "sha256": "e605bc8bf0034ee9b6c45ebd99214aa082ff2578a5a186b18bd9625bb19dd54a",
-   "endret": "2026-11-27"
+   "sha256": "f70cd8ae7282f8c91be90bf77cba5b4e472690908ef83691deff09e2c0208ed6",
+   "endret": "2026-12-04"
   },
   "forskrift/2022-04-06-634": {
    "fil": "data/forskrifter/2022/forskrift-2022-04-06-634.json",
@@ -41257,6 +41249,14 @@
    "sha256": "3e78c4d3007991edbea7651ed49a153a030fb1e15c7dfe5fee6b769905bef3b2",
    "endret": "2026-12-01"
   },
+  "forskrift/2026-11-24-2612": {
+   "fil": "data/forskrifter/2026/forskrift-2026-11-24-2612.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om innsendelse og offentliggjøring i forbindelse med flaggepliktig verdipapirhandel, samt delegering av myndighet til å unnta fra språkkrav etter verdipapirhandelloven",
+   "korttittel": null,
+   "sha256": "8bec71249681584bc49e6469f7a9ba1fda9b359822131de32019be7b39d83cf8",
+   "endret": "2026-12-04"
+  },
   "forskrift/2026-11-25-2499": {
    "fil": "data/forskrifter/2026/forskrift-2026-11-25-2499.json",
    "type": "forskrift",
@@ -41305,6 +41305,14 @@
    "sha256": "8f6020caae0287f23018a75ace071339d40cecc50c038632dfdd904ae7a5dedb",
    "endret": "2026-12-02"
   },
+  "forskrift/2026-11-27-2618": {
+   "fil": "data/forskrifter/2026/forskrift-2026-11-27-2618.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om avlsfremmende tiltak på honningbier (biavlsforskriften)",
+   "korttittel": "Biavlsforskriften",
+   "sha256": "9f994777d53c7020a325cf9c0a81a0f6ad937b033f7d8d255a56a1bc1ca5fab4",
+   "endret": "2026-12-04"
+  },
   "forskrift/2026-11-30-2560": {
    "fil": "data/forskrifter/2026/forskrift-2026-11-30-2560.json",
    "type": "forskrift",
@@ -41320,6 +41328,22 @@
    "korttittel": "Endr. i finansforetaksforskriften",
    "sha256": "59c0744c7d8e61cc5198e1c4d52891999b43172aca9fcf93dd8bec97fa259655",
    "endret": "2026-12-03"
+  },
+  "forskrift/2026-11-30-2613": {
+   "fil": "data/forskrifter/2026/forskrift-2026-11-30-2613.json",
+   "type": "forskrift",
+   "tittel": "Forskrift til særavgiftsloven (særavgiftsforskriften)",
+   "korttittel": "Særavgiftsforskriften",
+   "sha256": "178d420eb3bd44b4b991fca60923c634b1461dc5071a3ddde09cf40411aea29e",
+   "endret": "2026-12-04"
+  },
+  "forskrift/2026-11-30-2619": {
+   "fil": "data/forskrifter/2026/forskrift-2026-11-30-2619.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om vekter og dimensjoner ved kjøring på offentlig veg (vekt- og dimensjonsforskriften)",
+   "korttittel": "Vekt- og dimensjonsforskriften",
+   "sha256": "a7865c6e2d84cbdb61336296dca3d8ab462bd6f092fc85476c7cf8d8c422dd2e",
+   "endret": "2026-12-04"
   },
   "forskrift/2026-12-01-2593": {
    "fil": "data/forskrifter/2026/forskrift-2026-12-01-2593.json",
@@ -41344,6 +41368,30 @@
    "korttittel": "Endr. i regnskapsførerforskriften",
    "sha256": "9e1553adcba3486e95433d3ec99e0109c9f34ad14ae04680e59e60e4cf89665a",
    "endret": "2026-12-03"
+  },
+  "forskrift/2026-12-01-2615": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-01-2615.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om regulering av fisket etter hestmakrell i 2027",
+   "korttittel": null,
+   "sha256": "456fd9f1c15db7d2cfecb20aab23f8ac4742a6c99013d9001e851fe8887da6a6",
+   "endret": "2026-12-04"
+  },
+  "forskrift/2026-12-01-2616": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-01-2616.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om regulering av fisket etter tobis i 2027",
+   "korttittel": null,
+   "sha256": "5542c59f2581dc78ccd87f0573027f05399548114ff7899c44813926d20eb136",
+   "endret": "2026-12-04"
+  },
+  "forskrift/2026-12-02-2617": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-02-2617.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om sivilforsvar",
+   "korttittel": "Endr. i sivilforsvarsforskriften",
+   "sha256": "26ecca1606d04995c39ffb7b4d11062c06ea4aaa7bf89a5e3757b27827fe5acb",
+   "endret": "2026-12-04"
   },
   "lov/1687-04-15": {
    "fil": "data/lover/1687/lov-1687-04-15.json",

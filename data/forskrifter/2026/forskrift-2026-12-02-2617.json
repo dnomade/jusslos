@@ -1,0 +1,73 @@
+{
+ "skjema": "1.0",
+ "type": "forskrift",
+ "datokode": "FOR-2026-12-02-2617",
+ "dokumentid": "SF/forskrift/2026-12-02-2617",
+ "departement": [
+  "Justis- og beredskapsdepartementet"
+ ],
+ "etat": [
+  "Direktoratet for samfunnssikkerhet og beredskap"
+ ],
+ "ikraft": "2027-01-01",
+ "endrer": "forskrift/2022-02-14-253",
+ "hjemmel": [
+  {
+   "ref": "lov/2010-06-25-45/§9",
+   "tekst": "lov/2010-06-25-45/§9"
+  },
+  {
+   "ref": "forskrift/2010-06-25-943",
+   "tekst": "forskrift/2010-06-25-943"
+  },
+  {
+   "ref": "forskrift/2021-04-16-1175",
+   "tekst": "forskrift/2021-04-16-1175"
+  }
+ ],
+ "kunngjort": "2026-12-02 14:45",
+ "korttittel": "Endr. i sivilforsvarsforskriften",
+ "tittel": "Forskrift om endring i forskrift om sivilforsvar",
+ "annet": "Hjemmel: Fastsatt av Direktoratet for samfunnssikkerhet og beredskap 2. desember 2026 med hjemmel i lov 25. juni 2010 nr. 45 om sivil beskyttelse og beredskap (sivilbeskyttelsesloven) § 9, jf. delegeringsvedtak 25. juni 2010 nr. 943 og delegeringsvedtak 16. april 2021 nr. 1175.",
+ "refid": "forskrift/2026-12-02-2617",
+ "eli": "/eli/forskrift/2026/12/02/2617",
+ "url": "https://lovdata.no/dokument/SF/forskrift/2026-12-02-2617",
+ "innhold": [
+  {
+   "type": "seksjon",
+   "id": "kapittel-1",
+   "navn": "kapI",
+   "overskrift": "I",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "I forskrift 14. februar 2022 nr. 253 om sivilforsvar (sivilforsvarsforskriften) gjøres følgende endring:\n§ 32 skal lyde:"
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-foreslåttparagraf-1",
+     "nummer": null,
+     "tittel": null,
+     "ledd": [
+      "§ 32. Tjenestetillegg",
+      "Tjenestepliktige i Sivilforsvaret gis et tjenestetillegg på 0,2 % av grunnbeløpet i folketrygden (G) per påbegynt tjenestedøgn og et ulempetillegg på 0,57 % av G ved innsats per påbegynt tjenestedøgn.",
+      "Befal gis etter grad et ledertillegg per påbegynt tjenestedøgn med følgende satser:\na. nestlagfører (grad 10): 0,07 prosent av G\nb. lagfører (grad 9): 0,14 prosent av G\nc. nestleder (grad 8): 0,29 prosent av G\nd. leder (grad 7): 0,43 prosent av G."
+     ],
+     "fremtidig": true
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-2",
+   "navn": "kapII",
+   "overskrift": "II",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "Endringen trer i kraft 1. januar 2027."
+    }
+   ]
+  }
+ ]
+}

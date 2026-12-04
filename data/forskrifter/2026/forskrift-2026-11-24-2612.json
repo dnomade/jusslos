@@ -1,0 +1,79 @@
+{
+ "skjema": "1.0",
+ "type": "forskrift",
+ "datokode": "FOR-2026-11-24-2612",
+ "dokumentid": "SF/forskrift/2026-11-24-2612",
+ "departement": [
+  "Finansdepartementet"
+ ],
+ "etat": [
+  "Finanstilsynet"
+ ],
+ "ikraft": "Finanstilsynet bestemmer",
+ "endrer": "forskrift/2007-12-06-1359",
+ "hjemmel": [
+  {
+   "ref": "lov/2007-06-29-75/§3-6",
+   "tekst": "lov/2007-06-29-75/§3-6"
+  },
+  {
+   "ref": "lov/2007-06-29-75/§4-2",
+   "tekst": "lov/2007-06-29-75/§4-2"
+  },
+  {
+   "ref": "lov/2007-06-29-75/§4-3",
+   "tekst": "lov/2007-06-29-75/§4-3"
+  },
+  {
+   "ref": "lov/2007-06-29-75/§4-8",
+   "tekst": "lov/2007-06-29-75/§4-8"
+  },
+  {
+   "ref": "lov/2007-06-29-75/§5-13",
+   "tekst": "lov/2007-06-29-75/§5-13"
+  }
+ ],
+ "kunngjort": "2026-12-02 14:45",
+ "tittel": "Forskrift om endring i forskrift om innsendelse og offentliggjøring i forbindelse med flaggepliktig verdipapirhandel, samt delegering av myndighet til å unnta fra språkkrav etter verdipapirhandelloven",
+ "annet": "Hjemmel: Fastsatt av Finanstilsynet 24. november 2026 med hjemmel i lov 29. juni 2007 nr. 75 om verdipapirhandel (verdipapirhandelloven) § 3-6 tredje og fjerde ledd, § 4-2 første ledd, § 4-3 første ledd, § 4-8 andre ledd og § 5-13 tredje ledd.",
+ "refid": "forskrift/2026-11-24-2612",
+ "eli": "/eli/forskrift/2026/11/24/2612",
+ "url": "https://lovdata.no/dokument/SF/forskrift/2026-11-24-2612",
+ "innhold": [
+  {
+   "type": "seksjon",
+   "id": "kapittel-1",
+   "navn": "kapI",
+   "overskrift": "I",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "I forskrift 6. desember 2007 nr. 1359 om innsendelse og offentliggjøring i forbindelse med flaggepliktig verdipapirhandel, samt delegering av myndighet til å unnta fra språkkrav etter verdipapirhandelloven gjøres følgende endringer:\n1. Overskriften skal lyde:\nForskrift om delegering av dispensasjonsmyndighet fra språk\n2. §§ 1 til 2 oppheves. Gjeldende § 3 blir ny § 1:"
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-foreslåttparagraf-1",
+     "nummer": null,
+     "tittel": null,
+     "ledd": [
+      "§ 1. Delegering av dispensasjonsmyndighet fra språkkrav",
+      "Markedsoperatøren for det regulerte markedet der verdipapirene er opptatt til handel kan gjøre unntak fra kravet i verdipapirhandelloven § 5-13 første og annet ledd om å gi opplysninger på norsk. Ved vurderingen av om det skal gjøres unntak skal det legges vekt på utstederens aksjonærsammensetning, hvor byrdefullt det fremstår for utstederen å gi opplysninger på norsk i tillegg til andre språk, utstederens arbeidsspråk, og om utstederen før forskriftens ikrafttredelse har hatt dispensasjon."
+     ],
+     "fremtidig": true
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-2",
+   "navn": "kapII",
+   "overskrift": "II",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "Forskriften trer i kraft fra den tid Finanstilsynet bestemmer."
+    }
+   ]
+  }
+ ]
+}
