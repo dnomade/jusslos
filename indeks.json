@@ -1,5 +1,5 @@
 {
- "dataversjon": "2026-12-04.0a408e6b",
+ "dataversjon": "2026-12-05.c4b814f1",
  "dokumenter": {
   "DEL/forskrift/1957-06-07-3391": {
    "fil": "data/delegeringer/1957/del-forskrift-1957-06-07-3391.json",
@@ -27518,8 +27518,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (CRR/CRD-forskriften)",
    "korttittel": "CRR/CRD-forskriften",
-   "sha256": "f43f18225378df66b02d254ad50217fae9651288681c65740ab79ce63d65f7b4",
-   "endret": "2026-12-03"
+   "sha256": "de67aacade28d01b9118375223c7ad836ddfad46b16b26061484e87c12ce6ebf",
+   "endret": "2026-12-05"
   },
   "forskrift/2014-08-22-1121": {
    "fil": "data/forskrifter/2014/forskrift-2014-08-22-1121.json",
@@ -38382,8 +38382,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om innkreving av statlige krav mv. (innkrevingsforskriften)",
    "korttittel": "Innkrevingsforskriften",
-   "sha256": "022f51259b67daf7906bfba23e123e64bfc925ee2a97568e312363cd608ff740",
-   "endret": "2026-12-03"
+   "sha256": "47da4f63c5b3f2679d1503f4e9d79d6e49ebf45e859d2f5da1389fb11d785a1d",
+   "endret": "2026-12-05"
   },
   "forskrift/2025-07-01-1397": {
    "fil": "data/forskrifter/2025/forskrift-2025-07-01-1397.json",
