@@ -1,5 +1,5 @@
 {
- "dataversjon": "2026-12-05.c4b814f1",
+ "dataversjon": "2026-12-08.42532861",
  "dokumenter": {
   "DEL/forskrift/1957-06-07-3391": {
    "fil": "data/delegeringer/1957/del-forskrift-1957-06-07-3391.json",
@@ -16414,8 +16414,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om bruk av kjøretøy",
    "korttittel": null,
-   "sha256": "a2e0d59cdbbcb6685a2c3bbc7f80c87cd9a0151891aa9719fcc6b5c79ea03b74",
-   "endret": "2026-11-13"
+   "sha256": "e9a440886d77cd4f4a7240688091216b4d67ae039726219f95d4c825d8d2eca6",
+   "endret": "2026-12-08"
   },
   "forskrift/1990-01-26-68": {
    "fil": "data/forskrifter/1990/forskrift-1990-01-26-68.json",
@@ -21326,8 +21326,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om elektronisk kommunikasjon med og i forvaltningen (eForvaltningsforskriften)",
    "korttittel": "eForvaltningsforskriften",
-   "sha256": "ad1186a3a46979fec469af0bbd0204b0b1d4b712608d1289b82a0f28ec09a81a",
-   "endret": "2026-11-13"
+   "sha256": "e4706cdb4de5abe9f9f6a92d00b21b372f6653f92acb78f78e361c30ae15238c",
+   "endret": "2026-12-08"
   },
   "forskrift/2004-06-30-1104": {
    "fil": "data/forskrifter/2004/forskrift-2004-06-30-1104.json",
@@ -27518,8 +27518,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (CRR/CRD-forskriften)",
    "korttittel": "CRR/CRD-forskriften",
-   "sha256": "de67aacade28d01b9118375223c7ad836ddfad46b16b26061484e87c12ce6ebf",
-   "endret": "2026-12-05"
+   "sha256": "39bed73d4895ebedee1a32a7f3726ccc19923306513236d295469002b7b91909",
+   "endret": "2026-12-08"
   },
   "forskrift/2014-08-22-1121": {
    "fil": "data/forskrifter/2014/forskrift-2014-08-22-1121.json",
@@ -29566,8 +29566,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om brukerfinansiering av Parkeringsklagenemnda",
    "korttittel": null,
-   "sha256": "77c017d9164b01fce7d1b8e33e5ec8918308e826ce600719f2aea2949e900d63",
-   "endret": "2026-11-13"
+   "sha256": "8c6d60c69eb0891a306b0f3f8541e3987f4115688dbc31098f0ee2f43687dd01",
+   "endret": "2026-12-08"
   },
   "forskrift/2016-12-20-1848": {
    "fil": "data/forskrifter/2016/forskrift-2016-12-20-1848.json",
@@ -29590,8 +29590,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om vannforsyning og drikkevann (drikkevannsforskriften)",
    "korttittel": "Drikkevannsforskriften",
-   "sha256": "db7271bd2db70eabceddad874c2a9e45cee2c4bbb3730be7a16c5a9fb768a0c0",
-   "endret": "2026-11-13"
+   "sha256": "f4deb18925f740cfd3b5ddf333b3d558e197f38409ef17a076e3f3ded1ad22df",
+   "endret": "2026-12-08"
   },
   "forskrift/2016-12-22-1924": {
    "fil": "data/forskrifter/2016/forskrift-2016-12-22-1924.json",
@@ -31591,14 +31591,6 @@
    "tittel": "Forskrift om beskyttelse av Setersmør/Stølssmør som betegnelse for tradisjonelt særpreg",
    "korttittel": "Forskrift om beskyttelse av Setersmør/Stølssmør",
    "sha256": "95c7bcb73682b9987dbb8b3fed468c5f7267f9eaf8e5cbc5d4ccc2cc2d2f7108",
-   "endret": "2026-11-13"
-  },
-  "forskrift/2019-09-23-1468": {
-   "fil": "data/forskrifter/2019/forskrift-2019-09-23-1468.json",
-   "type": "forskrift",
-   "tittel": "Forskrift om opptak, studier og eksamen ved Høyskolen for Ledelse og Teologi",
-   "korttittel": "Forskrift om opptak, studier og eksamen ved HLT",
-   "sha256": "41973ef4aed346d07e5403ccbe99e942433a0108ed810b9e0441cd0a46474a56",
    "endret": "2026-11-13"
   },
   "forskrift/2019-09-27-1277": {
@@ -39182,8 +39174,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om medlemspremie i pensjonstrygden for fiskere for 2026",
    "korttittel": null,
-   "sha256": "170b6667ed789afd9e053bdcc1a78eb90b589a7000a490a6b4b14ac512088f05",
-   "endret": "2026-11-13"
+   "sha256": "7b09a1507f87ccc1c138c2c51e1d18b5d04d5a43e05a08ccc40ba909e1ef8721",
+   "endret": "2026-12-08"
   },
   "forskrift/2025-11-30-2373": {
    "fil": "data/forskrifter/2025/forskrift-2025-11-30-2373.json",
@@ -39977,6 +39969,14 @@
    "sha256": "c38ebc89b4a58cddf77df6ec6936a58750cf1aa1d1f4e370ab3078aa2829acd9",
    "endret": "2026-11-13"
   },
+  "forskrift/2026-03-13-2635": {
+   "fil": "data/forskrifter/2026/forskrift-2026-03-13-2635.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om opptak, studier og eksamen ved Høyskolen for Ledelse og Teologi",
+   "korttittel": null,
+   "sha256": "c91adf003aa61b8f4786f7b0df0af6fed100422ea2b3c9a1b89f55ccfd7e2e42",
+   "endret": "2026-12-08"
+  },
   "forskrift/2026-03-17-426": {
    "fil": "data/forskrifter/2026/forskrift-2026-03-17-426.json",
    "type": "forskrift",
@@ -40753,6 +40753,14 @@
    "sha256": "20308373cbc12366a59550b6cc0dfff583fe79768affd2c7f38dba3cafad5059",
    "endret": "2026-11-13"
   },
+  "forskrift/2026-09-17-2636": {
+   "fil": "data/forskrifter/2026/forskrift-2026-09-17-2636.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om brukerfinansiering av Parkeringsklagenemnda",
+   "korttittel": null,
+   "sha256": "2b5acc0f5907740d640453ec403ce7de5cbb6b472c4394a3e5dae1e2f1fa68cc",
+   "endret": "2026-12-08"
+  },
   "forskrift/2026-09-18-1836": {
    "fil": "data/forskrifter/2026/forskrift-2026-09-18-1836.json",
    "type": "forskrift",
@@ -41345,6 +41353,14 @@
    "sha256": "a7865c6e2d84cbdb61336296dca3d8ab462bd6f092fc85476c7cf8d8c422dd2e",
    "endret": "2026-12-04"
   },
+  "forskrift/2026-11-30-2637": {
+   "fil": "data/forskrifter/2026/forskrift-2026-11-30-2637.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om bruk av kjøretøy",
+   "korttittel": null,
+   "sha256": "a31f064157dfce657243394319b9535019bb1f7b0637f41df5c0463ceeb85054",
+   "endret": "2026-12-08"
+  },
   "forskrift/2026-12-01-2593": {
    "fil": "data/forskrifter/2026/forskrift-2026-12-01-2593.json",
    "type": "forskrift",
@@ -41392,6 +41408,38 @@
    "korttittel": "Endr. i sivilforsvarsforskriften",
    "sha256": "26ecca1606d04995c39ffb7b4d11062c06ea4aaa7bf89a5e3757b27827fe5acb",
    "endret": "2026-12-04"
+  },
+  "forskrift/2026-12-03-2638": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-03-2638.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (IRB-gulv for risikovekting av eiendomslån)",
+   "korttittel": "Endr. i CRR/CRD-forskriften",
+   "sha256": "c458230385c26334cd7bc5b064fb57068736962637d4933376a0bf8cafb59018",
+   "endret": "2026-12-08"
+  },
+  "forskrift/2026-12-04-2640": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-04-2640.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om medlemspremie i pensjonstrygden for fiskere for 2027",
+   "korttittel": null,
+   "sha256": "fa3248bbc6ff225df27fa830673d435c9c5377cc9ebb76b4e4c70c4102f529ff",
+   "endret": "2026-12-08"
+  },
+  "forskrift/2026-12-04-2641": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-04-2641.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endringer i forskrift om elektronisk kommunikasjon med og i forvaltningen (eForvaltningsforskriften)",
+   "korttittel": "Endr. i eForvaltningsforskriften",
+   "sha256": "4142627620f2cd9e2e3416dc4648c2dce6d01b27e73564f7dac4e187eee0cf2e",
+   "endret": "2026-12-08"
+  },
+  "forskrift/2026-12-04-2642": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-04-2642.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om kommunal cruiseavgift (cruiseavgiftforskriften)",
+   "korttittel": "Cruiseavgiftforskriften",
+   "sha256": "643543360a87926e981d4eae0a0d8f66902789fddbf1bf1e8519a4fcc8ca864c",
+   "endret": "2026-12-08"
   },
   "lov/1687-04-15": {
    "fil": "data/lover/1687/lov-1687-04-15.json",

@@ -11,15 +11,11 @@
  ],
  "kunngjort_i": "I 2016 hefte 19",
  "ikraft": "2017-01-01",
- "siste_endring_ikraft": "2026-01-01",
+ "siste_endring_ikraft": "2026-12-03",
  "sist_endret_ved": [
   {
-   "ref": "forskrift/2016-12-22-1868",
-   "tekst": "forskrift/2016-12-22-1868 fra 2026-01-01,"
-  },
-  {
-   "ref": "forskrift/2025-12-19-2728",
-   "tekst": "forskrift/2025-12-19-2728"
+   "ref": "forskrift/2026-12-03-2639",
+   "tekst": "forskrift/2026-12-03-2639"
   }
  ],
  "endrer": "forskrift/2001-12-04-1372\nforskrift/2003-10-10-1233",
@@ -98,6 +94,10 @@
    "tekst": "lov/2000-06-23-56/§2-2"
   },
   {
+   "ref": "forskrift/2004-05-05-884",
+   "tekst": "forskrift/2004-05-05-884"
+  },
+  {
    "ref": "lov/2011-06-24-29/§4",
    "tekst": "lov/2011-06-24-29/§4"
   },
@@ -134,7 +134,7 @@
  "siste_rettelse": "2017-01-03 (§ 18)",
  "korttittel": "Drikkevannsforskriften",
  "tittel": "Forskrift om vannforsyning og drikkevann (drikkevannsforskriften)",
- "annet": "Hjemmel: Fastsatt av Helse- og omsorgsdepartementet 22. desember 2016 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 5, § 6, § 7, § 8, § 9, § 10, § 14, § 15, § 16, § 23, § 24, § 25, § 26, § 27, § 28 og § 32 jf. delegeringsvedtak 19. desember 2003 nr. 1790, lov 23. juni 2000 nr. 56 om helsemessig og sosial beredskap (helseberedskapsloven) § 2-2 og lov 24. juni 2011 nr. 29 om folkehelsearbeid (folkehelseloven) § 4, § 5, § 6, § 7, § 8, § 10, § 31 og § 32.\nEØS-henvisninger: EØS-avtalen vedlegg XX nr. 7a (direktiv 98/83/EF som endret ved direktiv (EU) 2015/1787).\nEndret ved forskrifter 19 des 2025 nr. 2728, 22 des 2016 nr. 1868 § 32 (i kraft 1 jan 2026)",
+ "annet": "Hjemmel: Fastsatt av Helse- og omsorgsdepartementet 22. desember 2016 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 5, § 6, § 7, § 8, § 9, § 10, § 14, § 15, § 16, § 23, § 24, § 25, § 26, § 27, § 28 og § 32 jf. delegeringsvedtak 19. desember 2003 nr. 1790, lov 23. juni 2000 nr. 56 om helsemessig og sosial beredskap (helseberedskapsloven) § 2-2 og lov 24. juni 2011 nr. 29 om folkehelsearbeid (folkehelseloven) § 4, § 5, § 6, § 7, § 8, § 10, § 31 og § 32.\nTilføyd hjemmel: Delegeringsvedtak 5. mai 2004 nr. 884.\nEØS-henvisninger: EØS-avtalen vedlegg XX nr. 7a (direktiv 98/83/EF som endret ved direktiv (EU) 2015/1787).\nEndret ved forskrifter 19 des 2025 nr. 2728, 22 des 2016 nr. 1868 § 32 (i kraft 1 jan 2026), 3 des 2026 nr. 2639.",
  "refid": "forskrift/2016-12-22-1868",
  "eli": "/eli/forskrift/2016/12/22/1868",
  "url": "https://lovdata.no/dokument/SF/forskrift/2016-12-22-1868",
@@ -311,6 +311,20 @@
   {
    "type": "paragraf",
    "id": "paragraf-17",
+   "nummer": "§ 16a",
+   "tittel": "Nasjonalt samsvarssertifikat for materialer og produkter i kontakt med drikkevann til menneskelig konsum",
+   "ledd": [
+    "Materialer og produkter i kontakt med drikkevann til menneskelig konsum som oppfyller kravene i drikkevannsforskriften eller byggteknisk forskrift, anses å ha nasjonalt samsvarssertifikat dersom et av følgende krav er oppfylt per 31. desember 2026:\na. Produktet er produktsertifisert og dokumentasjonen viser at produktkravene er oppfylt.\nb. Det kan vises til annen dokumentasjon som verifiserer at produktkravene er oppfylt.",
+    "Produktsertifisering etter første ledd bokstav a kan være utstedt av et akkreditert sertifiseringsorgan i Norge eller av et akkreditert sertifiseringsorgan i et annet EØS-land. Sertifikatet skal være relevant og egnet for produktets tiltenkte bruksområde og formål. Det skal framgå av sertifikatet at produktet er egnet for kontakt med drikkevann.",
+    "Annen dokumentasjon etter første ledd bokstav b skal være relevant for materialet eller produktets tiltenkte formål og anvendelse. Det skal fremgå av dokumentasjonen at materialet eller produktet er egnet for kontakt med drikkevann. Slik annen dokumentasjon kan være, men er ikke begrenset til:\na. SINTEF Teknisk Godkjenning eller tilsvarende produktgodkjennelser,\nb. testrapporter eller lignende fra anerkjente laboratorier eller tredjepartsorganer hjemmehørende i EØS-området,\nc. annen dokumentasjon som viser at materialet eller produktet ikke forringer drikkevannskvaliteten og er vurdert etter anerkjente testmetoder,\nd. dokumentasjon for at produktet eller materialet overholder krav til materialer og produkter i kontakt med næringsmidler i henhold til forskrift 21. desember 1993 nr. 1381 om materialer og gjenstander i kontakt med næringsmidler,\ne. dokumentasjon som viser at produktet består av materialer som ikke forringer drikkevannskvaliteten,\nf. dokumentasjon som viser at materialet eller produktet er godkjent for bruk i annet EU/EØS-land."
+   ],
+   "endringer": [
+    "Tilføyd ved forskrift 3 des 2026 nr. 2639."
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-18",
    "nummer": "§ 17",
    "tittel": "Registrering",
    "ledd": [
@@ -323,7 +337,7 @@
   },
   {
    "type": "paragraf",
-   "id": "paragraf-18",
+   "id": "paragraf-19",
    "nummer": "§ 18",
    "tittel": "Plangodkjenning",
    "ledd": [
@@ -334,7 +348,7 @@
   },
   {
    "type": "paragraf",
-   "id": "paragraf-19",
+   "id": "paragraf-20",
    "nummer": "§ 19",
    "tittel": "Prøvetakingsplan",
    "ledd": [
@@ -344,7 +358,7 @@
   },
   {
    "type": "paragraf",
-   "id": "paragraf-20",
+   "id": "paragraf-21",
    "nummer": "§ 20",
    "tittel": "Minstekrav til råvannsprøver",
    "ledd": [
@@ -355,7 +369,7 @@
   },
   {
    "type": "paragraf",
-   "id": "paragraf-21",
+   "id": "paragraf-22",
    "nummer": "§ 21",
    "tittel": "Minstekrav til drikkevannsprøver",
    "ledd": [
@@ -368,7 +382,7 @@
   },
   {
    "type": "paragraf",
-   "id": "paragraf-22",
+   "id": "paragraf-23",
    "nummer": "§ 22",
    "tittel": "Tiltak",
    "ledd": [
@@ -379,7 +393,7 @@
   },
   {
    "type": "paragraf",
-   "id": "paragraf-23",
+   "id": "paragraf-24",
    "nummer": "§ 23",
    "tittel": "Opplysningsplikt til abonnentene",
    "ledd": [
@@ -390,7 +404,7 @@
   },
   {
    "type": "paragraf",
-   "id": "paragraf-24",
+   "id": "paragraf-25",
    "nummer": "§ 24",
    "tittel": "Opplysningsplikt til Mattilsynet",
    "ledd": [
@@ -400,7 +414,7 @@
   },
   {
    "type": "paragraf",
-   "id": "paragraf-25",
+   "id": "paragraf-26",
    "nummer": "§ 25",
    "tittel": "Rapportering",
    "ledd": [
@@ -409,7 +423,7 @@
   },
   {
    "type": "paragraf",
-   "id": "paragraf-26",
+   "id": "paragraf-27",
    "nummer": "§ 26",
    "tittel": "Kommunens plikter",
    "ledd": [
@@ -422,7 +436,7 @@
   },
   {
    "type": "paragraf",
-   "id": "paragraf-27",
+   "id": "paragraf-28",
    "nummer": "§ 27",
    "tittel": "Fylkeskommunens plikter",
    "ledd": [
@@ -432,7 +446,7 @@
   },
   {
    "type": "paragraf",
-   "id": "paragraf-28",
+   "id": "paragraf-29",
    "nummer": "§ 28",
    "tittel": "Tilsyn og vedtak",
    "ledd": [
@@ -442,7 +456,7 @@
   },
   {
    "type": "paragraf",
-   "id": "paragraf-29",
+   "id": "paragraf-30",
    "nummer": "§ 29",
    "tittel": "Dispensasjon",
    "ledd": [
@@ -451,7 +465,7 @@
   },
   {
    "type": "paragraf",
-   "id": "paragraf-30",
+   "id": "paragraf-31",
    "nummer": "§ 30",
    "tittel": "Straff",
    "ledd": [
@@ -460,7 +474,7 @@
   },
   {
    "type": "paragraf",
-   "id": "paragraf-31",
+   "id": "paragraf-32",
    "nummer": "§ 31",
    "tittel": "Ikrafttredelse",
    "ledd": [
@@ -471,7 +485,7 @@
   },
   {
    "type": "paragraf",
-   "id": "paragraf-32",
+   "id": "paragraf-33",
    "nummer": "§ 32",
    "tittel": "Overgangsbestemmelse",
    "ledd": [

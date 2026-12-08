@@ -1,0 +1,88 @@
+{
+ "skjema": "1.0",
+ "type": "forskrift",
+ "datokode": "FOR-2026-12-04-2641",
+ "dokumentid": "SF/forskrift/2026-12-04-2641",
+ "departement": [
+  "Digitaliserings- og forvaltningsdepartementet"
+ ],
+ "etat": [
+  "Avdeling for digitaliseringspolitikk"
+ ],
+ "ikraft": "2027-01-01",
+ "endrer": "forskrift/2004-06-25-988",
+ "hjemmel": [
+  {
+   "ref": "lov/1967-02-10/§15a",
+   "tekst": "lov/1967-02-10/§15a"
+  }
+ ],
+ "kunngjort": "2026-12-04 13:20",
+ "korttittel": "Endr. i eForvaltningsforskriften",
+ "tittel": "Forskrift om endringer i forskrift om elektronisk kommunikasjon med og i forvaltningen (eForvaltningsforskriften)",
+ "annet": "Hjemmel: Fastsatt ved kgl.res. 4. desember 2026 med hjemmel i lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) § 15a. Fremmet av Digitaliserings- og forvaltningsdepartementet.",
+ "refid": "forskrift/2026-12-04-2641",
+ "eli": "/eli/forskrift/2026/12/04/2641",
+ "url": "https://lovdata.no/dokument/SF/forskrift/2026-12-04-2641",
+ "innhold": [
+  {
+   "type": "seksjon",
+   "id": "kapittel-1",
+   "navn": "kapI",
+   "overskrift": "I",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "Nytt kapittel 8 skal lyde:\nKapittel 8. Digitale fellesløsninger forvaltet av Digitaliseringsdirektoratet"
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-foreslåttparagraf-1",
+     "nummer": null,
+     "tittel": null,
+     "ledd": [
+      "§ 36. Digitale fellesløsninger",
+      "Digitaliseringsdirektoratet skal drifte, forvalte eller stille til rådighet digitale fellesløsninger til bruk i offentlig oppgaveløsning, som kan dekke følgende:\na. Plattformfunksjonalitet\nb. Funksjonalitet for tjenesteproduksjon\nc. Funksjonalitet for å sikre fysiske og juridiske personer tilgang til offentlige tjenester gjennom innlogging, tilgangsstyring og mulighet til å opptre på vegne av andre\nd. Samtykkefunksjonalitet\ne. Funksjonalitet for varsling\nf. Funksjonalitet for hendelsesdistribusjon og datadeling, inkludert meldings- og dialogtjenester\ng. Funksjonalitet for signering\nh. Funksjonalitet for tilgjengeliggjøring av informasjon til sluttbruker\ni. Funksjonalitet for brukerstøtte\nj. Funksjonalitet for oppslag i offentlige registre"
+     ],
+     "fremtidig": true
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-foreslåttparagraf-2",
+     "nummer": null,
+     "tittel": null,
+     "ledd": [
+      "§ 37. Behandling av personopplysninger",
+      "Digitaliseringsdirektoratet kan behandle personopplysninger, herunder opplysninger som nevnt i personvernforordningen artiklene 9 og 10, når dette er nødvendig for å drifte, forvalte eller stille til rådighet funksjoner som nevnt i § 36.",
+      "Offentlige skoler kan dele personopplysninger med Digitaliseringsdirektoratet når dette er nødvendig for å utstede elektronisk ID til elever ved skolen."
+     ],
+     "fremtidig": true
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-2",
+   "navn": "kapII",
+   "overskrift": "II",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "Nåværende kapittel 8 blir kapittel 9.\nNåværende §§ 36 til 39 blir §§ 38 til 41.\n§ 27 første ledd bokstav d skal lyde:\nd. at sertifikatet er utstedt av en sertifikatutsteder som anbefales eller er anerkjent av koordineringsorganet, jf. § 38, eller som forvaltningsorganet kan akseptere i henhold til sin sikkerhetsstrategi."
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-3",
+   "navn": "kapIII",
+   "overskrift": "III",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "Ikrafttredelse\nForskriften trer i kraft 1. januar 2027."
+    }
+   ]
+  }
+ ]
+}

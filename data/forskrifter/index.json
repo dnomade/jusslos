@@ -2869,7 +2869,7 @@
   "id": "forskrift/1990-01-25-92",
   "fil": "1990/forskrift-1990-01-25-92.json",
   "sist_endret": "2026-09-10",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-08"
  },
  {
   "tittel": "Forskrift om bruk av kommunens myndighet etter lov om motorferdsel i utmark og vassdrag – forbud mot helikopterskiing og liknende.",
@@ -3013,7 +3013,7 @@
   "id": "forskrift/2016-12-20-1787",
   "fil": "2016/forskrift-2016-12-20-1787.json",
   "sist_endret": "2026-01-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-08"
  },
  {
   "tittel": "Forskrift om Brukerplan",
@@ -3917,7 +3917,7 @@
   "id": "forskrift/2004-06-25-988",
   "fil": "2004/forskrift-2004-06-25-988.json",
   "sist_endret": "2022-12-20",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-08"
  },
  {
   "tittel": "Forskrift om elektronisk kommunikasjon ved tinglysing av salgspant og leasing av motorvogn",
@@ -4160,12 +4160,28 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Forskrift om endring i forskrift om bruk av kjøretøy",
+  "korttittel": null,
+  "id": "forskrift/2026-11-30-2637",
+  "fil": "2026/forskrift-2026-11-30-2637.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-08"
+ },
+ {
   "tittel": "Forskrift om endring i forskrift om bruk av personlig verneutstyr under kjøring med motorvogn",
   "korttittel": null,
   "id": "forskrift/2026-11-03-2260",
   "fil": "2026/forskrift-2026-11-03-2260.json",
   "sist_endret": "2027-01-01",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Forskrift om endring i forskrift om brukerfinansiering av Parkeringsklagenemnda",
+  "korttittel": null,
+  "id": "forskrift/2026-09-17-2636",
+  "fil": "2026/forskrift-2026-09-17-2636.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-08"
  },
  {
   "tittel": "Forskrift om endring i forskrift om bustøtte",
@@ -4350,6 +4366,14 @@
   "fil": "2026/forskrift-2026-11-24-2612.json",
   "sist_endret": "Finanstilsynet bestemmer",
   "endret_i_repo": "2026-12-04"
+ },
+ {
+  "tittel": "Forskrift om endring i forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (IRB-gulv for risikovekting av eiendomslån)",
+  "korttittel": "Endr. i CRR/CRD-forskriften",
+  "id": "forskrift/2026-12-03-2638",
+  "fil": "2026/forskrift-2026-12-03-2638.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-08"
  },
  {
   "tittel": "Forskrift om endring i forskrift om kjøre- og hviletid og fartsskriver for vegtransport i EØS",
@@ -4742,6 +4766,14 @@
   "fil": "2017/forskrift-2017-12-08-1952.json",
   "sist_endret": "2019-03-08",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Forskrift om endringer i forskrift om elektronisk kommunikasjon med og i forvaltningen (eForvaltningsforskriften)",
+  "korttittel": "Endr. i eForvaltningsforskriften",
+  "id": "forskrift/2026-12-04-2641",
+  "fil": "2026/forskrift-2026-12-04-2641.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-08"
  },
  {
   "tittel": "Forskrift om endringer i forskrift om fiske etter anadrome laksefisk i vassdrag",
@@ -10341,7 +10373,7 @@
   "id": "forskrift/2014-08-22-1097",
   "fil": "2014/forskrift-2014-08-22-1097.json",
   "sist_endret": "2026-12-02",
-  "endret_i_repo": "2026-12-05"
+  "endret_i_repo": "2026-12-08"
  },
  {
   "tittel": "Forskrift om kart over underjords- og dagbruddsanlegg",
@@ -10590,6 +10622,14 @@
   "fil": "2011/forskrift-2011-11-18-1115.json",
   "sist_endret": "2026-07-01",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Forskrift om kommunal cruiseavgift (cruiseavgiftforskriften)",
+  "korttittel": "Cruiseavgiftforskriften",
+  "id": "forskrift/2026-12-04-2642",
+  "fil": "2026/forskrift-2026-12-04-2642.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-08"
  },
  {
   "tittel": "Forskrift om kommunal helse- og omsorgsinstitusjon",
@@ -12525,7 +12565,15 @@
   "id": "forskrift/2025-11-28-2354",
   "fil": "2025/forskrift-2025-11-28-2354.json",
   "sist_endret": "2025-12-05",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-08"
+ },
+ {
+  "tittel": "Forskrift om medlemspremie i pensjonstrygden for fiskere for 2027",
+  "korttittel": null,
+  "id": "forskrift/2026-12-04-2640",
+  "fil": "2026/forskrift-2026-12-04-2640.json",
+  "sist_endret": "2027-01-01, med virkning fra og med første hele premieuke i 2027",
+  "endret_i_repo": "2026-12-08"
  },
  {
   "tittel": "Forskrift om mekling etter ekteskapsloven og barneloven.",
@@ -15033,11 +15081,11 @@
  },
  {
   "tittel": "Forskrift om opptak, studier og eksamen ved Høyskolen for Ledelse og Teologi",
-  "korttittel": "Forskrift om opptak, studier og eksamen ved HLT",
-  "id": "forskrift/2019-09-23-1468",
-  "fil": "2019/forskrift-2019-09-23-1468.json",
-  "sist_endret": "2019-10-01",
-  "endret_i_repo": "2026-11-13"
+  "korttittel": null,
+  "id": "forskrift/2026-03-13-2635",
+  "fil": "2026/forskrift-2026-03-13-2635.json",
+  "sist_endret": "2026-03-13",
+  "endret_i_repo": "2026-12-08"
  },
  {
   "tittel": "Forskrift om opptak, studier og eksamen ved International Stunt Academy",
@@ -24284,8 +24332,8 @@
   "korttittel": "Drikkevannsforskriften",
   "id": "forskrift/2016-12-22-1868",
   "fil": "2016/forskrift-2016-12-22-1868.json",
-  "sist_endret": "2026-01-01",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-03",
+  "endret_i_repo": "2026-12-08"
  },
  {
   "tittel": "Forskrift om vanntrekk ved landing av pelagisk fanget råstoff til konsum",

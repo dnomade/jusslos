@@ -45,7 +45,7 @@
  "siste_rettelse": "2024-01-02 (departementstilhørighet)",
  "korttittel": "eForvaltningsforskriften",
  "tittel": "Forskrift om elektronisk kommunikasjon med og i forvaltningen (eForvaltningsforskriften)",
- "annet": "Hjemmel: Fastsatt ved kgl.res. 25. juni 2004 med hjemmel i lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) § 15a og lov 15. juni 2001 nr. 81 om elektronisk signatur § 5. Fremmet av Arbeids- og administrasjonsdepartementet.\nTilføyd hjemmel: Lov 4. desember 1992 nr. 126 om arkiv (arkivlova) § 12, lov 15. juni 2018 nr. 44 om gjennomføring av EUs forordning om elektronisk identifikasjon og tillitstjenester for elektroniske transaksjoner i det indre marked (lov om elektroniske tillitstjenester) § 10. Lov 20 juni 2025 nr. 96 om dokumentasjon og arkiv (arkivlova) § 24.\nEndret ved forskrifter 2 des 2005 nr. 1398, 17 okt 2008 nr. 1119, 23 nov 2012 nr. 1092, 7 feb 2014 nr. 102 (forskriften endret i sin helhet), 16 okt 2020 nr. 2063, 20 des 2022 nr. 2304.\nRettelser: 25.02.2014 (§ 4 første ledd bokstav a), 05.08.2014 (§ 3 annet ledd), 27.01.2021 (tegnsetting i lister tilpasset universell utforming), 02.01.2024 (departementstilhørighet).",
+ "annet": "Hjemmel: Fastsatt ved kgl.res. 25. juni 2004 med hjemmel i lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) § 15a og lov 15. juni 2001 nr. 81 om elektronisk signatur § 5. Fremmet av Arbeids- og administrasjonsdepartementet.\nTilføyd hjemmel: Lov 4. desember 1992 nr. 126 om arkiv (arkivlova) § 12, lov 15. juni 2018 nr. 44 om gjennomføring av EUs forordning om elektronisk identifikasjon og tillitstjenester for elektroniske transaksjoner i det indre marked (lov om elektroniske tillitstjenester) § 10. Lov 20 juni 2025 nr. 96 om dokumentasjon og arkiv (arkivlova) § 24.\nEndret ved forskrifter 2 des 2005 nr. 1398, 17 okt 2008 nr. 1119, 23 nov 2012 nr. 1092, 7 feb 2014 nr. 102 (forskriften endret i sin helhet), 16 okt 2020 nr. 2063, 20 des 2022 nr. 2304.\nEndres ved forskrift 4 des 2026 nr. 2641 (i kraft 1 jan 2027).\nRettelser: 25.02.2014 (§ 4 første ledd bokstav a), 05.08.2014 (§ 3 annet ledd), 27.01.2021 (tegnsetting i lister tilpasset universell utforming), 02.01.2024 (departementstilhørighet).",
  "refid": "forskrift/2004-06-25-988",
  "eli": "/eli/forskrift/2004/06/25/988",
  "url": "https://lovdata.no/dokument/SF/forskrift/2004-06-25-988",
@@ -410,6 +410,9 @@
      "ledd": [
       "Ved mottak av melding som er underlagt krav om bruk av avansert elektronisk signatur, skal forvaltningsorganet kontrollere, i henhold til kravene fastsatt i organets sikkerhetsstrategi, jf. § 15:\na. at signaturen lar seg verifisere, herunder at meldingen ikke er endret,\nb. at tilknyttet sertifikat fortsatt er gyldig og ikke suspendert eller trukket tilbake, eller det dokumenteres at sertifikatet var gyldig på signeringstidspunktet,\nc. at sertifikatet er egnet for den aktuelle anvendelse, herunder sertifikatets sikkerhetsnivå og eventuelle begrensninger i sertifikatets anvendelsesområde,\nd. at sertifikatet er utstedt av en sertifikatutsteder som anbefales eller er anerkjent av koordineringsorganet, jf. § 36, eller som forvaltningsorganet kan akseptere i henhold til sin sikkerhetsstrategi.",
       "Hvis en melding som er signert med avansert elektronisk signatur ikke tilfredsstiller kontrollene i første ledd, og dette har betydning for behandling av meldingen i forvaltningsorganet, skal det sendes melding til avsender i henhold til reglene i § 7."
+     ],
+     "endringer": [
+      "Endres ved forskrift 4 des 2026 nr. 2641 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -514,6 +517,10 @@
    "overskrift": "Kapittel 8. Diverse bestemmelser",
    "innhold": [
     {
+     "type": "endring",
+     "tekst": "Endres ved forskrift 4 des 2026 nr. 2641 (i kraft 1 jan 2027)."
+    },
+    {
      "type": "paragraf",
      "id": "kapittel-8-paragraf-1",
      "nummer": "§ 36",
@@ -525,7 +532,7 @@
       "Koordineringsorganet kan bestemme at det ved elektronisk kommunikasjon med og i forvaltningen bare skal benyttes sertifikater som er oppført på liste publisert i henhold til forskrift 21. november 2019 nr. 1578 om selvdeklarasjon av ordninger for elektronisk identifikasjon (selvdeklarasjonsforskriften) § 13 første ledd."
      ],
      "endringer": [
-      "Endret ved forskrift 20 des 2022 nr. 2304."
+      "Endret ved forskrift 20 des 2022 nr. 2304. Endres ved forskrift 4 des 2026 nr. 2641 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -538,6 +545,9 @@
       "Forvaltningsorganer som ikke har koblet seg til register over digital kontaktinformasjon og reservasjoner, kan bare gi forhåndsvarsel og underretning om enkeltvedtak ved bruk av elektronisk kommunikasjon til privatpersoner og enheter som ikke er registrert i Enhetsregisteret, når mottakeren uttrykkelig har godtatt dette og har oppgitt den elektroniske adressen som skal benyttes for slikt formål. Det samme gjelder for andre meldinger som har betydning for mottakerens rettsstilling, for behandlingen av saken eller for meldinger som det av andre grunner er av særlig betydning å sikre at vedkommende mottar.",
       "Med mindre et avgitt samtykke er tidsbegrenset, gjelder samtykke til elektronisk kommunikasjon avgitt direkte til forvaltningsorganer, frem til det enkelte forvaltningsorgan har koblet seg til register over digital kontaktinformasjon og reservasjon. Dette gjelder selv om mottaker i perioden reserverer seg mot elektronisk kommunikasjon, jf. § 9. Den elektroniske adressen som ble innhentet sammen med samtykket kan benyttes så lenge samtykket gjelder.",
       "Denne bestemmelsen gjelder ikke utover 1. januar 2016."
+     ],
+     "endringer": [
+      "Endres ved forskrift 4 des 2026 nr. 2641 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -548,6 +558,9 @@
      "ledd": [
       "Personopplysninger som er registrert om den enkelte i kontaktregisteret som er tilknyttet ID-porten kan utleveres til og gjenbrukes i register over digital kontaktinformasjon og reservasjon.",
       "Den enkelte skal informeres om utleveringen og om adgangen til å oppdatere opplysningene, samt om adgangen til å reservere seg mot elektronisk kommunikasjon, jf. § 9, og om adgang til å slette kontaktopplysningene."
+     ],
+     "endringer": [
+      "Endres ved forskrift 4 des 2026 nr. 2641 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -559,7 +572,7 @@
       "Forskriften trer i kraft 1. juli 2004."
      ],
      "endringer": [
-      "Forskriften endret i sin helhet ved forskrift 7 feb 2014 nr. 102 (i kraft straks og 1 juli 2014)."
+      "Forskriften endret i sin helhet ved forskrift 7 feb 2014 nr. 102 (i kraft straks og 1 juli 2014). Endres ved forskrift 4 des 2026 nr. 2641 (i kraft 1 jan 2027)."
      ]
     }
    ]
