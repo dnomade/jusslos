@@ -1,0 +1,250 @@
+{
+ "skjema": "1.0",
+ "type": "forskrift",
+ "datokode": "FOR-2026-12-07-2681",
+ "dokumentid": "SF/forskrift/2026-12-07-2681",
+ "departement": [
+  "Justis- og beredskapsdepartementet"
+ ],
+ "etat": [
+  "Lovavdelingen"
+ ],
+ "ikraft": "2026-12-07",
+ "hjemmel": [
+  {
+   "ref": "lov/2026-06-19-48",
+   "tekst": "lov/2026-06-19-48"
+  },
+  {
+   "ref": "lov/1915-08-13-5",
+   "tekst": "lov/1915-08-13-5"
+  },
+  {
+   "ref": "lov/1916-06-30-1",
+   "tekst": "lov/1916-06-30-1"
+  },
+  {
+   "ref": "lov/1918-05-31-4",
+   "tekst": "lov/1918-05-31-4"
+  },
+  {
+   "ref": "lov/1932-05-27-2",
+   "tekst": "lov/1932-05-27-2"
+  },
+  {
+   "ref": "lov/1935-06-07-2",
+   "tekst": "lov/1935-06-07-2"
+  },
+  {
+   "ref": "lov/1939-02-17-1",
+   "tekst": "lov/1939-02-17-1"
+  },
+  {
+   "ref": "lov/1979-05-18-18",
+   "tekst": "lov/1979-05-18-18"
+  },
+  {
+   "ref": "lov/1980-02-08-2",
+   "tekst": "lov/1980-02-08-2"
+  },
+  {
+   "ref": "lov/1982-12-17-86",
+   "tekst": "lov/1982-12-17-86"
+  },
+  {
+   "ref": "lov/1984-06-08-58",
+   "tekst": "lov/1984-06-08-58"
+  },
+  {
+   "ref": "lov/1984-06-08-59",
+   "tekst": "lov/1984-06-08-59"
+  },
+  {
+   "ref": "lov/1985-06-21-79",
+   "tekst": "lov/1985-06-21-79"
+  },
+  {
+   "ref": "lov/1985-06-21-83",
+   "tekst": "lov/1985-06-21-83"
+  },
+  {
+   "ref": "lov/1989-06-16-69",
+   "tekst": "lov/1989-06-16-69"
+  },
+  {
+   "ref": "lov/1993-06-11-101",
+   "tekst": "lov/1993-06-11-101"
+  },
+  {
+   "ref": "lov/1994-06-24-39",
+   "tekst": "lov/1994-06-24-39"
+  },
+  {
+   "ref": "lov/1996-11-29-72",
+   "tekst": "lov/1996-11-29-72"
+  },
+  {
+   "ref": "lov/1997-06-13-44",
+   "tekst": "lov/1997-06-13-44"
+  },
+  {
+   "ref": "lov/1997-06-13-45",
+   "tekst": "lov/1997-06-13-45"
+  },
+  {
+   "ref": "lov/1999-01-29-6",
+   "tekst": "lov/1999-01-29-6"
+  },
+  {
+   "ref": "lov/1999-03-26-14",
+   "tekst": "lov/1999-03-26-14"
+  },
+  {
+   "ref": "lov/1999-12-17-95",
+   "tekst": "lov/1999-12-17-95"
+  },
+  {
+   "ref": "lov/2001-06-15-93",
+   "tekst": "lov/2001-06-15-93"
+  },
+  {
+   "ref": "lov/2003-06-06-38",
+   "tekst": "lov/2003-06-06-38"
+  },
+  {
+   "ref": "lov/2003-06-06-39",
+   "tekst": "lov/2003-06-06-39"
+  },
+  {
+   "ref": "lov/2004-03-26-17",
+   "tekst": "lov/2004-03-26-17"
+  },
+  {
+   "ref": "lov/2005-05-20-28",
+   "tekst": "lov/2005-05-20-28"
+  },
+  {
+   "ref": "lov/2005-06-17-62",
+   "tekst": "lov/2005-06-17-62"
+  },
+  {
+   "ref": "lov/2005-06-17-85",
+   "tekst": "lov/2005-06-17-85"
+  },
+  {
+   "ref": "lov/2007-06-29-81",
+   "tekst": "lov/2007-06-29-81"
+  },
+  {
+   "ref": "lov/2008-05-15-35",
+   "tekst": "lov/2008-05-15-35"
+  },
+  {
+   "ref": "lov/2009-06-19-58",
+   "tekst": "lov/2009-06-19-58"
+  },
+  {
+   "ref": "lov/2011-11-25-44",
+   "tekst": "lov/2011-11-25-44"
+  },
+  {
+   "ref": "lov/2014-06-20-28",
+   "tekst": "lov/2014-06-20-28"
+  },
+  {
+   "ref": "lov/2015-04-10-17",
+   "tekst": "lov/2015-04-10-17"
+  },
+  {
+   "ref": "lov/2018-03-23-3",
+   "tekst": "lov/2018-03-23-3"
+  },
+  {
+   "ref": "lov/2018-06-01-24",
+   "tekst": "lov/2018-06-01-24"
+  },
+  {
+   "ref": "lov/2018-06-22-83",
+   "tekst": "lov/2018-06-22-83"
+  },
+  {
+   "ref": "lov/2019-03-15-6",
+   "tekst": "lov/2019-03-15-6"
+  },
+  {
+   "ref": "lov/2019-03-22-7",
+   "tekst": "lov/2019-03-22-7"
+  },
+  {
+   "ref": "lov/2019-06-14-21",
+   "tekst": "lov/2019-06-14-21"
+  },
+  {
+   "ref": "lov/2019-12-20-109",
+   "tekst": "lov/2019-12-20-109"
+  },
+  {
+   "ref": "lov/2020-04-24-31",
+   "tekst": "lov/2020-04-24-31"
+  },
+  {
+   "ref": "lov/2020-05-07-38",
+   "tekst": "lov/2020-05-07-38"
+  },
+  {
+   "ref": "lov/2020-12-18-146",
+   "tekst": "lov/2020-12-18-146"
+  },
+  {
+   "ref": "lov/2021-12-22-163",
+   "tekst": "lov/2021-12-22-163"
+  },
+  {
+   "ref": "lov/2022-12-16-91",
+   "tekst": "lov/2022-12-16-91"
+  },
+  {
+   "ref": "lov/2024-12-13-76",
+   "tekst": "lov/2024-12-13-76"
+  },
+  {
+   "ref": "lov/2025-04-10-9",
+   "tekst": "lov/2025-04-10-9"
+  }
+ ],
+ "kunngjort": "2026-12-07 14:35",
+ "tittel": "Overgangsregler til lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling)",
+ "annet": "Hjemmel: Fastsatt av Justis- og beredskapsdepartementet 7. desember 2026 med hjemmel i lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling) del XXVIII nr. 3.",
+ "refid": "forskrift/2026-12-07-2681",
+ "eli": "/eli/forskrift/2026/12/07/2681",
+ "url": "https://lovdata.no/dokument/SF/forskrift/2026-12-07-2681",
+ "innhold": [
+  {
+   "type": "paragraf",
+   "id": "paragraf-1",
+   "nummer": "§ 1",
+   "tittel": null,
+   "ledd": [
+    "Lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling) gjelder for begjæringer om åpning av rekonstruksjonsforhandling som fremsettes etter lovens ikrafttredelse."
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-2",
+   "nummer": "§ 2",
+   "tittel": null,
+   "ledd": [
+    "Reglene om tvangsakkord under konkurs i lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling) gjelder der konkursen er åpnet etter lovens ikrafttredelse."
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-3",
+   "nummer": "§ 3",
+   "tittel": null,
+   "ledd": [
+    "Overgangsreglene trer i kraft straks."
+   ]
+  }
+ ]
+}

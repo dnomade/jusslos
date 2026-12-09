@@ -1,5 +1,5 @@
 {
- "dataversjon": "2026-12-08.42532861",
+ "dataversjon": "2026-12-09.f13bca36",
  "dokumenter": {
   "DEL/forskrift/1957-06-07-3391": {
    "fil": "data/delegeringer/1957/del-forskrift-1957-06-07-3391.json",
@@ -18334,8 +18334,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om salær fra det offentlige til advokater m.v.",
    "korttittel": "Salærforskriften",
-   "sha256": "7db2ab3e9a684e806c3ef5db970cfa5544ead284ae0afbf5e449cf296e552879",
-   "endret": "2026-11-13"
+   "sha256": "c3e5e56857494a6293f3a5a9626e9f113b7b8b97b350286576436c749b4a4710",
+   "endret": "2026-12-09"
   },
   "forskrift/1997-12-15-1305": {
    "fil": "data/forskrifter/1997/forskrift-1997-12-15-1305.json",
@@ -20358,8 +20358,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om fastsetjing og endring av fostringstilskot",
    "korttittel": "Forskrift om fastsetjing av fostringstilskot",
-   "sha256": "c6813611b81bc91bc4d04806752e41b8d9f21b696cd50eaa972b273201510b88",
-   "endret": "2026-11-13"
+   "sha256": "bcf4bb2f9fd7ba0e1241b5645e81411cdcd6b1a16d5bba5afe50b5386649a085",
+   "endret": "2026-12-09"
   },
   "forskrift/2003-01-30-85": {
    "fil": "data/forskrifter/2003/forskrift-2003-01-30-85.json",
@@ -20390,8 +20390,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om gjennomføringen av bestemmelsene om inntektsprøving av forskott",
    "korttittel": "Forskrift om inntektsprøving av forskott",
-   "sha256": "4a2b556a66fa395adb55e707de4c8f13584c2b5f60516d6d9f9ef8a2471d10ab",
-   "endret": "2026-11-13"
+   "sha256": "1e97fd976539e2afcf48e41d351cc59c79f936ed350d16df582cabdf8d69e0e7",
+   "endret": "2026-12-09"
   },
   "forskrift/2003-02-06-139": {
    "fil": "data/forskrifter/2003/forskrift-2003-02-06-139.json",
@@ -21990,8 +21990,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om salær fra det offentlige til advokater m.fl. etter faste satser (stykkprissatser) ved fri rettshjelp og i straffesaker",
    "korttittel": "Stykkprisforskriften",
-   "sha256": "6cb8b45ab8145c8d3ccd6a001638af393556d67dca15ba60ccc6728dd506f115",
-   "endret": "2026-11-13"
+   "sha256": "483a9ef51c97fb7bbef73a46580e6fa38d8f57635aced6477833e5825d3e37aa",
+   "endret": "2026-12-09"
   },
   "forskrift/2005-12-16-1477": {
    "fil": "data/forskrifter/2005/forskrift-2005-12-16-1477.json",
@@ -22574,8 +22574,8 @@
    "type": "forskrift",
    "tittel": "Forskrift til utfylling og gjennomføring mv. av regnskapsloven av 17. juli 1998 nr. 56",
    "korttittel": "Forskrift til regnskapsloven",
-   "sha256": "eff51ebb5587b8434bfc7b078dc52b8257ccf3efa4470707a7cd8cc3e948eb28",
-   "endret": "2026-11-13"
+   "sha256": "7eace6cd1e9c8fcaedbcc174ae0701830cd77391a0dfad03cb4f9d0cd7729c67",
+   "endret": "2026-12-09"
   },
   "forskrift/2006-09-08-1040": {
    "fil": "data/forskrifter/2006/forskrift-2006-09-08-1040.json",
@@ -22590,8 +22590,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om restriktive tiltak i lys av situasjonen i Belarus og Belarus' medvirkning i Russlands aggresjon mot Ukraina",
    "korttittel": "Sanksjonsforskrift Belarus",
-   "sha256": "01c560d3379b81ab55cbd492fcf2ab2836935f98228ba54fea57428bd8ef7908",
-   "endret": "2026-11-13"
+   "sha256": "4c119f8354e96ede7259ef86b5c8c1457383fb4edbda04a88034ec480bccd994",
+   "endret": "2026-12-09"
   },
   "forskrift/2006-10-11-1148": {
    "fil": "data/forskrifter/2006/forskrift-2006-10-11-1148.json",
@@ -22742,8 +22742,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om konsesjon for landingsplasser (BSL E 1-1).",
    "korttittel": null,
-   "sha256": "bcc572ce54f0612a9df7c8add51edf232f132ba774f1fae3c826f81127e5f83f",
-   "endret": "2026-11-13"
+   "sha256": "a9570438b2377eec080767a22fb093023d26e69f648dae1db2ffcf7f8f22c4d3",
+   "endret": "2026-12-09"
   },
   "forskrift/2007-01-16-50": {
    "fil": "data/forskrifter/2007/forskrift-2007-01-16-50.json",
@@ -23222,8 +23222,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om godtgjørelse for å yte poliklinisk helsehjelp i spesialisthelsetjenesten (poliklinikkforskriften)",
    "korttittel": "Poliklinikkforskriften",
-   "sha256": "12562c62f09e44921362e1c6ebac8e7338cd324ce12cdf72cdd56022669c9a35",
-   "endret": "2026-11-13"
+   "sha256": "9f271dc3db020419889ccd1e73fc115f817c38c60c2dca4740c6c8994c22fce1",
+   "endret": "2026-12-09"
   },
   "forskrift/2007-12-20-1723": {
    "fil": "data/forskrifter/2007/forskrift-2007-12-20-1723.json",
@@ -25294,8 +25294,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om merking og omsetning av fôrvarer",
    "korttittel": "Forskrift om merking mm av forvarer",
-   "sha256": "8b73f79da375302fd3ed225c9ada733620c08cc2cd19611de904d6e20b970b14",
-   "endret": "2026-11-13"
+   "sha256": "e0f7783fc0f833063e26b9a404bdd48ea6a3e84c1f60ba5ff009777c1b270ab8",
+   "endret": "2026-12-09"
   },
   "forskrift/2011-04-07-367": {
    "fil": "data/forskrifter/2011/forskrift-2011-04-07-367.json",
@@ -25910,8 +25910,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om særskilte beskyttelsestiltak ved import av ris og risprodukter fra Kina",
    "korttittel": "Forskrift om tiltak ved risimport fra Kina",
-   "sha256": "bc35a6000e89584f200a3d7849a7b383b275e451569861f34f2bb004a13f8eda",
-   "endret": "2026-11-13"
+   "sha256": "a1bdd43837ba3bfa229115c8498185dcbfa792f8b0934d851b33dea29be48a3d",
+   "endret": "2026-12-09"
   },
   "forskrift/2012-01-16-54": {
    "fil": "data/forskrifter/2012/forskrift-2012-01-16-54.json",
@@ -26598,8 +26598,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om kosmetikk og kroppspleieprodukter",
    "korttittel": null,
-   "sha256": "828396cd7bb093de2691cefa703ff8a97f25093a26edfbf7d87b15aa9e5da652",
-   "endret": "2026-11-13"
+   "sha256": "61a1c4bce086da08e6f3ef4eb30ce7d15b7ca453166f7c596cbf2d16be889e7c",
+   "endret": "2026-12-09"
   },
   "forskrift/2013-04-26-412": {
    "fil": "data/forskrifter/2013/forskrift-2013-04-26-412.json",
@@ -27070,8 +27070,8 @@
    "type": "forskrift",
    "tittel": "Operational directive – operation to and from airfields north of 65° latitude – Compass system limitations due to magnetic inclination/dip",
    "korttittel": "Operational directive according to the Aviation Act",
-   "sha256": "c6a5a9f8a25d612efbe21be83b743eadfe6e7fe210bfd3a2e9d2daa94096e92a",
-   "endret": "2026-11-13"
+   "sha256": "31c9f63206f4eee76851c56fb9ff457b0e1f0d37bee3a4c67fba037d4ae46a70",
+   "endret": "2026-12-09"
   },
   "forskrift/2013-12-20-1656": {
    "fil": "data/forskrifter/2013/forskrift-2013-12-20-1656.json",
@@ -27518,8 +27518,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (CRR/CRD-forskriften)",
    "korttittel": "CRR/CRD-forskriften",
-   "sha256": "39bed73d4895ebedee1a32a7f3726ccc19923306513236d295469002b7b91909",
-   "endret": "2026-12-08"
+   "sha256": "049e29702132b414319f46b5ff6aeb6099799a662050af367edf8b5832bf70cf",
+   "endret": "2026-12-09"
   },
   "forskrift/2014-08-22-1121": {
    "fil": "data/forskrifter/2014/forskrift-2014-08-22-1121.json",
@@ -27710,8 +27710,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om uføretrygd fra folketrygden",
    "korttittel": null,
-   "sha256": "efc4cdb76d8134181816cc2d5db1c24c6938ef94bba65a7d8562ebf0a8eb57ba",
-   "endret": "2026-11-13"
+   "sha256": "265d0558819db3ca6831faf8fc2a7d000fe264cf1113c968d1e0589ce248846a",
+   "endret": "2026-12-09"
   },
   "forskrift/2014-12-10-1566": {
    "fil": "data/forskrifter/2014/forskrift-2014-12-10-1566.json",
@@ -29486,8 +29486,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om finansforetak og finanskonsern (finansforetaksforskriften)",
    "korttittel": "Finansforetaksforskriften",
-   "sha256": "d335a063f06e022d4917f8bd78429b85c874177aefc0731ee08da5405bedc8eb",
-   "endret": "2026-12-03"
+   "sha256": "60307e962f7cae40888deed893526df5c2cf75c464743717d8b42c1fd67771a7",
+   "endret": "2026-12-09"
   },
   "forskrift/2016-12-09-1503": {
    "fil": "data/forskrifter/2016/forskrift-2016-12-09-1503.json",
@@ -29534,8 +29534,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om strålevern og bruk av stråling (strålevernforskriften)",
    "korttittel": "Strålevernforskriften",
-   "sha256": "8e595ec44e5194befd549d06300de9b350d1f059a9ff3f3bf09db9c83d6dff88",
-   "endret": "2026-11-13"
+   "sha256": "73bc449915e0e848275dab426d63ddbe1d33130eebe7b5b20f10bc56b3b29fc0",
+   "endret": "2026-12-09"
   },
   "forskrift/2016-12-16-1770": {
    "fil": "data/forskrifter/2016/forskrift-2016-12-16-1770.json",
@@ -31702,8 +31702,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om trafikkflyger fagskoleutdanning CAE Oslo Aviation Academy",
    "korttittel": "Forskrift om trafikkflyger fagskoleutdanning CAE Oslo Aviation Academy",
-   "sha256": "38b9785823915ae1f1a027a75b194d1a598960dc69b9e8cfdbf466579e6de2d4",
-   "endret": "2026-11-13"
+   "sha256": "73ce1c92f7e5d53498f345bd3007b687820671e2ff0e31e9699abad872e1d171",
+   "endret": "2026-12-09"
   },
   "forskrift/2019-11-18-1520": {
    "fil": "data/forskrifter/2019/forskrift-2019-11-18-1520.json",
@@ -32422,8 +32422,8 @@
    "type": "forskrift",
    "tittel": "Midlertidig forskrift om fastsettelse av pris ved pliktig tilbud",
    "korttittel": "Midl. forskrift om fastsettelse av pris ved pliktig tilbud",
-   "sha256": "e59afee04dd07e9f7e1321488b6ae481065e4202c9b40cf88bd6c6980d0d0410",
-   "endret": "2026-11-13"
+   "sha256": "996bd344de52f6d3b42fad5bf1da1bbc4ac0c7311b27f8df534ed449f3c536de",
+   "endret": "2026-12-09"
   },
   "forskrift/2020-05-26-1076": {
    "fil": "data/forskrifter/2020/forskrift-2020-05-26-1076.json",
@@ -34710,8 +34710,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om Kommunal- og distriktsdepartementets tilskudd til Forskningsbasert innovasjon i regionene FORREGION forvaltet av fylkeskommunene",
    "korttittel": null,
-   "sha256": "d59993636fb47d75d9930905601ac653a55378a40ee53ada96e02231d77d25dc",
-   "endret": "2026-11-13"
+   "sha256": "f2b828ae0f56b7e95d7a142e6b8dd2caec30ba4e4ac6c8ef399f3b15b9b7d1fc",
+   "endret": "2026-12-09"
   },
   "forskrift/2022-02-14-253": {
    "fil": "data/forskrifter/2022/forskrift-2022-02-14-253.json",
@@ -34758,8 +34758,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om beskyttelse av Prosciutto di San Daniele som opprinnelsesbetegnelse",
    "korttittel": null,
-   "sha256": "07ef6b45ba2a7d3467cb9688e1bed2e5d0ff401406496c91b81f41f427ed7cf8",
-   "endret": "2026-11-13"
+   "sha256": "3a02f2b5c835a6a8744e5236776cf44b3e2bf857c83cf5c5a18559b69a674ad5",
+   "endret": "2026-12-09"
   },
   "forskrift/2022-03-15-422": {
    "fil": "data/forskrifter/2022/forskrift-2022-03-15-422.json",
@@ -37958,8 +37958,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om restriktive tiltak i lys av situasjonen i Russland",
    "korttittel": "Sanksjonsforskrift Russland (situasjonen i landet)",
-   "sha256": "a300341a150826295d39f936723244037e09ab208f121a570f5b0603e8cff3ee",
-   "endret": "2026-11-13"
+   "sha256": "97eff4fb76d732b738507545f8005a50aa4506663e42e618384da15f29a204f2",
+   "endret": "2026-12-09"
   },
   "forskrift/2025-03-14-531": {
    "fil": "data/forskrifter/2025/forskrift-2025-03-14-531.json",
@@ -38702,8 +38702,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om fastsettelse av utleggstrekk og fordeling av trekkbeløp",
    "korttittel": null,
-   "sha256": "a9be0056668d85bc8a19906511da530c918522d1995f16ebdab557b62ef08747",
-   "endret": "2026-11-13"
+   "sha256": "e13517ac093263c90fefdc1008e630015f85bafb4c60eb139409bd1cb8e46934",
+   "endret": "2026-12-09"
   },
   "forskrift/2025-07-09-1508": {
    "fil": "data/forskrifter/2025/forskrift-2025-07-09-1508.json",
@@ -38718,8 +38718,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om elektronisk kommunikasjon med alminnelig namsmann og Innkrevingsmyndigheten",
    "korttittel": null,
-   "sha256": "0a67087df1a1fdc109ea655148b12b595c66f76d92264ee571d194dda75e91a4",
-   "endret": "2026-11-13"
+   "sha256": "1148b0c807b77696ce5411cdb6036636b77a7ca495d5ff6ac4b1f72bb903b3df",
+   "endret": "2026-12-09"
   },
   "forskrift/2025-07-09-1510": {
    "fil": "data/forskrifter/2025/forskrift-2025-07-09-1510.json",
@@ -41417,6 +41417,14 @@
    "sha256": "c458230385c26334cd7bc5b064fb57068736962637d4933376a0bf8cafb59018",
    "endret": "2026-12-08"
   },
+  "forskrift/2026-12-03-2672": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-03-2672.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om regulering av fisket for fartøy som fører grønlandsk flagg i Norges økonomiske sone i 2027",
+   "korttittel": null,
+   "sha256": "dfe9154c8619a4215052b515803da1dc615332efa20cba8acd2d6b82e6c6727e",
+   "endret": "2026-12-09"
+  },
   "forskrift/2026-12-04-2640": {
    "fil": "data/forskrifter/2026/forskrift-2026-12-04-2640.json",
    "type": "forskrift",
@@ -41440,6 +41448,38 @@
    "korttittel": "Cruiseavgiftforskriften",
    "sha256": "643543360a87926e981d4eae0a0d8f66902789fddbf1bf1e8519a4fcc8ca864c",
    "endret": "2026-12-08"
+  },
+  "forskrift/2026-12-04-2675": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-04-2675.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om uføretrygd fra folketrygden",
+   "korttittel": null,
+   "sha256": "c9126a0f818298fbc50874dd9aa499e47e39400567e628c5703f0db4ca09cb05",
+   "endret": "2026-12-09"
+  },
+  "forskrift/2026-12-04-2678": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-04-2678.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om fastsettelse av utleggstrekk og fordeling av trekkbeløp",
+   "korttittel": null,
+   "sha256": "36a24e791214635c4d00e22d782982ea52a49261e2de2f1fcda20952892cda9d",
+   "endret": "2026-12-09"
+  },
+  "forskrift/2026-12-07-2679": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-07-2679.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i stykkprisforskriften og salærforskriften",
+   "korttittel": null,
+   "sha256": "3bbaaa831e69dd0f69e209ef04178586b43398076d0e6f91b90a9b25db9d2cf7",
+   "endret": "2026-12-09"
+  },
+  "forskrift/2026-12-07-2681": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-07-2681.json",
+   "type": "forskrift",
+   "tittel": "Overgangsregler til lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling)",
+   "korttittel": null,
+   "sha256": "a52ab0f812bd237df262ffef2061d6ca532eef94b1afbfd147442273b689f2b3",
+   "endret": "2026-12-09"
   },
   "lov/1687-04-15": {
    "fil": "data/lover/1687/lov-1687-04-15.json",
