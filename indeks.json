@@ -1,5 +1,5 @@
 {
- "dataversjon": "2026-12-09.f13bca36",
+ "dataversjon": "2026-12-10.58605bfd",
  "dokumenter": {
   "DEL/forskrift/1957-06-07-3391": {
    "fil": "data/delegeringer/1957/del-forskrift-1957-06-07-3391.json",
@@ -18878,8 +18878,8 @@
    "type": "forskrift",
    "tittel": "Forskrift til utfylling og gjennomføring mv. av skatteloven av 26. mars 1999 nr. 14",
    "korttittel": "FSFIN Forskrift til skatteloven",
-   "sha256": "1c0aa62c4b45c22fd8d05fab5b4dc78ed3c4e9f2a055a2803d1b45e49d476ade",
-   "endret": "2026-11-13"
+   "sha256": "0af48d3f1c7d678a80a106d1e2e58222818757d90846f7630e8b9388d58f6082",
+   "endret": "2026-12-10"
   },
   "forskrift/1999-11-22-1160": {
    "fil": "data/forskrifter/1999/forskrift-1999-11-22-1160.json",
@@ -21302,8 +21302,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om gjenvinning og behandling av avfall (avfallsforskriften)",
    "korttittel": "Avfallsforskriften",
-   "sha256": "4883725238fc89a9bcfae8ec770deecdeb3ab1a115961d97dc55f32f15e5b110",
-   "endret": "2026-11-13"
+   "sha256": "9e5824920f823d83d8088d8d2ac8d78ce592e2de023daede9fad06ca02c5da68",
+   "endret": "2026-12-10"
   },
   "forskrift/2004-06-01-931": {
    "fil": "data/forskrifter/2004/forskrift-2004-06-01-931.json",
@@ -23014,8 +23014,8 @@
    "type": "forskrift",
    "tittel": "Forskrift til verdipapirhandelloven (verdipapirforskriften)",
    "korttittel": "Verdipapirforskriften",
-   "sha256": "09407c695f2032521db19b59d0b6c35464d3a4b489dd681d91bd82ffcc22a82c",
-   "endret": "2026-11-17"
+   "sha256": "fc66781f291f9106452173ae30c8ec2c18f8e787a69df67361ecc987bbf8072b",
+   "endret": "2026-12-10"
   },
   "forskrift/2007-06-29-904": {
    "fil": "data/forskrifter/2007/forskrift-2007-06-29-904.json",
@@ -24534,8 +24534,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om posisjonsrapportering og elektronisk rapportering for norske fiske- og fangstfartøy",
    "korttittel": "ERS-forskriften",
-   "sha256": "d8d4546f3a1cbe6c64d90cd7983177df52222b8bff1ded3d319b0cba89b61df1",
-   "endret": "2026-11-13"
+   "sha256": "849438bf222fa42795b5b255511a8599e29fb0d8a7bc14aef4326b275a5a1879",
+   "endret": "2026-12-10"
   },
   "forskrift/2009-12-22-1745": {
    "fil": "data/forskrifter/2009/forskrift-2009-12-22-1745.json",
@@ -27518,8 +27518,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (CRR/CRD-forskriften)",
    "korttittel": "CRR/CRD-forskriften",
-   "sha256": "049e29702132b414319f46b5ff6aeb6099799a662050af367edf8b5832bf70cf",
-   "endret": "2026-12-09"
+   "sha256": "77d696e4708566980e8d71f486a9e6d64a17ac24e9387c34a99c8afc9d1b551b",
+   "endret": "2026-12-10"
   },
   "forskrift/2014-08-22-1121": {
    "fil": "data/forskrifter/2014/forskrift-2014-08-22-1121.json",
@@ -29262,16 +29262,16 @@
    "type": "forskrift",
    "tittel": "Forskrift om offentlige anskaffelser (anskaffelsesforskriften)",
    "korttittel": "Anskaffelsesforskriften – FOA",
-   "sha256": "b54ea4832567f6042d8688d3712e609618699d5a39c34d2ae9c660404f1ed64e",
-   "endret": "2026-11-13"
+   "sha256": "80776709382c9147f67f31268a83578fb65674c7331dd74096ac6dffc3146b64",
+   "endret": "2026-12-10"
   },
   "forskrift/2016-08-12-975": {
    "fil": "data/forskrifter/2016/forskrift-2016-08-12-975.json",
    "type": "forskrift",
    "tittel": "Forskrift om innkjøpsregler i forsyningssektorene (forsyningsforskriften)",
    "korttittel": "Forsyningsforskriften",
-   "sha256": "06d122835085e6683118f9d6f1821d6ff093dc591e5f9a1634454bed2118c932",
-   "endret": "2026-11-13"
+   "sha256": "a545275778a1832451179e6faf3565ffaf0d4acab65aafa8aa0fc8040ab7fdc9",
+   "endret": "2026-12-10"
   },
   "forskrift/2016-08-12-976": {
    "fil": "data/forskrifter/2016/forskrift-2016-08-12-976.json",
@@ -29486,8 +29486,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om finansforetak og finanskonsern (finansforetaksforskriften)",
    "korttittel": "Finansforetaksforskriften",
-   "sha256": "60307e962f7cae40888deed893526df5c2cf75c464743717d8b42c1fd67771a7",
-   "endret": "2026-12-09"
+   "sha256": "35bfb216473b391640891d55b29ef8fda4fa3a8d381e33efde57044638103220",
+   "endret": "2026-12-10"
   },
   "forskrift/2016-12-09-1503": {
    "fil": "data/forskrifter/2016/forskrift-2016-12-09-1503.json",
@@ -41465,6 +41465,22 @@
    "sha256": "36a24e791214635c4d00e22d782982ea52a49261e2de2f1fcda20952892cda9d",
    "endret": "2026-12-09"
   },
+  "forskrift/2026-12-06-2703": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-06-2703.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om offentlige anskaffelser",
+   "korttittel": "Endr. i anskaffelsesforskriften",
+   "sha256": "0c711f2ecddd3039e5a5e0d0ef92e756c3efa22f495f6272d793fb55ec80ba90",
+   "endret": "2026-12-10"
+  },
+  "forskrift/2026-12-06-2704": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-06-2704.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om innkjøpsregler i forsyningssektorene (forsyningsforskriften)",
+   "korttittel": "Endr. i forsyningsforskriften",
+   "sha256": "bbeffd9b0f81b1f27091ae9fc645f0c3d1b5691ac61803deb67bd1342a0a301f",
+   "endret": "2026-12-10"
+  },
   "forskrift/2026-12-07-2679": {
    "fil": "data/forskrifter/2026/forskrift-2026-12-07-2679.json",
    "type": "forskrift",
@@ -41480,6 +41496,46 @@
    "korttittel": null,
    "sha256": "a52ab0f812bd237df262ffef2061d6ca532eef94b1afbfd147442273b689f2b3",
    "endret": "2026-12-09"
+  },
+  "forskrift/2026-12-07-2688": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-07-2688.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift til skatteloven",
+   "korttittel": "Endr. i FSFIN Forskrift til skatteloven",
+   "sha256": "096c9ff18060c6438b35fbf4746ea0da56acfe16cb5a4858741f6cec337e9455",
+   "endret": "2026-12-10"
+  },
+  "forskrift/2026-12-07-2689": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-07-2689.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i verdipapirforskriften og finansforetaksforskriften",
+   "korttittel": "Endr. i verdipapirforskriften og finansforetaksforskriften",
+   "sha256": "505db606d3c728645665b3eda0098ff8c2c931b0276d1d58358d02e25ccca350",
+   "endret": "2026-12-10"
+  },
+  "forskrift/2026-12-08-2690": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-08-2690.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket",
+   "korttittel": "Endr. i CRR/CRD-forskriften",
+   "sha256": "59c22f5e9acaeb576fab8dc30f42f44dd662568be1dd43dfa0279a2f095afc2e",
+   "endret": "2026-12-10"
+  },
+  "forskrift/2026-12-08-2691": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-08-2691.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i avfallsforskriften kapittel 1, 4, 5, 6, 7, 7A, 7B og 14 (indeksregulering av gebyrsatser)",
+   "korttittel": "Endr. i avfallsforskriften",
+   "sha256": "38aa2d6216c5b8ec3c04659b7b3e261b405726905ae2416eff05fbaf2bc18401",
+   "endret": "2026-12-10"
+  },
+  "forskrift/2026-12-08-2692": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-08-2692.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om posisjonsrapportering og elektronisk rapportering for norske fiske- og fangstfartøy",
+   "korttittel": null,
+   "sha256": "b23378a70c607ead38b80967da58c0ffcdd1ec29eb136ea7608b8c2ba6ecf24e",
+   "endret": "2026-12-10"
   },
   "lov/1687-04-15": {
    "fil": "data/lover/1687/lov-1687-04-15.json",
