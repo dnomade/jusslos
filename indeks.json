@@ -1,5 +1,5 @@
 {
- "dataversjon": "2026-12-10.58605bfd",
+ "dataversjon": "2026-12-11.d3f4eff5",
  "dokumenter": {
   "DEL/forskrift/1957-06-07-3391": {
    "fil": "data/delegeringer/1957/del-forskrift-1957-06-07-3391.json",
@@ -21302,8 +21302,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om gjenvinning og behandling av avfall (avfallsforskriften)",
    "korttittel": "Avfallsforskriften",
-   "sha256": "9e5824920f823d83d8088d8d2ac8d78ce592e2de023daede9fad06ca02c5da68",
-   "endret": "2026-12-10"
+   "sha256": "3425ef877d64472c579c76cac50fad11ee8983a427d1431462c9e95694bbf802",
+   "endret": "2026-12-11"
   },
   "forskrift/2004-06-01-931": {
    "fil": "data/forskrifter/2004/forskrift-2004-06-01-931.json",
@@ -21886,8 +21886,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om fredning av Indre Wijdefjorden nasjonalpark på Svalbard",
    "korttittel": "Forskrift om Indre Wijdefjorden nasjonalpark",
-   "sha256": "7c0d6eaadc3e67238038d42a3d7e4d3dd3eae07e1049b228825a51bf7f47f2c3",
-   "endret": "2026-11-13"
+   "sha256": "3be8d2a2d3d12a31fc6b75abf5f02da8d9808b7bc9fd5ee9dbcbd74addef9e78",
+   "endret": "2026-12-11"
   },
   "forskrift/2005-09-27-1094": {
    "fil": "data/forskrifter/2005/forskrift-2005-09-27-1094.json",
@@ -24558,8 +24558,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om beregning av arbeidsgiverandel m.m.",
    "korttittel": "Forskrift om beregning av arbeidsgiverandel m.m.",
-   "sha256": "6f8e8281ed2eb2493497f1b1672c54e618c647eb41dc6b6d06c8d490404bfb49",
-   "endret": "2026-11-13"
+   "sha256": "17d1c9e5ba7835b74a8a6e65a543e9a256d8c9c5f18ff09316d6d8e2b7ad12e4",
+   "endret": "2026-12-11"
   },
   "forskrift/2009-12-22-1810": {
    "fil": "data/forskrifter/2009/forskrift-2009-12-22-1810.json",
@@ -26582,8 +26582,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om vin (vinforskriften)",
    "korttittel": "Vinforskriften",
-   "sha256": "03f9dbf11a6d9087e6d2898c1d78f39147fc85798c8ff1ac177652365ec9ff9d",
-   "endret": "2026-11-13"
+   "sha256": "932754231f671ffa611f077702bf9bb762e93e4ae947c8980187cffd0b3b242a",
+   "endret": "2026-12-11"
   },
   "forskrift/2013-04-05-959": {
    "fil": "data/forskrifter/2013/forskrift-2013-04-05-959.json",
@@ -27414,8 +27414,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om brannsikring på skip",
    "korttittel": "Forskrift om brannsikring på skip",
-   "sha256": "2f2a1190d368eac3802733371b009e421fc2c01e7d2c22991341296bc393be4d",
-   "endret": "2026-12-03"
+   "sha256": "6a221c6aebdc3147ace45fdc1d8e0f51c5d433a42f622b328a349b1b9a60bb00",
+   "endret": "2026-12-11"
   },
   "forskrift/2014-07-01-944": {
    "fil": "data/forskrifter/2014/forskrift-2014-07-01-944.json",
@@ -28086,8 +28086,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om plantevernmidler",
    "korttittel": "Forskrift om plantevernmidler",
-   "sha256": "c695e58c9ac6f2f1d3d25858e97ee3aee35a9001dfc464d5f742d62ef8f5ed1e",
-   "endret": "2026-11-13"
+   "sha256": "310f97e6101d4377128a968544b79e3b6307289ccaff01c8c1c819b18e7352e4",
+   "endret": "2026-12-11"
   },
   "forskrift/2015-05-07-488": {
    "fil": "data/forskrifter/2015/forskrift-2015-05-07-488.json",
@@ -28326,8 +28326,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om måling av skip og flyttbare innretninger",
    "korttittel": "Forskrift om måling av skip mv.",
-   "sha256": "06972400608fff48a1c3c2d31f4193b45b80b377bfe65e897df8c12fe582f5ae",
-   "endret": "2026-11-13"
+   "sha256": "2f76603bd517a984f9a2d49dfd167fba174b74a5c25ef88737d71626d7c3c53e",
+   "endret": "2026-12-11"
   },
   "forskrift/2015-07-01-814": {
    "fil": "data/forskrifter/2015/forskrift-2015-07-01-814.json",
@@ -28382,8 +28382,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om prøvetaking og analyse for offentlig kontroll av visse forurensende stoffer i næringsmidler",
    "korttittel": "Forskrift om prøvetaking mv. for forurensende næringsmidler",
-   "sha256": "94f2be7bc2f88b967c0401be440ef6cb8a1a231f32db4531a3906fea61092514",
-   "endret": "2026-11-20"
+   "sha256": "49b6f62113755bcb76b4c2930436814f7925e8545be3d54dd5ba94b394b4c3c5",
+   "endret": "2026-12-11"
   },
   "forskrift/2015-07-06-874": {
    "fil": "data/forskrifter/2015/forskrift-2015-07-06-874.json",
@@ -30166,8 +30166,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om ballastvannbehandling på skip og flyttbare innretninger",
    "korttittel": "Forskrift om ballastvannbehandling på skip mv.",
-   "sha256": "1f31c2541dada31477f56891d9de2f6e8068758ed7d5bad8be09e05bd8e1f273",
-   "endret": "2026-12-03"
+   "sha256": "0e3b22f9f2447a97143c242080dbe4794ae8908872e90c5b7a4201e00e56377a",
+   "endret": "2026-12-11"
   },
   "forskrift/2017-09-14-1405": {
    "fil": "data/forskrifter/2017/forskrift-2017-09-14-1405.json",
@@ -30230,8 +30230,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om trykkpåkjent utstyr",
    "korttittel": "Forskrift om trykkpåkjent utstyr",
-   "sha256": "409d6f3650bf4057334499b682483aa0bebf2fb12c1b73010c41b41b7a30d9e1",
-   "endret": "2026-11-13"
+   "sha256": "222069440a48b5190bc1aad2eac7fb49b338bb73425c86f8a79739dd9189241c",
+   "endret": "2026-12-11"
   },
   "forskrift/2017-10-13-1615": {
    "fil": "data/forskrifter/2017/forskrift-2017-10-13-1615.json",
@@ -30590,8 +30590,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om avl av storfe, svin, sau, geit og hest (husdyravlsforskriften)",
    "korttittel": "Husdyravlsforskriften",
-   "sha256": "2a1f2593af0147b468864aceb26a9dd7b4ef72147de14bfd56aadd113ab46bb0",
-   "endret": "2026-11-13"
+   "sha256": "902e3ce5d7170857337fef3bd5ccf2bcf28c447b7dd66ea4746ce7ca4d876b88",
+   "endret": "2026-12-11"
   },
   "forskrift/2018-02-06-177": {
    "fil": "data/forskrifter/2018/forskrift-2018-02-06-177.json",
@@ -32174,8 +32174,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om fastsettelse av metoder for prøvetaking og analyse i forbindelse med offentlig kontroll av fôrvarer (fôranalyseforskriften)",
    "korttittel": "Fôranalyseforskriften",
-   "sha256": "f0c777729fe11881e9f8e06b293e0af89b954f2efd0031337a71591b6cb1641d",
-   "endret": "2026-11-13"
+   "sha256": "6683b707d4e4f63f9919b9000b9bae74b116f74d8a56860e3c9f675a945836aa",
+   "endret": "2026-12-11"
   },
   "forskrift/2020-03-02-203": {
    "fil": "data/forskrifter/2020/forskrift-2020-03-02-203.json",
@@ -37782,8 +37782,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om strømnettselskapenes inntekter (nettinntektsforskriften)",
    "korttittel": "Nettinntektsforskriften",
-   "sha256": "6bb7cd9dd3855c3c3e8e72495178122859d89412d6d6ac46e16de41e13efb956",
-   "endret": "2026-11-13"
+   "sha256": "be6e5a07a8859f0b601ea44c780436ca1021b5c9f88a5f87589928b8e30630a8",
+   "endret": "2026-12-11"
   },
   "forskrift/2025-01-20-52": {
    "fil": "data/forskrifter/2025/forskrift-2025-01-20-52.json",
@@ -39366,8 +39366,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om høyere yrkesfaglig utdanning ved Nordland fagskole",
    "korttittel": null,
-   "sha256": "aa4f830467cea5e394fa05107d1a954f9435d7f045923f5bb031cd8b355853aa",
-   "endret": "2026-11-13"
+   "sha256": "7e3268ca81667baf60e7a5f9b005d6d4986d1a213b6da9efbdfeb7b610f6db53",
+   "endret": "2026-12-11"
   },
   "forskrift/2025-12-17-2640": {
    "fil": "data/forskrifter/2025/forskrift-2025-12-17-2640.json",
@@ -39518,8 +39518,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om forbud mot fiske i gyteområder for torsk i Norges økonomiske sone sør for 62° i 2026",
    "korttittel": null,
-   "sha256": "8404955aa94251201606314d54d3af2bbe72b2ec2644b9658b2a14311f7b1688",
-   "endret": "2026-11-13"
+   "sha256": "cb1b83d7d32350b3187306cbb85d8ab870c086de372c46a11e52daa1ad6a0f34",
+   "endret": "2026-12-11"
   },
   "forskrift/2025-12-19-2809": {
    "fil": "data/forskrifter/2025/forskrift-2025-12-19-2809.json",
@@ -40038,8 +40038,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om tobakksvarer og relaterte produkter",
    "korttittel": null,
-   "sha256": "702d7061204dc97ef333e0f77fb1951cf52be3fdc543dc8181bdf536e75aec46",
-   "endret": "2026-11-13"
+   "sha256": "d3ad495879d0daae4c037744ca2764c071373e8231d7c604273f54efe8ed6cd3",
+   "endret": "2026-12-11"
   },
   "forskrift/2026-03-27-540": {
    "fil": "data/forskrifter/2026/forskrift-2026-03-27-540.json",
@@ -40766,8 +40766,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om beskyttelse av Røros Smør som geografisk betegnelse",
    "korttittel": null,
-   "sha256": "0a23c518937adfdfda0ba8c512ad1d308c4d266e7ae7c428235833d58b6913ab",
-   "endret": "2026-11-13"
+   "sha256": "2200b3990914ba4d06ce69b8113bc9e42727ae0c5396cb27077bed9a23942319",
+   "endret": "2026-12-11"
   },
   "forskrift/2026-09-18-1837": {
    "fil": "data/forskrifter/2026/forskrift-2026-09-18-1837.json",
@@ -43918,8 +43918,8 @@
    "type": "lov",
    "tittel": "Lov om styrking av menneskerettighetenes stilling i norsk rett (menneskerettsloven)",
    "korttittel": "Menneskerettsloven – mrl",
-   "sha256": "d58c3a37bc0e168b1a8abd6bb69d5f2e77f74340cd6210f2647e24c4fcc0ba68",
-   "endret": "2026-11-13"
+   "sha256": "43456fe531aaca8758a16f86346c9f67ef680c37e445dc5face438f0983bbfbb",
+   "endret": "2026-12-11"
   },
   "lov/1999-06-18-40": {
    "fil": "data/lover/1999/lov-1999-06-18-40.json",
