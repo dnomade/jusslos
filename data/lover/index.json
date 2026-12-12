@@ -317,7 +317,7 @@
   "id": "lov/1961-02-03",
   "fil": "1961/lov-1961-02-03.json",
   "sist_endret": "2022-07-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-12"
  },
  {
   "tittel": "Lov om ansvar og garanti for statens oppkrevere og regnskapsførere m.v.",
@@ -1164,8 +1164,8 @@
   "korttittel": "Endringslov til bilansvarslova",
   "id": "lov/2025-06-20-80",
   "fil": "2025/lov-2025-06-20-80.json",
-  "sist_endret": "Kongen bestemmer",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-12"
  },
  {
   "tittel": "Lov om endringer i bokføringsloven og enkelte andre lover på finansmarkedsområdet (pliktig digital bokføring og e-fakturering mv.)",
@@ -1664,12 +1664,20 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Lov om endringer i tobakksskadeloven (endringer i gebyr- og avgiftssystemet og høyere strafferammer)",
+  "korttittel": "Endringslov til tobakksskadeloven",
+  "id": "lov/2026-12-11-78",
+  "fil": "2026/lov-2026-12-11-78.json",
+  "sist_endret": "2026-12-11, 2027-01-01, Kongen bestemmer",
+  "endret_i_repo": "2026-12-12"
+ },
+ {
   "tittel": "Lov om endringer i tobakksskadeloven (gjennomføring av direktiv 2014/40/EU og standardiserte tobakkspakninger)",
   "korttittel": "Endringslov til tobakksskadeloven",
   "id": "lov/2017-02-10-5",
   "fil": "2017/lov-2017-02-10-5.json",
-  "sist_endret": "2025-06-20",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-11",
+  "endret_i_repo": "2026-12-12"
  },
  {
   "tittel": "Lov om endringer i tobakksskadeloven (strengere regulering av e-sigaretter)",
@@ -5789,7 +5797,7 @@
   "id": "lov/1973-03-09-14",
   "fil": "1973/lov-1973-03-09-14.json",
   "sist_endret": "2026-03-30",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-12"
  },
  {
   "tittel": "Lov om verneplikt og tjeneste i Forsvaret m.m. (forsvarsloven)",

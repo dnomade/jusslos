@@ -1,0 +1,65 @@
+{
+ "skjema": "1.0",
+ "type": "forskrift",
+ "datokode": "FOR-2026-12-09-2725",
+ "dokumentid": "SF/forskrift/2026-12-09-2725",
+ "departement": [
+  "Helse- og omsorgsdepartementet"
+ ],
+ "etat": [
+  "Folkehelseavdelingen"
+ ],
+ "ikraft": "2027-01-01",
+ "endrer": "forskrift/2005-06-08-538",
+ "hjemmel": [
+  {
+   "ref": "lov/1989-06-02-27/§7-1",
+   "tekst": "lov/1989-06-02-27/§7-1"
+  }
+ ],
+ "kunngjort": "2026-12-10 15:55",
+ "korttittel": "Endr. i alkoholforskriften",
+ "tittel": "Forskrift om endring i forskrift om omsetning av alkoholholdig drikk mv.",
+ "annet": "Hjemmel: Fastsatt av Helse- og omsorgsdepartementet 9. desember 2026 med hjemmel i lov 2. juni 1989 nr. 27 om omsetning av alkoholholdig drikk m.v. (alkoholloven) § 7-1.",
+ "refid": "forskrift/2026-12-09-2725",
+ "eli": "/eli/forskrift/2026/12/09/2725",
+ "url": "https://lovdata.no/dokument/SF/forskrift/2026-12-09-2725",
+ "innhold": [
+  {
+   "type": "seksjon",
+   "id": "kapittel-1",
+   "navn": "kapI",
+   "overskrift": "I",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "I forskrift 8. juni 2005 nr. 538 om omsetning av alkoholholdig drikk mv. (alkoholforskriften) gjøres følgende endring:\n§ 6-2 skal lyde:"
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-foreslåttparagraf-1",
+     "nummer": null,
+     "tittel": null,
+     "ledd": [
+      "§ 6-2.",
+      "Gebyret skal betales etter følgende satser:\nSalg:\n- 0,27 kr pr. vareliter for alkoholholdig drikk i gruppe 1\n- 0,77 kr pr. vareliter for alkoholholdig drikk i gruppe 2\nSkjenking:\n- 0,65 kr pr. vareliter for alkoholholdig drikk i gruppe 1\n- 1,67 kr pr. vareliter for alkoholholdig drikk i gruppe 2\n- 5,52 kr pr. vareliter for alkoholholdig drikk i gruppe 3.",
+      "Bevillingsgebyret utgjør pr. år minimum kr 2200 for salg og kr 6800 for skjenking. Bevillingsmyndigheten kan likevel i særlige tilfeller bestemme at gebyret skal settes lavere. For ambulerende bevilling kan bevillingsmyndigheten kreve et gebyr på inntil kr 480 pr. gang."
+     ],
+     "fremtidig": true
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-2",
+   "navn": "kapII",
+   "overskrift": "II",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "Forskriften trer i kraft 1. januar 2027."
+    }
+   ]
+  }
+ ]
+}

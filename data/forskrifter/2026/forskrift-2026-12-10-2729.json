@@ -1,0 +1,101 @@
+{
+ "skjema": "1.0",
+ "type": "forskrift",
+ "datokode": "FOR-2026-12-10-2729",
+ "dokumentid": "SF/forskrift/2026-12-10-2729",
+ "departement": [
+  "Justis- og beredskapsdepartementet"
+ ],
+ "etat": [
+  "Innvandringsavdelingen"
+ ],
+ "ikraft": "2027-01-01",
+ "endrer": "forskrift/2009-10-15-1286",
+ "hjemmel": [
+  {
+   "ref": "lov/2008-05-15-35/§83a",
+   "tekst": "lov/2008-05-15-35/§83a"
+  },
+  {
+   "ref": "lov/2008-05-15-35/§101",
+   "tekst": "lov/2008-05-15-35/§101"
+  },
+  {
+   "ref": "lov/2008-05-15-35/§139",
+   "tekst": "lov/2008-05-15-35/§139"
+  },
+  {
+   "ref": "forskrift/2009-10-09-1260",
+   "tekst": "forskrift/2009-10-09-1260"
+  },
+  {
+   "ref": "forskrift/2009-12-18-1582",
+   "tekst": "forskrift/2009-12-18-1582"
+  }
+ ],
+ "kunngjort": "2026-12-10 15:55",
+ "korttittel": "Endr. i utlendingsforskriften",
+ "tittel": "Forskrift om endring i utlendingsforskriften (utvikling og testing av informasjonssystemer i utlendingsforvaltningen, herunder systemer basert på kunstig intelligens)",
+ "annet": "Hjemmel: Fastsatt av Justis- og beredskapsdepartementet 10. desember 2026 med hjemmel i lov 15. mai 2008 nr. 35 om utlendingers adgang til riket og deres opphold her (utlendingsloven) § 83a, § 101 og § 139, jf. delegeringsvedtak 9. oktober 2009 nr. 1260 og omorganiseringsvedtak 18. desember 2009 nr. 1582.",
+ "refid": "forskrift/2026-12-10-2729",
+ "eli": "/eli/forskrift/2026/12/10/2729",
+ "url": "https://lovdata.no/dokument/SF/forskrift/2026-12-10-2729",
+ "innhold": [
+  {
+   "type": "seksjon",
+   "id": "kapittel-1",
+   "navn": "kapI",
+   "overskrift": "I",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "I forskrift 15. oktober 2009 nr. 1286 om utlendingers adgang til riket og deres opphold her (utlendingsforskriften) gjøres følgende endringer:\nNy § 17-7c skal lyde:"
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-foreslåttparagraf-1",
+     "nummer": null,
+     "tittel": null,
+     "ledd": [
+      "§ 17-7c. Utvikling og testing av informasjonssystemer, herunder systemer basert på kunstig intelligens",
+      "Utlendingsmyndighetene kan behandle personopplysninger innhentet etter andre bestemmelser i utlendingsloven eller i forskrifter gitt i medhold av utlendingsloven til utvikling og testing av utlendingsforvaltningens informasjonssystemer, herunder systemer basert på kunstig intelligens, dersom det vil være umulig eller uforholdsmessig vanskelig å oppnå formålet ved å bruke anonyme eller fiktive opplysninger.",
+      "Personopplysningene skal ikke brukes til utvikling og testing lenger enn nødvendig.",
+      "Tilgang til personopplysningene skal bare gis til personer som er særskilt bemyndiget. Bemyndigelse gis av den behandlingsansvarlige."
+     ],
+     "fremtidig": true
+    },
+    {
+     "type": "tekst",
+     "tekst": "Gjeldende § 17-7c, § 17-7d, § 17-7e, § 17-7f, § 17-7g, § 17-7h, § 17-7i, § 17-7j og § 17-7k blir henholdsvis § 17-7d, § 17-7e, § 17-7f, § 17-7g, § 17-7h, § 17-7i, § 17-7j, § 17-7k og ny § 17-7l.\nMellomoverskriften til § 17-7a og § 17-7b blir mellomoverskrift til § 17-7a, § 17-7b, ny § 17-7c og § 17-7d.\n§ 18-1 tredje ledd skal lyde:\nOpptak av ansiktsbilde eller fingeravtrykk etter første ledd kan besluttes og utføres av Utlendingsdirektoratet, politiet eller norsk utenrikstjeneste. En ekstern tjenesteyter kan etter avtale med utenrikstjenesten utføre opptak av ansiktsbilde eller fingeravtrykk.\nGjeldende § 18-7 oppheves.\nNy § 18-7 skal lyde:"
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-foreslåttparagraf-2",
+     "nummer": null,
+     "tittel": null,
+     "ledd": [
+      "§ 18-7. Opptak av biometriske opplysninger etter Eurodac-forordningen",
+      "Opptak av ansiktsbilde eller fingeravtrykk etter Eurodac-forordningen kan besluttes og utføres av Utlendingsdirektoratet, politiet eller norsk utenrikstjeneste. Utlendingsnemnda kan beslutte opptak av ansiktsbilde eller fingeravtrykk. En ekstern tjenesteyter kan etter avtale med utenrikstjenesten utføre opptak av ansiktsbilde eller fingeravtrykk."
+     ],
+     "fremtidig": true
+    },
+    {
+     "type": "tekst",
+     "tekst": "I følgende bestemmelser og overskrifter endres «fotografi» og «ansiktsfoto» til «ansiktsbilde»:\n- Utlendingsforskriften § 1-7\n- Utlendingsforskriften § 2-4\n- Utlendingsforskriften § 2-7\n- Utlendingsforskriften § 2-9\n- Utlendingsforskriften § 3-16\n- Utlendingsforskriften § 10-2\n- Utlendingsforskriften § 12-4\n- Utlendingsforskriften § 12-11\n- Mellomoverskrift til utlendingsforskriften §§ 18-1, 18-2, 18-3 og 18-4\n- Overskrift til utlendingsforskriften § 18-1\n- Utlendingsforskriften § 18-1\n- Overskrift til utlendingsforskriften § 18-2\n- Utlendingsforskriften § 18-2\n- Overskrift til utlendingsforskriften § 18-4\n- Utlendingsforskriften § 18-4\n- Mellomoverskrift til utlendingsforskriften § 18-4a."
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-2",
+   "navn": "kapII",
+   "overskrift": "II",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "Endringene trer i kraft 1. januar 2027."
+    }
+   ]
+  }
+ ]
+}

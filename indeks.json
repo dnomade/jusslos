@@ -1,5 +1,5 @@
 {
- "dataversjon": "2026-12-11.d3f4eff5",
+ "dataversjon": "2026-12-12.b52e72a0",
  "dokumenter": {
   "DEL/forskrift/1957-06-07-3391": {
    "fil": "data/delegeringer/1957/del-forskrift-1957-06-07-3391.json",
@@ -11473,6 +11473,14 @@
    "sha256": "45308bccb18b7b0f0153b8a3d063abd4950f1580795cde422eb53c6892635f84",
    "endret": "2026-12-02"
   },
+  "DEL/forskrift/2026-12-04-2717": {
+   "fil": "data/delegeringer/2026/del-forskrift-2026-12-04-2717.json",
+   "type": "delegering",
+   "tittel": "Delegering av forskriftskompetanse etter CBAM-loven fra Klima- og miljødepartementet til Tolletaten",
+   "korttittel": null,
+   "sha256": "86c8e85ff033a4041b3cc7e7f70e08b646673cf883c98979ecb3393945b61bf8",
+   "endret": "2026-12-12"
+  },
   "INS/forskrift/1905-11-15-1": {
    "fil": "data/instrukser/1905/ins-forskrift-1905-11-15-1.json",
    "type": "instruks",
@@ -18886,8 +18894,8 @@
    "type": "forskrift",
    "tittel": "Forskrift fastsatt av Skattedirektoratet til utfylling og gjennomføring mv. av skatteloven av 26. mars 1999 nr. 14",
    "korttittel": "FSSD Skattedirektoratets skatteforskrift",
-   "sha256": "182a9d9db80a8e3315da0a549aa198ca48316de98adcfa17c9649ac0df723df7",
-   "endret": "2026-11-13"
+   "sha256": "61cd796c65598c1a5274ac427988a871cda61167772fbaf48b32c8944c2f2338",
+   "endret": "2026-12-12"
   },
   "forskrift/1999-12-10-1272": {
    "fil": "data/forskrifter/1999/forskrift-1999-12-10-1272.json",
@@ -21318,8 +21326,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om sikkerhet, pirat- og terrorberedskapstiltak og bruk av maktmidler om bord på skip og flyttbare boreinnretninger (sikkerhetsforskriften)",
    "korttittel": "Sikkerhetsforskriften (skip mv)",
-   "sha256": "ffcc682a8ec2c4b5d51ab08388f0528687e254acbc47afd640179b4ebf5a6007",
-   "endret": "2026-11-13"
+   "sha256": "3d2e320b9b6b04abbf8e765c9b04d6a45e2ad5f7b6d633a6b1659b07f7cff026",
+   "endret": "2026-12-12"
   },
   "forskrift/2004-06-25-988": {
    "fil": "data/forskrifter/2004/forskrift-2004-06-25-988.json",
@@ -21694,8 +21702,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om omsetning av alkoholholdig drikk mv. (alkoholforskriften)",
    "korttittel": "Alkoholforskriften",
-   "sha256": "4deb3a6b0ef0694cc250f7c7b8f01accf002dc62e8b68fcd0ce70c8d841ea254",
-   "endret": "2026-11-13"
+   "sha256": "bde825079460812c274286863527401da2e557a45bc4652bb98748eb8e242b16",
+   "endret": "2026-12-12"
   },
   "forskrift/2005-06-08-539": {
    "fil": "data/forskrifter/2005/forskrift-2005-06-08-539.json",
@@ -22966,8 +22974,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om stønad til dekning av utgifter til viktige legemidler mv. (blåreseptforskriften)",
    "korttittel": "Blåreseptforskriften",
-   "sha256": "777fd314771f3f293c6e02515c09c699b81fbf3c1ec00315ae163237eebc7aad",
-   "endret": "2026-11-13"
+   "sha256": "2a0ac6463c785775684a7a923878b088d1bfb1140fce326dd758e97fd8f26a1e",
+   "endret": "2026-12-12"
   },
   "forskrift/2007-06-29-743": {
    "fil": "data/forskrifter/2007/forskrift-2007-06-29-743.json",
@@ -24326,8 +24334,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om utlendingers adgang til riket og deres opphold her (utlendingsforskriften)",
    "korttittel": "Utlendingsforskriften",
-   "sha256": "5896578fafe1e98ce7ce1c5f3f6b080b5cddb850217d8b16df8680a71a9369dc",
-   "endret": "2026-11-19"
+   "sha256": "37f1b1f9655808d7d7ea80b60cf65503636d5840e94de93168986b127fc485e5",
+   "endret": "2026-12-12"
   },
   "forskrift/2009-10-16-1280": {
    "fil": "data/forskrifter/2009/forskrift-2009-10-16-1280.json",
@@ -25894,8 +25902,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om kvoteordningen for melk",
    "korttittel": null,
-   "sha256": "8a931b3944b1a616dd64702b074a3b843199e8415f6ed0080a28eb39bedaa437",
-   "endret": "2026-11-13"
+   "sha256": "41476b6c4264d92fb42f02efd348dbf236d0224919182fae77d33adce1071adf",
+   "endret": "2026-12-12"
   },
   "forskrift/2012-01-03-8": {
    "fil": "data/forskrifter/2012/forskrift-2012-01-03-8.json",
@@ -26638,8 +26646,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om sikring av havneanlegg",
    "korttittel": "Forskrift om sikring av havneanlegg",
-   "sha256": "702345356662926e57377748010a6a4a383fcbe470d3d56a3d0ba3df583b8e10",
-   "endret": "2026-11-13"
+   "sha256": "4e0be5f0d16debdcd5ee59fe383208cd74c5810b8bc8cd9862f80d847c58c755",
+   "endret": "2026-12-12"
   },
   "forskrift/2013-05-29-539": {
    "fil": "data/forskrifter/2013/forskrift-2013-05-29-539.json",
@@ -30206,8 +30214,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om registrerings- og bevillingsordning for tobakksvarer mv.",
    "korttittel": "Registrerings- og bevillingsordning for tobakksvarer mv.",
-   "sha256": "51dfc1ed8202e974ef60e7646bf7e5fecb8995471fe6c9e7631438e139dee243",
-   "endret": "2026-11-13"
+   "sha256": "edf7a8691487c8bcd7d0c4af3a50ded9638da40992a11a13f7304c35e27a8c15",
+   "endret": "2026-12-12"
   },
   "forskrift/2017-10-10-1597": {
    "fil": "data/forskrifter/2017/forskrift-2017-10-10-1597.json",
@@ -30598,8 +30606,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om graden philosophiae doctor (ph.d.) i kunstnerisk utviklingsarbeid ved Kunsthøgskolen i Oslo",
    "korttittel": null,
-   "sha256": "f7721bfc64e3f67207028ea208ada1032168cb2119c2bc3dd32b37556d76bf8f",
-   "endret": "2026-11-13"
+   "sha256": "c8b9c5f9c80c8606e264a4f2bc805909b9076990d1c24c3e0087384aee3e15f1",
+   "endret": "2026-12-12"
   },
   "forskrift/2018-02-13-240": {
    "fil": "data/forskrifter/2018/forskrift-2018-02-13-240.json",
@@ -41481,6 +41489,22 @@
    "sha256": "bbeffd9b0f81b1f27091ae9fc645f0c3d1b5691ac61803deb67bd1342a0a301f",
    "endret": "2026-12-10"
   },
+  "forskrift/2026-12-06-2718": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-06-2718.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om sikring av havneanlegg",
+   "korttittel": null,
+   "sha256": "de35bb99dc5d165a13ec2d36426fc297c7b8fd930af0e97fa07c3e1d428d2163",
+   "endret": "2026-12-12"
+  },
+  "forskrift/2026-12-06-2719": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-06-2719.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om sikkerhet, pirat- og terrorberedskapstiltak og bruk av maktmidler om bord på skip og flyttbare boreinnretninger (sikkerhetsforskriften)",
+   "korttittel": "Endr. i sikkerhetsforskriften (skip mv.)",
+   "sha256": "77f31d37b5d0f74aad35825d0ecc81ef2696420d6fbc1036f22c00f509dd6fe7",
+   "endret": "2026-12-12"
+  },
   "forskrift/2026-12-07-2679": {
    "fil": "data/forskrifter/2026/forskrift-2026-12-07-2679.json",
    "type": "forskrift",
@@ -41513,6 +41537,22 @@
    "sha256": "505db606d3c728645665b3eda0098ff8c2c931b0276d1d58358d02e25ccca350",
    "endret": "2026-12-10"
   },
+  "forskrift/2026-12-07-2720": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-07-2720.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om regulering av fisket etter øyepål i 2027",
+   "korttittel": null,
+   "sha256": "1572dc6ade1f099dc79ac33cc558ddd032edc969d685e501acb91d9d2adf9a05",
+   "endret": "2026-12-12"
+  },
+  "forskrift/2026-12-07-2721": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-07-2721.json",
+   "type": "forskrift",
+   "tittel": "Forskrift for graden philosophiae doctor i kunstnerisk utviklingsarbeid (ph.d. i kunstnerisk utviklingsarbeid) ved Kunsthøgskolen i Oslo",
+   "korttittel": null,
+   "sha256": "23461429c51df693feeb053bfcef448f677650c3fd4cb99b736a4013ebad669e",
+   "endret": "2026-12-12"
+  },
   "forskrift/2026-12-08-2690": {
    "fil": "data/forskrifter/2026/forskrift-2026-12-08-2690.json",
    "type": "forskrift",
@@ -41536,6 +41576,54 @@
    "korttittel": null,
    "sha256": "b23378a70c607ead38b80967da58c0ffcdd1ec29eb136ea7608b8c2ba6ecf24e",
    "endret": "2026-12-10"
+  },
+  "forskrift/2026-12-09-2722": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-09-2722.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om regulering av fisket etter rognkjeks i 2027",
+   "korttittel": null,
+   "sha256": "e0ccc64cc6afa9935a15b07a89f2d2f85aeae63046e049b86794586b0306d010",
+   "endret": "2026-12-12"
+  },
+  "forskrift/2026-12-09-2724": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-09-2724.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om regulering av fisket for fartøy som fører færøysk flagg i Norges økonomiske sone og i fiskerisonen ved Jan Mayen i 2027",
+   "korttittel": null,
+   "sha256": "027c5671f5b86d8214c119304d1bbdc3d5e635180b891dcd8ce0941a105ed37c",
+   "endret": "2026-12-12"
+  },
+  "forskrift/2026-12-09-2725": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-09-2725.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om omsetning av alkoholholdig drikk mv.",
+   "korttittel": "Endr. i alkoholforskriften",
+   "sha256": "7a9bd50eec6638bf0215a29df6d4f02b3c34baf2877e17435bed81f67c93fdfe",
+   "endret": "2026-12-12"
+  },
+  "forskrift/2026-12-09-2726": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-09-2726.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om registrerings- og bevillingsordning for tobakksvarer mv.",
+   "korttittel": null,
+   "sha256": "74cbf7e1b42d473721cd62e193917d0925d46c85486ea82d246872e8fa3bed0b",
+   "endret": "2026-12-12"
+  },
+  "forskrift/2026-12-09-2727": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-09-2727.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om stønad til dekning av utgifter til viktige legemidler mv. (blåreseptforskriften)",
+   "korttittel": "Endr. i blåreseptforskriften",
+   "sha256": "f3f71f5a9a1927078b68ccf1543dbd690c7cd7ec402b654c4e0a1f5e19582421",
+   "endret": "2026-12-12"
+  },
+  "forskrift/2026-12-10-2729": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-10-2729.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i utlendingsforskriften (utvikling og testing av informasjonssystemer i utlendingsforvaltningen, herunder systemer basert på kunstig intelligens)",
+   "korttittel": "Endr. i utlendingsforskriften",
+   "sha256": "40e84515affa6ff2af132a73abacf0bea072162f175729d77d193a5a1dcf5e2c",
+   "endret": "2026-12-12"
   },
   "lov/1687-04-15": {
    "fil": "data/lover/1687/lov-1687-04-15.json",
@@ -42390,8 +42478,8 @@
    "type": "lov",
    "tittel": "Lov om ansvar for skade som motorvogner gjer (bilansvarslova)",
    "korttittel": "Bilansvarslova – bal",
-   "sha256": "cab6687ecf8866ec0289de996eb87407c68c24093e184024a87b1bc99758bfa5",
-   "endret": "2026-11-13"
+   "sha256": "ac82a5334655d35044e7d608439206d9f69c5981c0c4b1441531cc915d46a905",
+   "endret": "2026-12-12"
   },
   "lov/1961-05-05": {
    "fil": "data/lover/1961/lov-1961-05-05.json",
@@ -42718,8 +42806,8 @@
    "type": "lov",
    "tittel": "Lov om vern mot tobakksskader (tobakksskadeloven)",
    "korttittel": "Tobakksskadeloven – tobskl",
-   "sha256": "0fcf1f4cc8a94c74b993ddd7b3717086725c5f3ff32e8251fd0cf1c20b1d340e",
-   "endret": "2026-11-13"
+   "sha256": "48237c5028b94fdad3f840160710b81c9ab035f68ef2e4ba56ec45b8988433ca",
+   "endret": "2026-12-12"
   },
   "lov/1973-05-04-21": {
    "fil": "data/lover/1973/lov-1973-05-04-21.json",
@@ -45766,8 +45854,8 @@
    "type": "lov",
    "tittel": "Lov om endringer i tobakksskadeloven (gjennomføring av direktiv 2014/40/EU og standardiserte tobakkspakninger)",
    "korttittel": "Endringslov til tobakksskadeloven",
-   "sha256": "46ab408047139d6cb4589bfe55e28dd603302eaf2a0aebdee5a3517d77a680c3",
-   "endret": "2026-11-13"
+   "sha256": "da50fda6b63e4bfcee47460afe0552fccf3ad0be3dbf6c32309f4096d18124b7",
+   "endret": "2026-12-12"
   },
   "lov/2017-03-24-10": {
    "fil": "data/lover/2017/lov-2017-03-24-10.json",
@@ -47182,8 +47270,8 @@
    "type": "lov",
    "tittel": "Lov om endringer i bilansvarslova (gjennomføring av endringsdirektiv til motorvognforsikringsdirektivet i norsk rett)",
    "korttittel": "Endringslov til bilansvarslova",
-   "sha256": "14913e587ef89bb1b5440c030207c69d1a854f019473e63286f14f926df20934",
-   "endret": "2026-11-13"
+   "sha256": "e32446b4a6399537924bf95d892bfd1eedf35960cbbbc8fd9b06b4a83b20fe1c",
+   "endret": "2026-12-12"
   },
   "lov/2025-06-20-81": {
    "fil": "data/lover/2025/lov-2025-06-20-81.json",
@@ -47560,6 +47648,14 @@
    "korttittel": "Lov om granskingskommisjon, Epstein-dokumentene",
    "sha256": "3053a1b0e285f2c37c22ab8eb55ad294c7367447af3ac40666b7e65f45f43eac",
    "endret": "2026-11-21"
+  },
+  "lov/2026-12-11-78": {
+   "fil": "data/lover/2026/lov-2026-12-11-78.json",
+   "type": "lov",
+   "tittel": "Lov om endringer i tobakksskadeloven (endringer i gebyr- og avgiftssystemet og høyere strafferammer)",
+   "korttittel": "Endringslov til tobakksskadeloven",
+   "sha256": "5ceec1ad0f781869b8710558c636bfd2016ef1b53b68a838a6a1e4c46f402b7d",
+   "endret": "2026-12-12"
   }
  }
 }

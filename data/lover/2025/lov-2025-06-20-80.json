@@ -6,7 +6,7 @@
  "departement": [
   "Justis- og beredskapsdepartementet"
  ],
- "ikraft": "Kongen bestemmer",
+ "ikraft": "2027-01-01",
  "endrer": "lov/1961-02-03",
  "kunngjort": "2025-06-20 12:45",
  "korttittel": "Endringslov til bilansvarslova",
@@ -40,9 +40,15 @@
    "innhold": [
     {
      "type": "tekst",
-     "tekst": "Loven gjelder fra den tid Kongen bestemmer. Departementet kan gi overgangsregler."
+     "tekst": "Loven gjelder fra den tid[1] Kongen bestemmer. Departementet kan gi overgangsregler."
     }
    ]
+  }
+ ],
+ "fotnoter": [
+  {
+   "nr": "1",
+   "tekst": "Fra 1. januar 2027 iflg. res. 11 des 2026 nr. 2763."
   }
  ]
 }

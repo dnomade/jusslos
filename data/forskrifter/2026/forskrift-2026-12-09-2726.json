@@ -1,0 +1,64 @@
+{
+ "skjema": "1.0",
+ "type": "forskrift",
+ "datokode": "FOR-2026-12-09-2726",
+ "dokumentid": "SF/forskrift/2026-12-09-2726",
+ "departement": [
+  "Helse- og omsorgsdepartementet"
+ ],
+ "etat": [
+  "Folkehelseavdelingen"
+ ],
+ "ikraft": "2027-01-01",
+ "endrer": "forskrift/2017-09-21-1446",
+ "hjemmel": [
+  {
+   "ref": "lov/1973-03-09-14/§7",
+   "tekst": "lov/1973-03-09-14/§7"
+  }
+ ],
+ "kunngjort": "2026-12-10 15:55",
+ "tittel": "Forskrift om endring i forskrift om registrerings- og bevillingsordning for tobakksvarer mv.",
+ "annet": "Hjemmel: Fastsatt av Helse- og omsorgsdepartementet 9. desember 2026 med hjemmel i lov 9. mars 1973 nr. 14 om vern mot tobakksskader (tobakksskadeloven) § 7.",
+ "refid": "forskrift/2026-12-09-2726",
+ "eli": "/eli/forskrift/2026/12/09/2726",
+ "url": "https://lovdata.no/dokument/SF/forskrift/2026-12-09-2726",
+ "innhold": [
+  {
+   "type": "seksjon",
+   "id": "kapittel-1",
+   "navn": "kapI",
+   "overskrift": "I",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "I forskrift 21. september 2017 nr. 1446 om registrerings- og bevillingsordning for tobakksvarer mv. gjøres følgende endring:\n§ 33 skal lyde:"
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-foreslåttparagraf-1",
+     "nummer": null,
+     "tittel": null,
+     "ledd": [
+      "§ 33. Tilsynsavgift for salgssteder",
+      "Tilsynsmyndigheten kan kreve en årlig tilsynsavgift fra salgssteder for tobakksvarer og tobakkssurrogater til forbruker på 6080 kroner.",
+      "Fra midlertidige salgssteder kan tilsynsmyndigheten kreve en årlig tilsynsavgift på 1630 kroner."
+     ],
+     "fremtidig": true
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-2",
+   "navn": "kapII",
+   "overskrift": "II",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "Forskriften trer i kraft 1. januar 2027."
+    }
+   ]
+  }
+ ]
+}
