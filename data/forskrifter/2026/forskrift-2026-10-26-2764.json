@@ -1,0 +1,424 @@
+{
+ "skjema": "1.0",
+ "type": "forskrift",
+ "datokode": "FOR-2026-10-26-2764",
+ "dokumentid": "SF/forskrift/2026-10-26-2764",
+ "departement": [
+  "Kunnskapsdepartementet"
+ ],
+ "etat": [
+  "Forsvarets høgskole"
+ ],
+ "ikraft": "2027-01-01",
+ "endrer": "forskrift/2023-02-14-198",
+ "hjemmel": [
+  {
+   "ref": "lov/2024-03-08-9/§8-1",
+   "tekst": "lov/2024-03-08-9/§8-1"
+  },
+  {
+   "ref": "forskrift/2026-08-21-1658/§3-2",
+   "tekst": "forskrift/2026-08-21-1658/§3-2"
+  }
+ ],
+ "kunngjort": "2026-12-14 14:20",
+ "korttittel": "Opptaksforskrift for FHS",
+ "tittel": "Forskrift om opptak for Forsvarets høgskole (opptaksforskrift for FHS)",
+ "annet": "Hjemmel: Fastsatt av stryet ved Forsvarets høgskole 26. oktober 2026 med hjemmel i lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) § 8-1 og forskrift 21. august 2026 nr. 1658 om unntak fra og tilpasninger til universitets- og høyskoleloven for Forsvarets høgskole (tilpasningsforskrift for FHS) § 3-2.",
+ "refid": "forskrift/2026-10-26-2764",
+ "eli": "/eli/forskrift/2026/10/26/2764",
+ "url": "https://lovdata.no/dokument/SF/forskrift/2026-10-26-2764",
+ "innhold": [
+  {
+   "type": "seksjon",
+   "id": "kapittel-1",
+   "navn": "kap1",
+   "overskrift": "Kapittel 1. Virkeområde og om opptak",
+   "innhold": [
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-paragraf-1",
+     "nummer": "§ 1-1",
+     "tittel": "Virkeområde",
+     "ledd": [
+      "Forskriften gjelder opptak til studiepoenggivende studier og emner. Forskriften omfatter også forkurs til ingeniørutdanning ved Forsvarets høgskole (FHS)."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-paragraf-2",
+     "nummer": "§ 1-2",
+     "tittel": "Regelverk om opptak fastsatt av Forsvarsdepartementet",
+     "ledd": [
+      "For opptak til utdanninger ved FHS gjelder, i tillegg til opptaksbestemmelser i denne forskriften, kapittel 3 i tilpasningsforskrift for FHS."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-paragraf-3",
+     "nummer": "§ 1-3",
+     "tittel": "Krav til opptak for studier ved FHS",
+     "ledd": [
+      "(1) For opptak til studier ved FHS kreves generell studiekompetanse, jf. universitets- og høyskoleloven § 8-1. Generell studiekompetanse skal være dokumentert før studiestart. Det kan også gis opptak på bakgrunn av realkompetanse etter universitets- og høyskoleloven § 8-2.",
+      "(2) For opptak til studier ved FHS kreves:\na. tilfredsstillende vandel og personlig egnethet,\nb. tilfredsstillende helse,\nc. oppfyllelse av fastsatte fysiske krav,\nd. å kunne sikkerhetsklareres, og\ne. å være minst 18 år ved seleksjonsstart.",
+      "(3) Spesifikke krav, jf. annet ledd bokstav b–d, framkommer av den enkelte studieplan eller emneplan.",
+      "(4) Opptak av militære utenlandske studenter gjøres i henhold til Memorandum of Understanding (MoU) eller egne utvekslingsavtaler."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-paragraf-4",
+     "nummer": "§ 1-4",
+     "tittel": "Opptaksråd",
+     "ledd": [
+      "(1) Opptaksrådet rangerer søkere og fremmer anbefaling om opptak til bachelorprogrammer, Offiserskonverteringsstudium, grunnleggende militær profesjons- og lederutdanning for befal og offiser, til sjef FHS, som fatter vedtak.",
+      "(2) Opptak for militære søkere til master i militære studier og videregående offiserspåbygning skjer gjennom seleksjon i forsvarsgrenene, med kvalitetssikring av opptaksgrunnlaget hos FHS, og etter vedtak i Forsvarssjefens råd.",
+      "(3) Opptak til videregående befalsutdanning 1 og 2 skjer gjennom seleksjon i forsvarsgrenene, og etter vedtak fattet av Forsvarets personell- og vernepliktsenter (FPVS).",
+      "(4) Opptak til videregående befalsutdanning 3, skjer gjennom seleksjon i forsvarsgrenene og etter vedtak i Forsvarssjefens råd."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-paragraf-5",
+     "nummer": "§ 1-5",
+     "tittel": "FHS’ lokale opptakskomiteer",
+     "ledd": [
+      "FHS’ lokale opptakskomiteer rangerer og fremmer anbefaling om opptak til sjef FHS, som fatter vedtak til følgende studietilbud ved FHS:\na. studieprogram for sivilt ansatte i Forsvaret og eksterne søkere,\nb. studieprogrammet master i krigføring og militære operasjoner,\nc. enkeltemner,\nd. videreutdanninger, og\ne. påbygging til master i militære studier for søkere som har avlagt 60 studiepoengs stabsstudium ved FHS."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-paragraf-6",
+     "nummer": "§ 1-6",
+     "tittel": "FHS’ opptakskomiteer sammensetning",
+     "ledd": [
+      "(1) Opptakskomiteen skal bestå av:\na. skolesjef, eller den skolesjef har gitt fullmakt,\nb. seksjonssjef for studiestøtte, eller den seksjonssjefen har gitt fullmakt,\nc. programansvarlig ved opptak til studieprogrammer, og\nd. emneansvarlig ved opptak til enkeltemner.",
+      "(2) Studieadministrasjonen innehar sekretariatsfunksjon."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-2",
+   "navn": "kap2",
+   "overskrift": "Kapittel 2. Opptakskrav til bachelorprogrammer ved FHS",
+   "innhold": [
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-1",
+     "nummer": "§ 2-1",
+     "tittel": "Opptak til bachelorprogrammer",
+     "ledd": [
+      "(1) I tillegg til kravene i § 1-3 krever opptak til alle bachelorprogrammer ved FHS:\na. norsk statsborgerskap\nb. tilfredsstillende allment evnenivå, og\nc. fullført og bestått FOS.",
+      "(2) Spesifikke krav, jf. første ledd bokstav b, framkommer av den enkelte studieplan eller emneplan.",
+      "(3) I tillegg framkommer særskilte opptakskrav til enkelte utdanninger av § 2-6 til § 2-14.",
+      "(4) Søkere kan vurderes for opptak på grunnlag av realkompetanse, jf. forskrift om opptak til høgare utdanning § 3-1. Ved opptak på slikt grunnlag skal retningslinjer for realkompetansevurdering fastsettes i studieplanen."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-2",
+     "nummer": "§ 2-2",
+     "tittel": "Særskilt om Forsvarets opptak og seleksjon (FOS)",
+     "ledd": [
+      "(1) FOS er opptaksprøver til utdanning og tjeneste i Forsvaret, der søkerens kvalifikasjoner og egnethet vurderes.",
+      "(2) Søkere kan som hovedregel gjennomføre FOS to ganger."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-3",
+     "nummer": "§ 2-3",
+     "tittel": "Kvote for søkere med regional tilknytning",
+     "ledd": [
+      "Det kan fastsettes kvoter for søkere med regionaltilknytning, jf. tilpasningsforskrift for FHS. Kvoter skal framgå av studiets utlysning."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-4",
+     "nummer": "§ 2-4",
+     "tittel": "Tilleggspoeng",
+     "ledd": [
+      "(1) Eventuelle tilleggspoeng skal tildeles før innkalling til FOS.",
+      "(2) FHS gir tilleggspoeng for realfag for bachelorprogram, jf. forskrift om opptak til høgare utdanning § 7-8.",
+      "(3) Fastsatte kvoter for førstegangsvitnemål, jf. forskrift om opptak til høgare utdanning § 7-2 og tilpasningsforskrift for FHS § 3-3, annet ledd, gjelder ikke for søkere til bachelorutdanningene ved FHS.",
+      "(4) Forsvarets høgskole gir to tilleggspoeng til det underrepresenterte kjønn, jf. forskrift om opptak til høgare utdanning § 7-9 og tilpasningsforskrift for FHS § 3-3 fjerde ledd."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-5",
+     "nummer": "§ 2-5",
+     "tittel": "Rangering",
+     "ledd": [
+      "Søkere til bachelorutdanninger, Offiserskonverteringsstudium, grunnleggende militær profesjons- og lederutdanning for befal og offiser ved FHS skal rangeres etter opptaksforskriften og på grunnlag av opptaksprøver jf. forskrift om opptak til høgare utdanning § 7-14 og tilpasningsforskrift for FHS § 3-3 første ledd c."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-6",
+     "nummer": "§ 2-6",
+     "tittel": "Bachelor i ingeniørfag – elektro og automasjon",
+     "ledd": [
+      "(1) I tillegg til kravene i § 1-3 annet og tredje ledd og § 2-1 krever opptak:\na. gjennomført Forsvarets rekruttutdanning (FRU) eller tilsvarende,\nb. fagbrev elektriker eller tilsvarende, og\nc. ett av følgende:\nI. generell studiekompetanse med matematikk R1 og R2 og fysikk 1,\nII. generell studiekompetanse og halvårig realfagskurs med fordypning i matematikk og fysikk,\nIII. akkreditert toårig teknisk fagskoleutdanning, kombinert med dokumentert realfagskompetanse tilsvarende matematikk R1og R2 og fysikk 1, eller\nIV. ettårig forkurs for ingeniørutdanning, som må bestås før studiestart.",
+      "(2) For opptak etter første ledd bokstav c IV er det ikke krav om generell studiekompetanse."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-7",
+     "nummer": "§ 2-7",
+     "tittel": "Bachelor i militære ingeniørfag og ledelse – cyberingeniør",
+     "ledd": [
+      "(1) I tillegg til kravene i § 1-3 annet og tredje ledd og § 2-1 krever opptak ett av følgende:\na. generell studiekompetanse med matematikk R1 og R2 og fysikk 1,\nb. generell studiekompetanse og halvårig realfagskurs med fordypning i matematikk og fysikk,\nc. akkreditert toårig teknisk fagskoleutdanning, kombinert med dokumentert realfagskompetanse tilsvarende matematikk R1 og R2 og fysikk 1, eller\nd. ettårig forkurs for ingeniørutdanning, som må bestås før studiestart.",
+      "(2) For opptak etter første ledd bokstav c og d er det ikke krav om generell studiekompetanse."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-8",
+     "nummer": "§ 2-8",
+     "tittel": "Bachelor i militære ingeniørfag og ledelse – ingeniøroffiser (studieretning bygg eller geomatikk)",
+     "ledd": [
+      "(1) I tillegg til kravene i § 1-3 annet og tredje ledd og § 2-1 krever opptak ett av følgende:\na. generell studiekompetanse med matematikk R1 og R2 og fysikk 1,\nb. generell studiekompetanse og halvårig realfagskurs med fordypning i matematikk og fysikk,\nc. akkreditert toårig teknisk fagskoleutdanning, kombinert med dokumentert realfagskompetanse tilsvarende matematikk R1 og R2 og fysikk 1, eller\nd. ettårig forkurs for ingeniørutdanning, som må bestås før studiestart.",
+      "(2) For opptak etter første ledd bokstav c og d er det ikke krav om generell studiekompetanse."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-9",
+     "nummer": "§ 2-9",
+     "tittel": "Bachelor i militære ingeniørfag og ledelse – marineingeniør maskinoffiser",
+     "ledd": [
+      "(1) I tillegg til kravene i § 1-3 annet og tredje ledd og § 2-1 krever opptak ett av følgende:\na. generell studiekompetanse med matematikk R1 og R2 og fysikk 1,\nb. generell studiekompetanse og halvårig realfagskurs med fordypning i matematikk og fysikk,\nc. akkreditert toårig teknisk fagskoleutdanning, kombinert med dokumentert realfagskompetanse tilsvarende matematikk R1 og R2 og fysikk 1, eller\nd. ettårig forkurs for ingeniørutdanning, som må bestås før studiestart.",
+      "(2) For opptak etter første ledd bokstav c og d er det ikke krav om generell studiekompetanse."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-10",
+     "nummer": "§ 2-10",
+     "tittel": "Bachelor i militære ingeniørfag og ledelse – marineingeniør våpen-, sensor- og informasjonsteknologi",
+     "ledd": [
+      "(1) I tillegg til kravene i § 1-3 annet og tredje ledd og § 2-1 krever opptak ett av følgende:\na. generell studiekompetanse med matematikk R1 og R2 og fysikk 1,\nb. generell studiekompetanse og halvårig realfagskurs med fordypning i matematikk og fysikk,\nc. akkreditert toårig teknisk fagskoleutdanning, kombinert med dokumentert realfagskompetanse tilsvarende matematikk R1 og R2 og fysikk 1, eller\nd. ettårig forkurs for ingeniørutdanning, som må bestås før studiestart.",
+      "(2) For opptak etter første ledd bokstav c og d er det ikke krav om generell studiekompetanse."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-11",
+     "nummer": "§ 2-11",
+     "tittel": "Bachelor i militære sikkerhetsoperasjoner og ledelse",
+     "ledd": [
+      "I tillegg til kravene i § 1-3 og § 2-1 krever opptak gjennomført én av følgende spesialistgrunnutdanninger:\na. marinejeger,\nb. spesialjeger,\nc. spesialbåtoperatør,\nd. kystjeger,\ne. fartøysoperatør ved kystjegerkommandoen,\nf. minedykker, eller\ng. etterretningsspesialist/operatør."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-12",
+     "nummer": "§ 2-12",
+     "tittel": "Bachelor i luftmilitære operasjoner og ledelse – flytjeneste",
+     "ledd": [
+      "I tillegg til kravene i § 1-3 og § 2-1 krever opptak:\na. at søkeren ikke er eldre enn 24 år i det kalenderåret utdanningen påbegynnes,\nb. at søkeren er minst 157,5 cm høy,\nc. gjennomført og bestått flyverseleksjon, og\nd. gjennomført og bestått Luftforsvarets flygeskole."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-13",
+     "nummer": "§ 2-13",
+     "tittel": "Bachelor i språk og etterretning – russisk",
+     "ledd": [
+      "I tillegg til kravene i § 1-3 og § 2-1 krever opptak bestått språkperiode."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-14",
+     "nummer": "§ 2-14",
+     "tittel": "Bachelor i militær etterretning – deltid",
+     "ledd": [
+      "I tillegg til kravene i § 1-3 og § 2-1 med unntak av første ledd bokstav c, krever opptak:\na. fast ansettelse i Forsvaret,\nb. minst to års tjeneste i Forsvaret,\nc. påtegning fra leder om tjenstlig behov for studiet,\nd. påtegning fra leder om tilrettelegging for gjennomføring, og\ne. sikkerhetsklarering til HEMMELIG eller høyere."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-3",
+   "navn": "kap3",
+   "overskrift": "Kapittel 3. Opptakskrav til masterstudier ved FHS",
+   "innhold": [
+    {
+     "type": "paragraf",
+     "id": "kapittel-3-paragraf-1",
+     "nummer": "§ 3-1",
+     "tittel": "Opptakskrav master i militære studier",
+     "ledd": [
+      "(1) I tillegg til kravene i § 1-3 krever opptak:\na. fast ansettelse i forsvarssektoren,\nb. minst to års tjenesteerfaring,\nc. minst lavere akademisk grad. Lavere akademisk grad er:\nI. militær bachelorgrad eller sivil bachelorgrad,\nII. cand.mag.-grad, eller\nIII. annen tilsvarende grad.\nd. militært tilsatte, som ikke er spesielle kategorier militært ansatte, må i tillegg inneha utdanningsnivået Grunnleggende offisersutdanning (GOU).",
+      "(2) Kvoter for andre enn faste ansatte i forsvarsektoren kan fastsettes i utlysningen av studiet."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-3-paragraf-2",
+     "nummer": "§ 3-2",
+     "tittel": "Opptakskrav til master i krigføring og militære operasjoner",
+     "ledd": [
+      "(1) I tillegg til kravene i § 1-3 krever opptak:\na. fast ansettelse i forsvarssektoren,\nb. minst lavere akademisk grad med karaktersnitt C eller høyere. Lavere akademisk grad er:\nI. militær bachelorgrad eller sivil bachelorgrad,\nII. cand.mag.-grad, eller\nIII. annen tilsvarende grad.\nc. godkjenning av søknad og bekreftelse på tilrettelegging om gjennomføring av studiet fra arbeidsgiver.",
+      "(2) Det kan gjøres unntak fra første ledd bokstav a ved ledig kapasitet."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-3-paragraf-3",
+     "nummer": "§ 3-3",
+     "tittel": "Opptak til enkeltemneopptak på masternivå",
+     "ledd": [
+      "(1) Søkere til enkeltemner på masternivå må:\na. være fast ansatt i forsvarssektoren eller en virksomhet med rolle i totalforsvaret,\nb. ha sikkerhetsklarering, og\nc. attest om tjenstlig behov.",
+      "(2) Øvrige spesielle opptakskrav framgår av emnebeskrivelsen for det enkelte emne."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-4",
+   "navn": "kap4",
+   "overskrift": "Kapittel 4. Videreutdanninger",
+   "innhold": [
+    {
+     "type": "paragraf",
+     "id": "kapittel-4-paragraf-1",
+     "nummer": "§ 4-1",
+     "tittel": "Joint targeting",
+     "ledd": [
+      "I tillegg til kravene i § 1-3 krever opptak:\na. fast ansettelse i Forsvaret,\nb. tjenesteerfaring fra joint targeting, og\nc. attest om tjenstlige behov."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-4-paragraf-2",
+     "nummer": "§ 4-2",
+     "tittel": "Universitets- og høgskolepedagogikk",
+     "ledd": [
+      "I tillegg til kravene i § 1-3 krever opptak fast ansettelse i en undervisningsstilling på en institusjon i universitets- og høyskolesektoren."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-4-paragraf-3",
+     "nummer": "§ 4-3",
+     "tittel": "Etterretning, politikk og samfunn",
+     "ledd": [
+      "(1) I tillegg til kravene § 1-3 krever opptak:\na. fast ansettelse i forsvarssektoren, eller i virksomheter som har en rolle i totalforsvaret,\nb. attest om tjenstlig behov,\nc. minimum to års tjenesteerfaring fra etterretningsarbeid, og\nd. ett av følgende:\nI. bachelorgrad,\nII. cand.mag.-grad, eller\nIII. annen tilsvarende grad.",
+      "(2) Virksomheter utenfor forsvarssektoren kan tildeles egne kvoter."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-4-paragraf-4",
+     "nummer": "§ 4-4",
+     "tittel": "Nasjonal beredskap og krisehåndtering",
+     "ledd": [
+      "I tillegg til kravene § 1-3 krever opptak:\na. ett av følgende:\nI. bachelorgrad,\nII. cand.mag.-grad, eller\nIII. annen tilsvarende grad.\nb. fast ansettelse i forsvarsektoren, politiet eller andre virksomheter som har en rolle i totalforsvaret,\nc. minimum to års arbeidserfaring fra beredskap og krisehåndtering på nasjonalt nivå, og\nd. attest om tjenstlig behov."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-4-paragraf-5",
+     "nummer": "§ 4-5",
+     "tittel": "Grunnleggende militær profesjons- og lederutdanning – befal",
+     "ledd": [
+      "I tillegg til kravene i § 1-3 og § 2-1 kreves høyere fagskolegrad, bachelorgrad, mastergrad eller tilsvarende grad."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-4-paragraf-6",
+     "nummer": "§ 4-6",
+     "tittel": "Grunnleggende militær profesjons- og lederutdanning – offiser",
+     "ledd": [
+      "I tillegg til kravene i § 1-3 og § 2-1 kreves bachelorgrad, mastergrad eller tilsvarende grad."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-4-paragraf-7",
+     "nummer": "§ 4-7",
+     "tittel": "Offiserskonverteringsstudium",
+     "ledd": [
+      "I tillegg til kravene i § 1-3 og § 2-1 krever opptak:\na. fullført og bestått grunnleggende befalsutdanning (GBU),\nb. normalt minst tre års tjenesteerfaring som befal ved oppstart av studiet,\nc. bachelorgrad eller mastergrad eller tilsvarende grad, og\nd. blitt planlagt inn i, midlertidig disponert til eller fast tilsatt i OF-stilling."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-4-paragraf-8",
+     "nummer": "§ 4-8",
+     "tittel": "Videregående befalsutdanning 1",
+     "ledd": [
+      "(1) I tillegg til kravene i § 1-3 krever opptak:\na. fast ansettelse i Forsvaret,\nb. fullført og bestått grunnleggende befalsutdanning, og\nc. normalt minst tre års tjenesteerfaring på OR5-nivå.",
+      "(2) Søkere som ikke oppfyller kravet til generell studiekompetanse eller realkompetansevurdering etter første ledd, kan få opptak, men skal gjennomføre utdanningen som kurs uten studiepoeng."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-4-paragraf-9",
+     "nummer": "§ 4-9",
+     "tittel": "Videregående befalsutdanning 2",
+     "ledd": [
+      "(1) I tillegg til kravene i § 1-3 krever opptak:\na. fast ansettelse i Forsvaret,\nb. fullført og bestått videregående befalsutdanning 1,\nc. normalt minst tre års tjenesteerfaring på OR6-nivå.",
+      "(2) Søker som har grunnleggende befalsutdanning, og innehar eller er planlagt inn i stilling på OR7 nivå eller høyere, kan unntas kravet i første ledd bokstav b."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-4-paragraf-10",
+     "nummer": "§ 4-10",
+     "tittel": "Videregående befalsutdanning 3",
+     "ledd": [
+      "I tillegg til kravene i § 1-3 krever opptak:\na. fast ansettelse i Forsvaret,\nb. fullført og bestått videregående befalsutdanning 2,\nc. normalt minst tre års tjenesteerfaring på OR7-nivå."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-5",
+   "navn": "kap5",
+   "overskrift": "Kapittel 5. Særlig om forkurs ingeniør",
+   "innhold": [
+    {
+     "type": "paragraf",
+     "id": "kapittel-5-paragraf-1",
+     "nummer": "§ 5-1",
+     "tittel": "Forkurs til ingeniørutdanning",
+     "ledd": [
+      "(1) FHS kan tilby forkurs til ingeniørutdanning der dette er fastsatt i studieplanen til det enkelte studiet.",
+      "(2) Opptak til det enkelte bachelorprogram kan gis under forutsetning av at søker gjennomfører og består forkurset før studiestart.",
+      "(3) Det foretas ikke eget opptak til forkurset.",
+      "(4) Tilbud om forkurs etter annet ledd kan gis til søkere som har ett av følgende grunnlag:\na. bestått fag- eller svenneprøve,\nb. bestått Vg1 og Vg2 yrkesfag i norsk eller nordisk videregående opplæring,\nc. realkompetanse, hvor søkeren må være 18 år eller eldre i opptaksåret og dokumentere minst fem års fulltids arbeidspraksis og utdanning utover grunnskolenivå, eller\nd. generell studiekompetanse."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-6",
+   "navn": "kap6",
+   "overskrift": "Kapittel 6. Ikrafttredelse",
+   "innhold": [
+    {
+     "type": "paragraf",
+     "id": "kapittel-6-paragraf-1",
+     "nummer": "§ 6-1",
+     "tittel": "Ikrafttredelse",
+     "ledd": [
+      "Forskriften trer i kraft 1. januar 2027. Fra samme tidspunkt oppheves forskrift 14. februar 2023 nr. 198 om opptak, studier og vurdering ved Forsvarets høgskole."
+     ]
+    }
+   ]
+  }
+ ]
+}
