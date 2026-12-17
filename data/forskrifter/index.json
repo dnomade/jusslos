@@ -165,7 +165,7 @@
   "id": "forskrift/1983-02-15-86",
   "fil": "1983/forskrift-1983-02-15-86.json",
   "sist_endret": "2026-01-01",
-  "endret_i_repo": "2026-12-01"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift fastsatt av Skattedirektoratet om satser mv. til bruk for forskudd og skattefastsetting for 2023",
@@ -362,10 +362,10 @@
  {
   "tittel": "Forskrift for graden philosophiae doctor (ph.d.) i kunstnerisk utviklingsarbeid ved Universitetet i Agder",
   "korttittel": null,
-  "id": "forskrift/2021-09-15-4051",
-  "fil": "2021/forskrift-2021-09-15-4051.json",
-  "sist_endret": "2023-05-10",
-  "endret_i_repo": "2026-11-13"
+  "id": "forskrift/2026-11-18-2783",
+  "fil": "2026/forskrift-2026-11-18-2783.json",
+  "sist_endret": "2026-11-18",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift for graden philosophiae doctor (ph.d.) i kunstnerisk utviklingsarbeid ved Universitetet i Bergen",
@@ -453,14 +453,6 @@
   "id": "forskrift/2024-11-13-3024",
   "fil": "2024/forskrift-2024-11-13-3024.json",
   "sist_endret": "2026-01-29",
-  "endret_i_repo": "2026-11-13"
- },
- {
-  "tittel": "Forskrift for graden philosophiae doctor (ph.d.) ved Universitetet i Agder",
-  "korttittel": null,
-  "id": "forskrift/2022-02-01-1149",
-  "fil": "2022/forskrift-2022-02-01-1149.json",
-  "sist_endret": "2023-11-22",
   "endret_i_repo": "2026-11-13"
  },
  {
@@ -928,12 +920,12 @@
   "endret_i_repo": "2026-11-13"
  },
  {
-  "tittel": "Forskrift om aldersgrenser for sykepleiere.",
+  "tittel": "Forskrift om aldersgrenser for sykepleiere",
   "korttittel": "Forskrift om aldersgrense for sykepleiere",
   "id": "forskrift/2000-01-05-4",
   "fil": "2000/forskrift-2000-01-05-4.json",
-  "sist_endret": "2000-02-01",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-11",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om alderspensjon i folketrygden",
@@ -1605,7 +1597,7 @@
   "id": "forskrift/2021-11-19-3223",
   "fil": "2021/forskrift-2021-11-19-3223.json",
   "sist_endret": "2026-10-14",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om avgrensning av arbeidsgiveravgiftsfritaket etter folketrygdloven § 23-2 sjuende ledd for private arbeidsoppdrag i hjemmet mv",
@@ -1877,7 +1869,7 @@
   "id": "forskrift/2004-06-01-922",
   "fil": "2004/forskrift-2004-06-01-922.json",
   "sist_endret": "2026-09-17",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om begrensninger i fisket etter torsk, rognkjeks, makrell, kveite og kongekrabbe med fartøy som ikke er innført i register over merkepliktige norske fiskefartøy (merkeregisteret) eller fra land",
@@ -2213,7 +2205,7 @@
   "id": "forskrift/1990-06-01-435",
   "fil": "1990/forskrift-1990-06-01-435.json",
   "sist_endret": "2024-01-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om beregning av arbeidsavklaringspenger etter EØS-avtalen",
@@ -2989,7 +2981,7 @@
   "id": "forskrift/2011-12-20-1437",
   "fil": "2011/forskrift-2011-12-20-1437.json",
   "sist_endret": "2026-07-10",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om bruk av utenlandsk motorvogn i riket og om særskilt registrering av motorvogn for midlertidig bruk.",
@@ -3708,8 +3700,8 @@
   "korttittel": "Dyrehelseforskriften",
   "id": "forskrift/2022-04-06-631",
   "fil": "2022/forskrift-2022-04-06-631.json",
-  "sist_endret": "2025-06-15",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-11",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om dyrepleiere",
@@ -4056,6 +4048,14 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Forskrift om endring av forskrift om tollavgift (tollavgiftsforskriften)",
+  "korttittel": "Endr. i tollavgiftsforskriften",
+  "id": "forskrift/2026-12-15-2810",
+  "fil": "2026/forskrift-2026-12-15-2810.json",
+  "sist_endret": "2027-01-01, 2027-04-01",
+  "endret_i_repo": "2026-12-17"
+ },
+ {
   "tittel": "Forskrift om endring av juridisk kjønn for norske statsborgere bosatt i utlandet",
   "korttittel": "Forskrift om endring av juridisk kjønn for norske statsborgere i utlandet",
   "id": "forskrift/2016-12-12-1565",
@@ -4190,6 +4190,14 @@
   "fil": "2007/forskrift-2007-12-21-1773.json",
   "sist_endret": "2008-01-01",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Forskrift om endring i forskrift om avgiftssatser for bruk av lufthavner drevet av Avinor AS",
+  "korttittel": null,
+  "id": "forskrift/2026-12-14-2794",
+  "fil": "2026/forskrift-2026-12-14-2794.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om endring i forskrift om begrensning i bruk av helse- og miljøfarlige kjemikalier og andre produkter (forbud mot visse kvikksølvtilsatte produkter)",
@@ -4368,6 +4376,14 @@
   "endret_i_repo": "2026-12-15"
  },
  {
+  "tittel": "Forskrift om endring i forskrift om godkjenning av bil og tilhenger til bil",
+  "korttittel": "Endr. i bilforskriften",
+  "id": "forskrift/2026-12-15-2813",
+  "fil": "2026/forskrift-2026-12-15-2813.json",
+  "sist_endret": "2026-12-18",
+  "endret_i_repo": "2026-12-17"
+ },
+ {
   "tittel": "Forskrift om endring i forskrift om grunnutdanning og etterutdanning for yrkessjåfører (yrkessjåførforskriften)",
   "korttittel": "Endr. i yrkessjåførforskriften",
   "id": "forskrift/2026-09-16-1830",
@@ -4381,7 +4397,7 @@
   "id": "forskrift/2026-02-04-140",
   "fil": "2026/forskrift-2026-02-04-140.json",
   "sist_endret": "2026-02-20",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om endring i forskrift om høyere yrkesfaglig utdanning",
@@ -4414,6 +4430,14 @@
   "fil": "2025/forskrift-2025-04-30-725.json",
   "sist_endret": "2025-04-30, 2025-12-01 – 2029-09-01",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Forskrift om endring i forskrift om inn- og utførsel av varer (vareførselsforskriften)",
+  "korttittel": "Endr. i vareførselsforskriften",
+  "id": "forskrift/2026-12-15-2809",
+  "fil": "2026/forskrift-2026-12-15-2809.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om endring i forskrift om innhold i og merking og utforming av tobakksvarer mv.",
@@ -4496,6 +4520,14 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Forskrift om endring i forskrift om kringkasting og audiovisuelle bestillingstjenester mv. (kringkastingsforskriften)",
+  "korttittel": "Endr. i kringkastingsforskriften",
+  "id": "forskrift/2026-12-14-2792",
+  "fil": "2026/forskrift-2026-12-14-2792.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-17"
+ },
+ {
   "tittel": "Forskrift om endring i forskrift om kvoteordningen for melk",
   "korttittel": null,
   "id": "forskrift/2026-12-10-2761",
@@ -4518,6 +4550,14 @@
   "fil": "2026/forskrift-2026-09-28-1931.json",
   "sist_endret": "2027-06-10",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Forskrift om endring i forskrift om miljøvennlig utforming av energirelaterte produkter",
+  "korttittel": "Endr. i økodesignforskriften",
+  "id": "forskrift/2026-12-11-2790",
+  "fil": "2026/forskrift-2026-12-11-2790.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om endring i forskrift om nasjonal løsning for tilgjengeliggjøring av helsedata",
@@ -4696,12 +4736,28 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Forskrift om endring i forskrift om strålevern og bruk av stråling",
+  "korttittel": "Endr. i strålevernforskriften",
+  "id": "forskrift/2026-12-14-2797",
+  "fil": "2026/forskrift-2026-12-14-2797.json",
+  "sist_endret": "2027-01-01, 2027-04-01",
+  "endret_i_repo": "2026-12-17"
+ },
+ {
   "tittel": "Forskrift om endring i forskrift om strålevern og bruk av stråling (strålevernforskriften)",
   "korttittel": "Endr. i strålevernforskriften",
   "id": "forskrift/2026-06-26-1397",
   "fil": "2026/forskrift-2026-06-26-1397.json",
   "sist_endret": "2026-07-01, 2027-07-01",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Forskrift om endring i forskrift om strømnettselskapenes inntekter (nettinntektsforskriften)",
+  "korttittel": "Endr. i nettinntektsforskriften",
+  "id": "forskrift/2026-12-11-2791",
+  "fil": "2026/forskrift-2026-12-11-2791.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om endring i forskrift om studier ved Dronning Mauds Minne Høgskole for barnehagelærerutdanning",
@@ -4749,14 +4805,6 @@
   "id": "forskrift/2023-02-13-186",
   "fil": "2023/forskrift-2023-02-13-186.json",
   "sist_endret": "2023-05-01",
-  "endret_i_repo": "2026-11-13"
- },
- {
-  "tittel": "Forskrift om endring i forskrift om tilsetningsstoffer til bruk i fôrvarer",
-  "korttittel": null,
-  "id": "forskrift/2026-10-01-1998",
-  "fil": "2026/forskrift-2026-10-01-1998.json",
-  "sist_endret": "2026-12-16",
   "endret_i_repo": "2026-11-13"
  },
  {
@@ -4864,12 +4912,28 @@
   "endret_i_repo": "2026-12-10"
  },
  {
+  "tittel": "Forskrift om endring i forskrift til universitets- og høyskoleloven (universitets- og høyskoleforskriften)",
+  "korttittel": "Endr. i universitets- og høyskoleforskriften",
+  "id": "forskrift/2026-12-13-2854",
+  "fil": "2026/forskrift-2026-12-13-2854.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-17"
+ },
+ {
   "tittel": "Forskrift om endring i forskrift til utfylling og gjennomføring mv. av skatteloven av 26. mars 1999 nr. 14",
   "korttittel": "Endr. i FSFIN forskrift til skatteloven",
   "id": "forskrift/2014-12-19-1890",
   "fil": "2014/forskrift-2014-12-19-1890.json",
   "sist_endret": "2014-12-19 med virkning fra inntektsåret 2015",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Forskrift om endring i forskrifter på finansmarkedsområdet",
+  "korttittel": null,
+  "id": "forskrift/2026-12-10-2853",
+  "fil": "2026/forskrift-2026-12-10-2853.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om endring i forurensningsforskriften (endring av normverdier forurenset grunn)",
@@ -4928,6 +4992,14 @@
   "endret_i_repo": "2026-12-15"
  },
  {
+  "tittel": "Forskrift om endring i rettsgebyrforskriften",
+  "korttittel": "Endr. i rettsgebyrforskriften",
+  "id": "forskrift/2026-12-14-2796",
+  "fil": "2026/forskrift-2026-12-14-2796.json",
+  "sist_endret": "2027-04-01",
+  "endret_i_repo": "2026-12-17"
+ },
+ {
   "tittel": "Forskrift om endring i skattebetalingsforskriften",
   "korttittel": "Endr. i skattebetalingsforskriften",
   "id": "forskrift/2026-11-23-2460",
@@ -4960,6 +5032,14 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Forskrift om endring i utlendingsforskriften (innreisevisum)",
+  "korttittel": "Endr. i utlendingsforskriften",
+  "id": "forskrift/2026-12-14-2807",
+  "fil": "2026/forskrift-2026-12-14-2807.json",
+  "sist_endret": "2027-02-01",
+  "endret_i_repo": "2026-12-17"
+ },
+ {
   "tittel": "Forskrift om endring i utlendingsforskriften (utvikling og testing av informasjonssystemer i utlendingsforvaltningen, herunder systemer basert på kunstig intelligens)",
   "korttittel": "Endr. i utlendingsforskriften",
   "id": "forskrift/2026-12-10-2729",
@@ -4974,6 +5054,14 @@
   "fil": "2026/forskrift-2026-12-07-2689.json",
   "sist_endret": "2027-01-01",
   "endret_i_repo": "2026-12-10"
+ },
+ {
+  "tittel": "Forskrift om endring i økonomiforskrift til privatskolelova, forskrift til privatskolelova kapittel 6A og forskrift til folkehøgskoleloven (folkehøgskoleforskriften)",
+  "korttittel": null,
+  "id": "forskrift/2026-12-14-2806",
+  "fil": "2026/forskrift-2026-12-14-2806.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om endringer i forskrift 21. desember 2001 nr. 1483 om innsamling og behandling av helseopplysninger i Medisinsk fødselsregister",
@@ -8645,7 +8733,7 @@
   "id": "forskrift/2022-06-28-1233",
   "fil": "2022/forskrift-2022-06-28-1233.json",
   "sist_endret": "2026-10-05",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om godkjenning av denaturering av teknisk etanol og etanolholdige preparater",
@@ -8825,11 +8913,11 @@
  },
  {
   "tittel": "Forskrift om graden doctor philosophiae (dr.philos.) ved Universitetet i Agder",
-  "korttittel": "Forskrift om dr.philos., UiA",
-  "id": "forskrift/2021-09-15-3067",
-  "fil": "2021/forskrift-2021-09-15-3067.json",
-  "sist_endret": "2021-09-15",
-  "endret_i_repo": "2026-11-13"
+  "korttittel": null,
+  "id": "forskrift/2026-11-18-2799",
+  "fil": "2026/forskrift-2026-11-18-2799.json",
+  "sist_endret": "2026-11-18",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om graden doctor philosophiae (dr.philos.) ved Universitetet i Tromsø – Noregs arktiske universitet (UiT)",
@@ -8894,6 +8982,14 @@
   "fil": "2024/forskrift-2024-09-17-2297.json",
   "sist_endret": "2024-10-01",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Forskrift om graden philosophiae doctor (ph.d.) ved Universitetet i Agder",
+  "korttittel": null,
+  "id": "forskrift/2026-11-18-2798",
+  "fil": "2026/forskrift-2026-11-18-2798.json",
+  "sist_endret": "2026-11-18",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om graden philosophiae doctor (ph.d.) ved Universitetet i Sørøst-Norge",
@@ -9485,7 +9581,7 @@
   "id": "forskrift/2009-06-08-602",
   "fil": "2009/forskrift-2009-06-08-602.json",
   "sist_endret": "2015-07-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om håndtering av dyrekadaver ved utbrudd av smittsomme dyresjukdommer",
@@ -9661,7 +9757,15 @@
   "id": "forskrift/2024-06-12-1347",
   "fil": "2024/forskrift-2024-06-12-1347.json",
   "sist_endret": "2024-08-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-17"
+ },
+ {
+  "tittel": "Forskrift om høyere yrkesfaglig utdanning ved Norges grønne fagskole – Vea",
+  "korttittel": null,
+  "id": "forskrift/2026-12-11-2789",
+  "fil": "2026/forskrift-2026-12-11-2789.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om høyere yrkesfaglig utdanning ved Noroff fagskole",
@@ -9893,7 +9997,7 @@
   "id": "forskrift/2022-10-27-1901",
   "fil": "2022/forskrift-2022-10-27-1901.json",
   "sist_endret": "2026-11-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om innbetaling av påslag på nettariffen til Energifondet (forskrift om Energifondet)",
@@ -11261,7 +11365,7 @@
   "id": "forskrift/2015-12-18-1764",
   "fil": "2015/forskrift-2015-12-18-1764.json",
   "sist_endret": "2023-11-03",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om konstruksjon og utrustning av boligkvarteret på flyttbare innretninger",
@@ -12029,7 +12133,7 @@
   "id": "forskrift/1997-02-28-153",
   "fil": "1997/forskrift-1997-02-28-153.json",
   "sist_endret": "2026-01-01",
-  "endret_i_repo": "2026-12-02"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om kryptosikkerhet",
@@ -13341,7 +13445,7 @@
   "id": "forskrift/2011-02-23-190",
   "fil": "2011/forskrift-2011-02-23-190.json",
   "sist_endret": "2026-07-24",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om miljøvern og sikkerhet i Antarktis",
@@ -14018,10 +14122,10 @@
  {
   "tittel": "Forskrift om norsk farmakopé",
   "korttittel": null,
-  "id": "forskrift/2025-12-12-2507",
-  "fil": "2025/forskrift-2025-12-12-2507.json",
-  "sist_endret": "2025-12-12",
-  "endret_i_repo": "2026-11-13"
+  "id": "forskrift/2026-12-14-2793",
+  "fil": "2026/forskrift-2026-12-14-2793.json",
+  "sist_endret": "2026-12-14",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om Norsk helsearkiv og Helsearkivregisteret (helsearkivforskriften)",
@@ -14404,8 +14508,8 @@
   "korttittel": null,
   "id": "forskrift/2022-05-19-902",
   "fil": "2022/forskrift-2022-05-19-902.json",
-  "sist_endret": "2026-09-28",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-14",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om offentlige trafikkskilt, vegoppmerking, trafikklyssignaler og anvisninger (skiltforskriften)",
@@ -14997,7 +15101,15 @@
   "id": "forskrift/2021-11-24-3370",
   "fil": "2021/forskrift-2021-11-24-3370.json",
   "sist_endret": "2024-01-31",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-17"
+ },
+ {
+  "tittel": "Forskrift om opptak til studier og emner ved Universitetet i Agder",
+  "korttittel": null,
+  "id": "forskrift/2026-11-18-2851",
+  "fil": "2026/forskrift-2026-11-18-2851.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om opptak til studier og emner ved Universitetet i Stavanger",
@@ -17792,6 +17904,14 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Forskrift om regulering av fisket etter blåkveite nord for 62° N i 2027",
+  "korttittel": null,
+  "id": "forskrift/2026-12-14-2805",
+  "fil": "2026/forskrift-2026-12-14-2805.json",
+  "sist_endret": "2027-01-01 – 2027-12-31",
+  "endret_i_repo": "2026-12-17"
+ },
+ {
   "tittel": "Forskrift om regulering av fisket etter brisling i 2026–2027",
   "korttittel": null,
   "id": "forskrift/2026-06-22-1211",
@@ -17806,6 +17926,14 @@
   "fil": "2026/forskrift-2026-01-05-4.json",
   "sist_endret": "2026-08-21",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Forskrift om regulering av fisket etter bunnfisk i Færøyenes fiskerisone i 2027",
+  "korttittel": null,
+  "id": "forskrift/2026-12-14-2802",
+  "fil": "2026/forskrift-2026-12-14-2802.json",
+  "sist_endret": "2027-01-01 – 2027-12-31",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om regulering av fisket etter dyphavsarter i NEAFC' reguleringsområde i 2026",
@@ -18120,6 +18248,14 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Forskrift om regulering av fisket med fartøy som fører flagg fra medlemsstater i Den europeiske union (EU) i Norges økonomiske sone og i fiskerisonen ved Jan Mayen i 2027",
+  "korttittel": null,
+  "id": "forskrift/2026-12-15-2812",
+  "fil": "2026/forskrift-2026-12-15-2812.json",
+  "sist_endret": "2027-01-01 – 2027-12-31",
+  "endret_i_repo": "2026-12-17"
+ },
+ {
   "tittel": "Forskrift om regulering av fisket med fartøy som fører islandsk flagg i Norges økonomiske sone og i fiskerisonen ved Jan Mayen i 2026",
   "korttittel": null,
   "id": "forskrift/2026-06-29-1443",
@@ -18142,6 +18278,14 @@
   "fil": "2026/forskrift-2026-01-05-13.json",
   "sist_endret": "2026-06-04",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Forskrift om regulering av fisket med fartøy som fører svensk flagg i Norges økonomiske sone sør for 62° N i 2027",
+  "korttittel": null,
+  "id": "forskrift/2026-12-14-2804",
+  "fil": "2026/forskrift-2026-12-14-2804.json",
+  "sist_endret": "2027-01-01 – 2027-12-31",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om regulering av fisket med torsketrål og snurrevad – stenging av områder i fiskevernsonen ved Svalbard",
@@ -20413,7 +20557,7 @@
   "id": "forskrift/2016-12-16-1659",
   "fil": "2016/forskrift-2016-12-16-1659.json",
   "sist_endret": "2026-07-01",
-  "endret_i_repo": "2026-12-09"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om strømnettselskapenes inntekter (nettinntektsforskriften)",
@@ -20421,7 +20565,7 @@
   "id": "forskrift/2025-01-14-50",
   "fil": "2025/forskrift-2025-01-14-50.json",
   "sist_endret": "2026-09-01",
-  "endret_i_repo": "2026-12-11"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om strømstønad",
@@ -21272,12 +21416,28 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Forskrift om takseringsregler til bruk ved beskatning ved trekk i lønn mv. (lønnstrekkordningen) av personer som skattlegges på Svalbard i inntektsåret 2027 etter lov 29. november 1996 nr. 68 om skatt til Svalbard",
+  "korttittel": null,
+  "id": "forskrift/2026-12-14-2803",
+  "fil": "2026/forskrift-2026-12-14-2803.json",
+  "sist_endret": "2027-01-01, gjelder inntektsåret 2027",
+  "endret_i_repo": "2026-12-17"
+ },
+ {
   "tittel": "Forskrift om takseringsregler til bruk ved beskatningen av utenlandske artister for inntektsåret 2026 som skattlegges etter lov 13. desember 1996 nr. 87 om skatt på honorar til utenlandske artister",
   "korttittel": null,
   "id": "forskrift/2025-12-15-2562",
   "fil": "2025/forskrift-2025-12-15-2562.json",
   "sist_endret": "Inntektsåret 2026",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Forskrift om takseringsregler til bruk ved beskatningen av utenlandske artister for inntektsåret 2027 som skattlegges etter lov 13. desember 1996 nr. 87 om skatt på honorar til utenlandske artister",
+  "korttittel": null,
+  "id": "forskrift/2026-12-14-2795",
+  "fil": "2026/forskrift-2026-12-14-2795.json",
+  "sist_endret": "Inntektsåret 2027",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om takstberegning og maksimalpriser for løyvepliktig drosjetransport med motorvogn",
@@ -21780,8 +21940,8 @@
   "korttittel": "Forskrift om tilsetningsstoffer i forvarer",
   "id": "forskrift/2005-04-12-319",
   "fil": "2005/forskrift-2005-04-12-319.json",
-  "sist_endret": "2026-10-26",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-16",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om tilsetningsstoffer til næringsmidler",
@@ -21814,6 +21974,14 @@
   "fil": "2007/forskrift-2007-10-22-1167.json",
   "sist_endret": "2021-09-15",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Forskrift om tilskot til utvikling av pedagogisk barnehagemateriell og læremiddel utan marknadsgrunnlag",
+  "korttittel": null,
+  "id": "forskrift/2026-12-14-2808",
+  "fil": "2026/forskrift-2026-12-14-2808.json",
+  "sist_endret": "2026-12-14",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om tilskudd for levering av husdyrgjødsel til biogassanlegg",
@@ -23189,7 +23357,7 @@
   "id": "forskrift/2022-10-27-1938",
   "fil": "2022/forskrift-2022-10-27-1938.json",
   "sist_endret": "2026-12-01",
-  "endret_i_repo": "2026-12-01"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om tomtefeste m.m.",
@@ -24237,7 +24405,7 @@
   "id": "forskrift/2009-10-15-1286",
   "fil": "2009/forskrift-2009-10-15-1286.json",
   "sist_endret": "2026-11-16",
-  "endret_i_repo": "2026-12-15"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om utlendingers fiske og fangst mv. i fiskerisonen ved Jan Mayen",
@@ -25333,7 +25501,7 @@
   "id": "forskrift/1999-08-23-957",
   "fil": "1999/forskrift-1999-08-23-957.json",
   "sist_endret": "2024-11-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om årsregnskap og årsberetning for borettslag",
@@ -25356,8 +25524,8 @@
   "korttittel": "Økologiforskriften",
   "id": "forskrift/2022-06-11-1171",
   "fil": "2022/forskrift-2022-06-11-1171.json",
-  "sist_endret": "2026-07-23",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-11",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift om økonomiforvaltningen i sokn i Den norske kirke",
@@ -25420,8 +25588,8 @@
   "korttittel": "Dyresykdomsbekjempelsesforskriften",
   "id": "forskrift/2022-04-06-634",
   "fil": "2022/forskrift-2022-04-06-634.json",
-  "sist_endret": "2024-01-01",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-11",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift som utfyller dyrehelseforskriften med bestemmelser om forflytning av landdyr, rugeegg og animalske produkter fra landdyr i EØS-området (landdyrforflytningsforskriften)",
@@ -25436,8 +25604,8 @@
   "korttittel": "Dyreimportforskriften",
   "id": "forskrift/2022-04-06-633",
   "fil": "2022/forskrift-2022-04-06-633.json",
-  "sist_endret": "2026-12-03",
-  "endret_i_repo": "2026-12-04"
+  "sist_endret": "2026-12-12",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift som utfyller dyrehelseforskriften med bestemmelser om krav til biosikkerhet ved godkjenning av akvakulturanlegg og forflytninger av akvatiske dyr mv. (akvabiosikkerhetsforskriften)",
@@ -25460,8 +25628,8 @@
   "korttittel": "Dyrehelseovervåkningsforskriften",
   "id": "forskrift/2022-04-06-632",
   "fil": "2022/forskrift-2022-04-06-632.json",
-  "sist_endret": "2026-09-28",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-11",
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift til a-opplysningsloven § 12a om tilpasset innføring av a-ordningen",
@@ -25533,7 +25701,7 @@
   "id": "forskrift/2025-08-21-1693",
   "fil": "2025/forskrift-2025-08-21-1693.json",
   "sist_endret": "2025-08-21",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift til folkeregisterloven (folkeregisterforskriften)",
@@ -25757,7 +25925,7 @@
   "id": "forskrift/2014-06-26-877",
   "fil": "2014/forskrift-2014-06-26-877.json",
   "sist_endret": "2026-04-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift til lov om gravplasser, kremasjon og gravferd (gravplassforskriften)",
@@ -25997,7 +26165,7 @@
   "id": "forskrift/2020-11-23-2476",
   "fil": "2020/forskrift-2020-11-23-2476.json",
   "sist_endret": "2026-05-18",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift til rammeplan for videreutdanning i aldring og eldreomsorg",
@@ -26109,7 +26277,7 @@
   "id": "forskrift/2024-06-28-1392",
   "fil": "2024/forskrift-2024-06-28-1392.json",
   "sist_endret": "2026-08-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift til utfylling og gjennomføring av lov om lønnsstøtte (økonomiske tiltak i møte med pandemien)",
@@ -26229,7 +26397,7 @@
   "id": "forskrift/2011-12-21-1467",
   "fil": "2011/forskrift-2011-12-21-1467.json",
   "sist_endret": "2025-08-20",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift til verdipapirhandelloven (verdipapirforskriften)",
@@ -26237,7 +26405,7 @@
   "id": "forskrift/2007-06-29-876",
   "fil": "2007/forskrift-2007-06-29-876.json",
   "sist_endret": "2026-11-12",
-  "endret_i_repo": "2026-12-10"
+  "endret_i_repo": "2026-12-17"
  },
  {
   "tittel": "Forskrift til vergemålsloven (vergemålsforskriften)",
@@ -28125,6 +28293,6 @@
   "id": "forskrift/2018-09-01-1295",
   "fil": "2018/forskrift-2018-09-01-1295.json",
   "sist_endret": "2026-05-18",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-17"
  }
 ]

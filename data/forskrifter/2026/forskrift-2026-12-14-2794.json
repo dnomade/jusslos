@@ -1,0 +1,68 @@
+{
+ "skjema": "1.0",
+ "type": "forskrift",
+ "datokode": "FOR-2026-12-14-2794",
+ "dokumentid": "SF/forskrift/2026-12-14-2794",
+ "departement": [
+  "Samferdselsdepartementet"
+ ],
+ "etat": [
+  "Luftfartstilsynet"
+ ],
+ "ikraft": "2027-01-01",
+ "endrer": "forskrift/2021-11-19-3223",
+ "hjemmel": [
+  {
+   "ref": "lov/1993-06-11-101/§7-2",
+   "tekst": "lov/1993-06-11-101/§7-2"
+  },
+  {
+   "ref": "forskrift/2019-12-20-2137/§10",
+   "tekst": "forskrift/2019-12-20-2137/§10"
+  }
+ ],
+ "kunngjort": "2026-12-15 15:00",
+ "tittel": "Forskrift om endring i forskrift om avgiftssatser for bruk av lufthavner drevet av Avinor AS",
+ "annet": "Hjemmel: Fastsatt av Luftfartstilsynet 14. desember 2026 med hjemmel i lov 11. juni 1993 nr. 101 om luftfart (luftfartsloven) § 7-2, jf. forskrift 20. desember 2019 nr. 2137 om avgifter for bruk av lufthavner drevet av Avinor AS § 10 tredje ledd.",
+ "refid": "forskrift/2026-12-14-2794",
+ "eli": "/eli/forskrift/2026/12/14/2794",
+ "url": "https://lovdata.no/dokument/SF/forskrift/2026-12-14-2794",
+ "innhold": [
+  {
+   "type": "seksjon",
+   "id": "kapittel-1",
+   "navn": "kapI",
+   "overskrift": "I",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "I forskrift 19. november 2021 nr. 3223 om avgiftssatser for bruk av lufthavner drevet av Avinor AS gjøres følgende endring:\n§ 2 skal lyde:"
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-foreslåttparagraf-1",
+     "nummer": null,
+     "tittel": null,
+     "ledd": [
+      "§ 2. Avgiftssatser",
+      "Følgende satser skal gjelde:\n- Startavgift: NOK 121\n- Passasjeravgift: NOK 99\n- Passasjeravgift transfer utland: NOK 37\n- Passasjeravgift transfer innland: NOK 55\n- Sikkerhetsavgift: NOK 78.",
+      "Fra 1. februar 2027 skal satsen for passasjeravgiften være NOK 112 og satsen for startavgiften være NOK 143."
+     ],
+     "fremtidig": true
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-2",
+   "navn": "kapII",
+   "overskrift": "II",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "Forskriften trer i kraft 1. januar 2027."
+    }
+   ]
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "dataversjon": "2026-12-16.a80728f3",
+ "dataversjon": "2026-12-17.ba8b0653",
  "dokumenter": {
   "DEL/forskrift/1957-06-07-3391": {
    "fil": "data/delegeringer/1957/del-forskrift-1957-06-07-3391.json",
@@ -15422,8 +15422,8 @@
    "type": "forskrift",
    "tittel": "Forskrift etter rettsgebyrloven m.m. (rettsgebyrforskriften)",
    "korttittel": "Rettsgebyrforskriften",
-   "sha256": "acff2ceba4260f1e8e672476f136aefada6098dd4427263c76ee5f7306ac9a94",
-   "endret": "2026-12-01"
+   "sha256": "b11aaa401661599409ddbe6aa91e9d8305ccb5fe707ab85f690b7d9dcb628eca",
+   "endret": "2026-12-17"
   },
   "forskrift/1983-02-18-150": {
    "fil": "data/forskrifter/1983/forskrift-1983-02-18-150.json",
@@ -16470,8 +16470,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om beregning av ansvarlig kapital for banker, kredittforetak, finansieringsforetak, pensjonsforetak, oppgjørssentraler og verdipapirforetak",
    "korttittel": "Forskrift om beregning av ansvarlig kapital",
-   "sha256": "69f96f73c551cd87857db83848a8838a7966252fbd2d825c0d85103530c35af4",
-   "endret": "2026-11-13"
+   "sha256": "80ec1bfdf46879788f0ffc0e374c1f07d9a89fc907c8894633029e9dcf99d3e7",
+   "endret": "2026-12-17"
   },
   "forskrift/1990-06-22-589": {
    "fil": "data/forskrifter/1990/forskrift-1990-06-22-589.json",
@@ -17894,8 +17894,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om kringkasting og audiovisuelle bestillingstjenester mv. (kringkastingsforskriften)",
    "korttittel": "Kringkastingsforskriften",
-   "sha256": "9961a8f22abfd869466c234a868e7c2c0bef1c85b4f37994aaff6f3b78ceb77b",
-   "endret": "2026-12-02"
+   "sha256": "da710cfc7ad9300e1b68f05c8c9f7ac1dce0ac960f321fbb32a4a92af5eb0a5b",
+   "endret": "2026-12-17"
   },
   "forskrift/1997-03-11-202": {
    "fil": "data/forskrifter/1997/forskrift-1997-03-11-202.json",
@@ -18814,8 +18814,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om årsregnskap m.m. for verdipapirforetak, forvaltningsselskap og AIF-forvaltere med tillatelse",
    "korttittel": "Forskrift om årsregnskap for verdipapirforetak m.m.",
-   "sha256": "ce77a9053a58e78f026dc00c4c9b702da673661fcc3eb163084fadbc77739d30",
-   "endret": "2026-11-13"
+   "sha256": "c5ae675f979b6ea590a77eb863d391e144240aac24c2c78eb16b63a49362f08b",
+   "endret": "2026-12-17"
   },
   "forskrift/1999-09-06-1047": {
    "fil": "data/forskrifter/1999/forskrift-1999-09-06-1047.json",
@@ -18972,10 +18972,10 @@
   "forskrift/2000-01-05-4": {
    "fil": "data/forskrifter/2000/forskrift-2000-01-05-4.json",
    "type": "forskrift",
-   "tittel": "Forskrift om aldersgrenser for sykepleiere.",
+   "tittel": "Forskrift om aldersgrenser for sykepleiere",
    "korttittel": "Forskrift om aldersgrense for sykepleiere",
-   "sha256": "5e3a82da2f0c8df661f558dbaca68728e1d62f0557bfcd4f4b1cade667aa159e",
-   "endret": "2026-11-13"
+   "sha256": "339c4895bb8c121a64eed372b6b8ccce4836638f764eb5bb592b6ea246f0a8d3",
+   "endret": "2026-12-17"
   },
   "forskrift/2000-01-06-6": {
    "fil": "data/forskrifter/2000/forskrift-2000-01-06-6.json",
@@ -21302,8 +21302,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om begrensning i bruk av helse- og miljøfarlige kjemikalier og andre produkter (produktforskriften)",
    "korttittel": "Produktforskriften",
-   "sha256": "f62016655138625e3c86496d2ef7d4267fd550f3841e2264d1c4e7562e90ffb5",
-   "endret": "2026-11-13"
+   "sha256": "bd13a2789965cbaac445139735db81c01526d50c99231f1f9d260bc4897aaad3",
+   "endret": "2026-12-17"
   },
   "forskrift/2004-06-01-930": {
    "fil": "data/forskrifter/2004/forskrift-2004-06-01-930.json",
@@ -21662,8 +21662,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om tilsetningsstoffer til bruk i fôrvarer",
    "korttittel": "Forskrift om tilsetningsstoffer i forvarer",
-   "sha256": "d460bde5dcc16e7f5a8ecd5460b30b86ce807dd6976cc2d3eed4ec8cd7b1846f",
-   "endret": "2026-11-13"
+   "sha256": "c24d9a73375193153cf333d3a5d8b7748cddfdb26e9ca1982f41c42b9ed2b9ec",
+   "endret": "2026-12-17"
   },
   "forskrift/2005-04-29-418": {
    "fil": "data/forskrifter/2005/forskrift-2005-04-29-418.json",
@@ -23022,8 +23022,8 @@
    "type": "forskrift",
    "tittel": "Forskrift til verdipapirhandelloven (verdipapirforskriften)",
    "korttittel": "Verdipapirforskriften",
-   "sha256": "fc66781f291f9106452173ae30c8ec2c18f8e787a69df67361ecc987bbf8072b",
-   "endret": "2026-12-10"
+   "sha256": "8cf46a983ce8a668974e1a4374e2d0abf0db61b3bcf9595f67e0afc78273d702",
+   "endret": "2026-12-17"
   },
   "forskrift/2007-06-29-904": {
    "fil": "data/forskrifter/2007/forskrift-2007-06-29-904.json",
@@ -24086,8 +24086,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om håndtering av brannfarlig, reaksjonsfarlig og trykksatt stoff samt utstyr og anlegg som benyttes ved håndteringen",
    "korttittel": "Forskrift om håndtering av farlig stoff",
-   "sha256": "b8e77b85f65b6c73756e552e8bf84f68e49f651bedaec593163e21cf865f473f",
-   "endret": "2026-11-13"
+   "sha256": "5fe80950c29e2cca20ec855c049bb79ca76c6ed8ca038fa7d9b7e5f887ddb40e",
+   "endret": "2026-12-17"
   },
   "forskrift/2009-06-10-636": {
    "fil": "data/forskrifter/2009/forskrift-2009-06-10-636.json",
@@ -24334,8 +24334,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om utlendingers adgang til riket og deres opphold her (utlendingsforskriften)",
    "korttittel": "Utlendingsforskriften",
-   "sha256": "8ed868e773226cebc93a11f2ed07a5228644017572d7517079b05d811dcd1e0f",
-   "endret": "2026-12-15"
+   "sha256": "27394370dd65d46930dd98460a7368eb4319bfb84d7a4cd3e60f9b4fb1cd971e",
+   "endret": "2026-12-17"
   },
   "forskrift/2009-10-16-1280": {
    "fil": "data/forskrifter/2009/forskrift-2009-10-16-1280.json",
@@ -25206,8 +25206,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om miljøvennlig utforming av energirelaterte produkter (økodesignforskriften)",
    "korttittel": "Økodesignforskriften",
-   "sha256": "9470a6f17f86282ca6bf4da90308651329c407c4cc1dbd250504b521f69d685e",
-   "endret": "2026-11-13"
+   "sha256": "5537b0c2d403a5715851817f63f192ddb752deb4257e22dd75c34f0ef2ef0fd9",
+   "endret": "2026-12-17"
   },
   "forskrift/2011-02-23-194": {
    "fil": "data/forskrifter/2011/forskrift-2011-02-23-194.json",
@@ -25846,8 +25846,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om bruk av tvangsmulkt og overtredelsesgebyr ved brudd på havressurslova og deltakerloven",
    "korttittel": "Forskrift om tvangsmulkt mv. ved brudd på havressurslova og deltakerloven",
-   "sha256": "15f6e8afaa127545ff868d0a1091ee040ccfb1d1d100874543bdb20bc1989aeb",
-   "endret": "2026-11-13"
+   "sha256": "12a554ef443efbd441e961199020b4893a1900a4191c9897bd212c30f2a93772",
+   "endret": "2026-12-17"
   },
   "forskrift/2011-12-20-1457": {
    "fil": "data/forskrifter/2011/forskrift-2011-12-20-1457.json",
@@ -25870,8 +25870,8 @@
    "type": "forskrift",
    "tittel": "Forskrift til verdipapirfondloven",
    "korttittel": "Verdipapirfondforskriften",
-   "sha256": "f6c7785f579455ffb9aa83f25d4fd1a2052abceeba3596a722ee3d330fb8a5fd",
-   "endret": "2026-11-13"
+   "sha256": "c071dc755a5ee5effe9be48498c86cc116a7d2b11ad7cbc39e3297caa8676384",
+   "endret": "2026-12-17"
   },
   "forskrift/2011-12-21-1471": {
    "fil": "data/forskrifter/2011/forskrift-2011-12-21-1471.json",
@@ -27366,8 +27366,8 @@
    "type": "forskrift",
    "tittel": "Forskrift til lov om forvaltning av alternative investeringsfond",
    "korttittel": "AIF-forskriften",
-   "sha256": "f36f059aed24683febfa261a3006f8baa29be6ff37d717ee0511f9456074f19a",
-   "endret": "2026-11-13"
+   "sha256": "9bbaefe093e04294d71562f4fa5d831429d7cd031f7a3411e1ccd21e0783d139",
+   "endret": "2026-12-17"
   },
   "forskrift/2014-06-26-920": {
    "fil": "data/forskrifter/2014/forskrift-2014-06-26-920.json",
@@ -28790,8 +28790,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om konsolidering mv. i tverrsektorielle grupper",
    "korttittel": "Forskrift om konsolidering mv. i tverrsektorielle grupper",
-   "sha256": "7e3f09bbc7d7b83677a1908244bf9bc674dfcc829aaaa0f958b3e3830d1614af",
-   "endret": "2026-11-13"
+   "sha256": "351313ce02e468159f6f61f3fe9905ccf3c33d0d03a637a0b51ae803ee7111a8",
+   "endret": "2026-12-17"
   },
   "forskrift/2015-12-18-1775": {
    "fil": "data/forskrifter/2015/forskrift-2015-12-18-1775.json",
@@ -29542,8 +29542,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om strålevern og bruk av stråling (strålevernforskriften)",
    "korttittel": "Strålevernforskriften",
-   "sha256": "73bc449915e0e848275dab426d63ddbe1d33130eebe7b5b20f10bc56b3b29fc0",
-   "endret": "2026-12-09"
+   "sha256": "13d8c2eec7e00e11ee132f1d7861943afcb73b5e52d5ca26402115ce719ec764",
+   "endret": "2026-12-17"
   },
   "forskrift/2016-12-16-1770": {
    "fil": "data/forskrifter/2016/forskrift-2016-12-16-1770.json",
@@ -30926,8 +30926,8 @@
    "type": "forskrift",
    "tittel": "Økonomiforskrift til privatskolelova",
    "korttittel": null,
-   "sha256": "788fb74e4d55ed87d709fb0f8b436a4d196dcc050e2be0302378b4c99c49e539",
-   "endret": "2026-11-13"
+   "sha256": "e1ac0e19245c7f82986ff8334b88f8669345a3a1cdc0b958b3e942ad1b566d77",
+   "endret": "2026-12-17"
   },
   "forskrift/2018-09-05-1320": {
    "fil": "data/forskrifter/2018/forskrift-2018-09-05-1320.json",
@@ -32830,8 +32830,8 @@
    "type": "forskrift",
    "tittel": "Forskrift til privatskolelova kapittel 6A",
    "korttittel": null,
-   "sha256": "82fbc5dd628305431c6e6da32d977e88ea2f8c475c305f2c4fe629fc0099d2cf",
-   "endret": "2026-11-13"
+   "sha256": "638493464909c36f7f17e6d806eb7748468327fd37f180aa13080971526bfa2f",
+   "endret": "2026-12-17"
   },
   "forskrift/2020-11-26-2480": {
    "fil": "data/forskrifter/2020/forskrift-2020-11-26-2480.json",
@@ -34225,22 +34225,6 @@
    "sha256": "ac14a1457f5ec60063298cf3f8c8b927e87ff9ccd6eede54837ff2d68543829c",
    "endret": "2026-11-13"
   },
-  "forskrift/2021-09-15-3067": {
-   "fil": "data/forskrifter/2021/forskrift-2021-09-15-3067.json",
-   "type": "forskrift",
-   "tittel": "Forskrift om graden doctor philosophiae (dr.philos.) ved Universitetet i Agder",
-   "korttittel": "Forskrift om dr.philos., UiA",
-   "sha256": "47a222774a99b7b4128d2b28d4cd900e8b69bf136fc8ed341312b2e277bf8609",
-   "endret": "2026-11-13"
-  },
-  "forskrift/2021-09-15-4051": {
-   "fil": "data/forskrifter/2021/forskrift-2021-09-15-4051.json",
-   "type": "forskrift",
-   "tittel": "Forskrift for graden philosophiae doctor (ph.d.) i kunstnerisk utviklingsarbeid ved Universitetet i Agder",
-   "korttittel": null,
-   "sha256": "57dd9664155201435f702cb8e51990788ebfce52ce0634e6d60975bf4e0cc2c1",
-   "endret": "2026-11-13"
-  },
   "forskrift/2021-09-17-2913": {
    "fil": "data/forskrifter/2021/forskrift-2021-09-17-2913.json",
    "type": "forskrift",
@@ -34318,8 +34302,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om avgiftssatser for bruk av lufthavner drevet av Avinor AS",
    "korttittel": null,
-   "sha256": "ab54b43c8b1315132cc229b62c05df115b2ad62ef7907ff55318e9a392932b5f",
-   "endret": "2026-11-13"
+   "sha256": "671084c090d10744c65a1f5c601b9f3e5bd56afab11bc9c4ad00f89270eff20b",
+   "endret": "2026-12-17"
   },
   "forskrift/2021-11-23-3261": {
    "fil": "data/forskrifter/2021/forskrift-2021-11-23-3261.json",
@@ -34350,8 +34334,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om opptak til studier og emner ved Universitetet i Agder",
    "korttittel": "Forskrift om opptak til studier og emner ved Universitetet i Agder",
-   "sha256": "21f6caab2e343ab08c031fbe9698f378b797253c1d521c804aff777fd100cff7",
-   "endret": "2026-11-13"
+   "sha256": "76294364eb4ad80813ba0e61d8a729e4a6a614eb59e386c378fb9b121bc23649",
+   "endret": "2026-12-17"
   },
   "forskrift/2021-11-26-3291": {
    "fil": "data/forskrifter/2021/forskrift-2021-11-26-3291.json",
@@ -34681,14 +34665,6 @@
    "sha256": "e8220a6031043a1f8a879d2a721e404dfb245700cc4333dc35a822ec17835cd6",
    "endret": "2026-11-13"
   },
-  "forskrift/2022-02-01-1149": {
-   "fil": "data/forskrifter/2022/forskrift-2022-02-01-1149.json",
-   "type": "forskrift",
-   "tittel": "Forskrift for graden philosophiae doctor (ph.d.) ved Universitetet i Agder",
-   "korttittel": null,
-   "sha256": "342c65c15cd6378500558e594a3082de02792cea74782bdea08f421ef186c8cb",
-   "endret": "2026-11-13"
-  },
   "forskrift/2022-02-04-167": {
    "fil": "data/forskrifter/2022/forskrift-2022-02-04-167.json",
    "type": "forskrift",
@@ -34846,32 +34822,32 @@
    "type": "forskrift",
    "tittel": "Forskrift om dyrehelse (dyrehelseforskriften)",
    "korttittel": "Dyrehelseforskriften",
-   "sha256": "a33de01336e0512d364e0f19ab8fe758ad54d2010835faa5c4a6e5b601ff13e1",
-   "endret": "2026-11-13"
+   "sha256": "fc791b6820cce72a3bc7d2b2eea24831417f226fe0f830ba9f1685936ed004ee",
+   "endret": "2026-12-17"
   },
   "forskrift/2022-04-06-632": {
    "fil": "data/forskrifter/2022/forskrift-2022-04-06-632.json",
    "type": "forskrift",
    "tittel": "Forskrift som utfyller dyrehelseforskriften med bestemmelser om melding, rapportering, overvåkning, utryddelsesprogram og sykdomsfri status for bestemte dyresykdommer (dyrehelseovervåkningsforskriften)",
    "korttittel": "Dyrehelseovervåkningsforskriften",
-   "sha256": "4f4e71830088cf97d3007b05bbbca8547ed7ef3a794994012957b49256563134",
-   "endret": "2026-11-13"
+   "sha256": "87079e4c5443e850c3b54948baf46791edb956c15ec5d445c7c648d7e8209e53",
+   "endret": "2026-12-17"
   },
   "forskrift/2022-04-06-633": {
    "fil": "data/forskrifter/2022/forskrift-2022-04-06-633.json",
    "type": "forskrift",
    "tittel": "Forskrift som utfyller dyrehelseforskriften med bestemmelser om import av visse levende dyr, avlsmateriale og animalske produkter fra tredjestater (dyreimportforskriften)",
    "korttittel": "Dyreimportforskriften",
-   "sha256": "f70cd8ae7282f8c91be90bf77cba5b4e472690908ef83691deff09e2c0208ed6",
-   "endret": "2026-12-04"
+   "sha256": "90a18f5514cfec73a1e059a330ee4450201393fd58d2c0ae8583211fd45adef3",
+   "endret": "2026-12-17"
   },
   "forskrift/2022-04-06-634": {
    "fil": "data/forskrifter/2022/forskrift-2022-04-06-634.json",
    "type": "forskrift",
    "tittel": "Forskrift som utfyller dyrehelseforskriften med bestemmelser om forebygging og bekjempelse av smittsomme dyresykdommer (dyresykdomsbekjempelsesforskriften)",
    "korttittel": "Dyresykdomsbekjempelsesforskriften",
-   "sha256": "b83109c1403d2d5a21e30bc0dc74db2b8a65a6e5a3cf01d5e64d8b88b22f36b7",
-   "endret": "2026-11-13"
+   "sha256": "719423a947fdf6fa99ed75a829c0bf2d9a0c0bd3292ff7b5fe52c9cc44d08a4c",
+   "endret": "2026-12-17"
   },
   "forskrift/2022-04-07-587": {
    "fil": "data/forskrifter/2022/forskrift-2022-04-07-587.json",
@@ -34958,8 +34934,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om offentlige kontrollprogrammer for rester av plantevernmidler i næringsmidler og fôrvarer",
    "korttittel": null,
-   "sha256": "f197412a9ca8ca18879049da4950ebf1c439b8f5a4c8e9b5f70c46b3c93494ab",
-   "endret": "2026-11-13"
+   "sha256": "0819f52fada3f7a935acaaca8a4f6c6748866aa21e4f50b0705f28a9b4ddf69e",
+   "endret": "2026-12-17"
   },
   "forskrift/2022-05-20-883": {
    "fil": "data/forskrifter/2022/forskrift-2022-05-20-883.json",
@@ -35070,8 +35046,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om økologisk produksjon og merking av økologiske landbruksprodukter, akvakulturprodukter, næringsmidler og fôr m.m. (økologiforskriften)",
    "korttittel": "Økologiforskriften",
-   "sha256": "75051d3aab61ea0c498c43f6abbc3e384f067e57ed91243e2fb94b2ad9d214d4",
-   "endret": "2026-11-13"
+   "sha256": "4025d55fe927719a436a6910ece8519951ae1544131473487d7e0a260f90ad2d",
+   "endret": "2026-12-17"
   },
   "forskrift/2022-06-13-1005": {
    "fil": "data/forskrifter/2022/forskrift-2022-06-13-1005.json",
@@ -35198,8 +35174,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om godkjenning av bil og tilhenger til bil (bilforskriften)",
    "korttittel": "Bilforskriften",
-   "sha256": "451368eed16057d779e6f6660725b6b32c142201255a1d7eab19d8379debd894",
-   "endret": "2026-11-13"
+   "sha256": "029ecab14d1aef0e3e18b181d90cc7596e2cb30184bff729e5521268a9db6eff",
+   "endret": "2026-12-17"
   },
   "forskrift/2022-06-29-1237": {
    "fil": "data/forskrifter/2022/forskrift-2022-06-29-1237.json",
@@ -35486,16 +35462,16 @@
    "type": "forskrift",
    "tittel": "Forskrift om inn- og utførsel av varer (vareførselsforskriften)",
    "korttittel": "Vareførselsforskriften",
-   "sha256": "6192b9bda12fb83d8be2069372288f9e5544967b4a0a1c885a440917c5dfa4f8",
-   "endret": "2026-11-13"
+   "sha256": "25215c714531a6f53a9fb57b17c24ac566a572becac6024aa883ccef2d29322b",
+   "endret": "2026-12-17"
   },
   "forskrift/2022-10-27-1938": {
    "fil": "data/forskrifter/2022/forskrift-2022-10-27-1938.json",
    "type": "forskrift",
    "tittel": "Forskrift om tollavgift (tollavgiftsforskriften)",
    "korttittel": "Tollavgiftsforskriften",
-   "sha256": "f4064bbfc0f867f2a1032cc98c5fb2d04d7f29c36c3c02b690c4556f26693850",
-   "endret": "2026-12-01"
+   "sha256": "26d4e2021a353c25454e7defcd61ceec8d05468e6f383c4dd08a884048fd3356",
+   "endret": "2026-12-17"
   },
   "forskrift/2022-11-07-1929": {
    "fil": "data/forskrifter/2022/forskrift-2022-11-07-1929.json",
@@ -36966,8 +36942,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om høyere yrkesfaglig utdanning ved Norges grønne fagskole – Vea",
    "korttittel": null,
-   "sha256": "aa3e6ebd51310983192abf10ed7211ef7a1eed9c26606e718195d379da416a2a",
-   "endret": "2026-11-13"
+   "sha256": "c9ab27e25d1b945ebb0c3fe6cc3fc50ce74fe6bff27054bd162681f3cc604039",
+   "endret": "2026-12-17"
   },
   "forskrift/2024-06-13-1053": {
    "fil": "data/forskrifter/2024/forskrift-2024-06-13-1053.json",
@@ -37150,8 +37126,8 @@
    "type": "forskrift",
    "tittel": "Forskrift til universitets- og høyskoleloven (universitets- og høyskoleforskriften)",
    "korttittel": "Universitets- og høyskoleforskriften",
-   "sha256": "4a6b9219349ccab2ea13cac9f69c442f01ad4bc40f7701d13022cd50b45b5a73",
-   "endret": "2026-11-13"
+   "sha256": "d6c06ecb377b5f91d0c2ee132b1704133d530f9b9e6f6e989bea9679b718ce8d",
+   "endret": "2026-12-17"
   },
   "forskrift/2024-07-02-1800": {
    "fil": "data/forskrifter/2024/forskrift-2024-07-02-1800.json",
@@ -37790,8 +37766,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om strømnettselskapenes inntekter (nettinntektsforskriften)",
    "korttittel": "Nettinntektsforskriften",
-   "sha256": "be6e5a07a8859f0b601ea44c780436ca1021b5c9f88a5f87589928b8e30630a8",
-   "endret": "2026-12-11"
+   "sha256": "0b2a4d51f32123274db10f51f9422af070b50ac438841343ffcc1f5c43e69d37",
+   "endret": "2026-12-17"
   },
   "forskrift/2025-01-20-52": {
    "fil": "data/forskrifter/2025/forskrift-2025-01-20-52.json",
@@ -38838,8 +38814,8 @@
    "type": "forskrift",
    "tittel": "Forskrift til folkehøgskoleloven (folkehøgskoleforskriften)",
    "korttittel": "Folkehøgskoleforskriften",
-   "sha256": "22932eda616f8e58119e823c0c2c7f061de62d836d91a3ae7fb5dd5aa3343ba6",
-   "endret": "2026-11-13"
+   "sha256": "43fe9b98ee00af85125d13cba484dc861a621335786f83a10e87f369344f54f9",
+   "endret": "2026-12-17"
   },
   "forskrift/2025-08-29-1740": {
    "fil": "data/forskrifter/2025/forskrift-2025-08-29-1740.json",
@@ -39279,14 +39255,6 @@
    "tittel": "Gebyr- og fakturasatser for Longyearbyen lokalstyre 2026",
    "korttittel": null,
    "sha256": "9d598d0aa82d177be4059d7afd84a27deec192f47ad03415b6768cec8510be4a",
-   "endret": "2026-11-13"
-  },
-  "forskrift/2025-12-12-2507": {
-   "fil": "data/forskrifter/2025/forskrift-2025-12-12-2507.json",
-   "type": "forskrift",
-   "tittel": "Forskrift om norsk farmakopé",
-   "korttittel": null,
-   "sha256": "22b546cb561b3d0ec81c3246560f37ac785f75ad91ff47a80143d2ddea3a5027",
    "endret": "2026-11-13"
   },
   "forskrift/2025-12-12-2508": {
@@ -39870,8 +39838,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om endring i forskrift om håndtering av brannfarlig, reaksjonsfarlig og trykksatt stoff samt utstyr og anlegg som benyttes ved håndteringen (forskrift om håndtering av farlig stoff)",
    "korttittel": null,
-   "sha256": "ad27496125c7e5acd18b5a34200070ffc2299cf418cfbbec7fc123b88bbf7129",
-   "endret": "2026-11-13"
+   "sha256": "cf07299b00d90cc95c5a40355ce114498889181f83e805555b1a204a7659e77e",
+   "endret": "2026-12-17"
   },
   "forskrift/2026-02-04-163": {
    "fil": "data/forskrifter/2026/forskrift-2026-02-04-163.json",
@@ -40865,14 +40833,6 @@
    "sha256": "c73284c2036ab609ba753676039fc981ddba8af0cc99c0f22e8f9d1f86b08420",
    "endret": "2026-11-13"
   },
-  "forskrift/2026-10-01-1998": {
-   "fil": "data/forskrifter/2026/forskrift-2026-10-01-1998.json",
-   "type": "forskrift",
-   "tittel": "Forskrift om endring i forskrift om tilsetningsstoffer til bruk i fôrvarer",
-   "korttittel": null,
-   "sha256": "00013b3c1cee5a8097b11057fb9565fcb1e422115dc156565bcd86ed3b0075fe",
-   "endret": "2026-11-13"
-  },
   "forskrift/2026-10-01-2143": {
    "fil": "data/forskrifter/2026/forskrift-2026-10-01-2143.json",
    "type": "forskrift",
@@ -41264,6 +41224,38 @@
    "korttittel": null,
    "sha256": "093618b544717dae9d827df1719eb4d2dad5b3772988ec262cc688dd773102fe",
    "endret": "2026-12-15"
+  },
+  "forskrift/2026-11-18-2783": {
+   "fil": "data/forskrifter/2026/forskrift-2026-11-18-2783.json",
+   "type": "forskrift",
+   "tittel": "Forskrift for graden philosophiae doctor (ph.d.) i kunstnerisk utviklingsarbeid ved Universitetet i Agder",
+   "korttittel": null,
+   "sha256": "d85b9c7b68a6779a85a7bb09d00df471bd221aa749a6515489f3994313af8053",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-11-18-2798": {
+   "fil": "data/forskrifter/2026/forskrift-2026-11-18-2798.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om graden philosophiae doctor (ph.d.) ved Universitetet i Agder",
+   "korttittel": null,
+   "sha256": "0a855eda04c1c09d8d14e2421988d0929ea7c33f9d8c7655d3f6d624c516aaef",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-11-18-2799": {
+   "fil": "data/forskrifter/2026/forskrift-2026-11-18-2799.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om graden doctor philosophiae (dr.philos.) ved Universitetet i Agder",
+   "korttittel": null,
+   "sha256": "37532d41272b25ebe29d0382d6366bd06ac40b5fb0db332a20ed1d64b5175496",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-11-18-2851": {
+   "fil": "data/forskrifter/2026/forskrift-2026-11-18-2851.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om opptak til studier og emner ved Universitetet i Agder",
+   "korttittel": null,
+   "sha256": "a64a0e1d094a6ca66d54061239d8a95062fecafbfb7a1f2aac342b3709f4fc49",
+   "endret": "2026-12-17"
   },
   "forskrift/2026-11-19-2431": {
    "fil": "data/forskrifter/2026/forskrift-2026-11-19-2431.json",
@@ -41745,6 +41737,14 @@
    "sha256": "8c9c41fc2eb2109e8e383c60ffe51d5f600ea5e1c23bf91eeceb6eb8aaceb680",
    "endret": "2026-12-15"
   },
+  "forskrift/2026-12-10-2853": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-10-2853.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrifter på finansmarkedsområdet",
+   "korttittel": null,
+   "sha256": "824b4ea6f7b06fc28408e5ac73d7080af324b5c0b78d8c76e73c3d66c87e5e59",
+   "endret": "2026-12-17"
+  },
   "forskrift/2026-12-11-2731": {
    "fil": "data/forskrifter/2026/forskrift-2026-12-11-2731.json",
    "type": "forskrift",
@@ -41760,6 +41760,174 @@
    "korttittel": "Endr. i internkontrollforskriften",
    "sha256": "86a1451b263bf3c2eee12c7b9b33d7a753bd04cf3f3cfdc9cc91bfa98688c3c8",
    "endret": "2026-12-15"
+  },
+  "forskrift/2026-12-11-2789": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-11-2789.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om høyere yrkesfaglig utdanning ved Norges grønne fagskole – Vea",
+   "korttittel": null,
+   "sha256": "823443ca38341431b93519f5094563a9b2479308ce21d2a4672a2dc854dab78b",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-12-11-2790": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-11-2790.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om miljøvennlig utforming av energirelaterte produkter",
+   "korttittel": "Endr. i økodesignforskriften",
+   "sha256": "fe86c49b5a068660d4aa921a033b88f4e61272e1b5c801eb52bf32986a3e1664",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-12-11-2791": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-11-2791.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om strømnettselskapenes inntekter (nettinntektsforskriften)",
+   "korttittel": "Endr. i nettinntektsforskriften",
+   "sha256": "cbe6a5e41b5fcb92df2b5f341c61248902ca5293ec2f6126190a5bee1378c6c3",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-12-13-2854": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-13-2854.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift til universitets- og høyskoleloven (universitets- og høyskoleforskriften)",
+   "korttittel": "Endr. i universitets- og høyskoleforskriften",
+   "sha256": "e303d525436ff17aa46c537dca824bb1e2f2e71975325721ade376bd7a85407a",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-12-14-2792": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-14-2792.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om kringkasting og audiovisuelle bestillingstjenester mv. (kringkastingsforskriften)",
+   "korttittel": "Endr. i kringkastingsforskriften",
+   "sha256": "3bd7439ca951625251bd78cec0b80766f1aafa6ce06f7829e135477df95f156d",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-12-14-2793": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-14-2793.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om norsk farmakopé",
+   "korttittel": null,
+   "sha256": "1f8251a7329a568c93f6fb3108fd2249decfed7045e92a46a8282a5ff66216e1",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-12-14-2794": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-14-2794.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om avgiftssatser for bruk av lufthavner drevet av Avinor AS",
+   "korttittel": null,
+   "sha256": "88a9718e758ef816c3f98a592b1aad03ebedc2ec860f0fbacd520eb643fd27cd",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-12-14-2795": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-14-2795.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om takseringsregler til bruk ved beskatningen av utenlandske artister for inntektsåret 2027 som skattlegges etter lov 13. desember 1996 nr. 87 om skatt på honorar til utenlandske artister",
+   "korttittel": null,
+   "sha256": "5eaf9185a97bff9f756449858a59124feffc4f49383284f54e5339fe8dd01211",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-12-14-2796": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-14-2796.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i rettsgebyrforskriften",
+   "korttittel": "Endr. i rettsgebyrforskriften",
+   "sha256": "5e59735ba250518b7fa528c2bbc818db249b36ccb07ac9a56ab140e99c08caf0",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-12-14-2797": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-14-2797.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om strålevern og bruk av stråling",
+   "korttittel": "Endr. i strålevernforskriften",
+   "sha256": "1957668ad9a247b1007f0919908cf68c094ec3d89803ae69e6934adbe78171f6",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-12-14-2802": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-14-2802.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om regulering av fisket etter bunnfisk i Færøyenes fiskerisone i 2027",
+   "korttittel": null,
+   "sha256": "1ee286822b1ba96c4cc83e92c6c4ce3029e58cf62152080d68db32ae471c1297",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-12-14-2803": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-14-2803.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om takseringsregler til bruk ved beskatning ved trekk i lønn mv. (lønnstrekkordningen) av personer som skattlegges på Svalbard i inntektsåret 2027 etter lov 29. november 1996 nr. 68 om skatt til Svalbard",
+   "korttittel": null,
+   "sha256": "8795e46e398a6c284d00d223f2818194f08c471930dbc14e06c159d00d25b69e",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-12-14-2804": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-14-2804.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om regulering av fisket med fartøy som fører svensk flagg i Norges økonomiske sone sør for 62° N i 2027",
+   "korttittel": null,
+   "sha256": "1d4f06886451b34d739776a3ab13e39ba0717494ceb3611a4c7fc0253778e837",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-12-14-2805": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-14-2805.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om regulering av fisket etter blåkveite nord for 62° N i 2027",
+   "korttittel": null,
+   "sha256": "c0dcc4597fbf88f1a4458207d6a3f72c464b41eeb7216e4450d7dd5e3a43bed8",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-12-14-2806": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-14-2806.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i økonomiforskrift til privatskolelova, forskrift til privatskolelova kapittel 6A og forskrift til folkehøgskoleloven (folkehøgskoleforskriften)",
+   "korttittel": null,
+   "sha256": "43377b39fc1ec26c3e60b5bf97e92b494b832db2debf4bcb526d30d3e068426d",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-12-14-2807": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-14-2807.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i utlendingsforskriften (innreisevisum)",
+   "korttittel": "Endr. i utlendingsforskriften",
+   "sha256": "48d1f7fe4c6eccd68c6f1eaeb115dafabc0b1376a0ad42771e60fb154768cca0",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-12-14-2808": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-14-2808.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om tilskot til utvikling av pedagogisk barnehagemateriell og læremiddel utan marknadsgrunnlag",
+   "korttittel": null,
+   "sha256": "e0a8bca42ea206e7f43ee9ee2ce03f3bbdc372ea50e7969aa187962c33f90a8f",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-12-15-2809": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-15-2809.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om inn- og utførsel av varer (vareførselsforskriften)",
+   "korttittel": "Endr. i vareførselsforskriften",
+   "sha256": "ce5c842860a5c01e1ecb68e0a910c79a0bb64b2e363900d8c2e6e7c5fb51263a",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-12-15-2810": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-15-2810.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring av forskrift om tollavgift (tollavgiftsforskriften)",
+   "korttittel": "Endr. i tollavgiftsforskriften",
+   "sha256": "c91e6fcb57ab74b33935ac284de707efb4eedb9ea06643fcc046a7f49d8f6a23",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-12-15-2812": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-15-2812.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om regulering av fisket med fartøy som fører flagg fra medlemsstater i Den europeiske union (EU) i Norges økonomiske sone og i fiskerisonen ved Jan Mayen i 2027",
+   "korttittel": null,
+   "sha256": "1f4730d621be45470d408e2d07ffcc567579c86b2016f43cea9f38b11d78e0a1",
+   "endret": "2026-12-17"
+  },
+  "forskrift/2026-12-15-2813": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-15-2813.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift om godkjenning av bil og tilhenger til bil",
+   "korttittel": "Endr. i bilforskriften",
+   "sha256": "5376921c7175f01535cd943ac762fa49429c3b2d3e10559dcdc5b04914596ea2",
+   "endret": "2026-12-17"
   },
   "lov/1687-04-15": {
    "fil": "data/lover/1687/lov-1687-04-15.json",

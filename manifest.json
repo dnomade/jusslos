@@ -1,20 +1,20 @@
 {
  "skjema": "1.0",
- "dataversjon": "2026-12-16.a80728f3",
- "forrige_dataversjon": "2026-12-15.ee2a54af",
- "oppdatert": "2026-12-16T03:16:02+00:00",
+ "dataversjon": "2026-12-17.ba8b0653",
+ "forrige_dataversjon": "2026-12-16.a80728f3",
+ "oppdatert": "2026-12-17T03:16:12+00:00",
  "antall": {
   "delegering": 1435,
-  "forskrift": 3516,
+  "forskrift": 3537,
   "instruks": 186,
   "lov": 754,
   "stortingsvedtak": 83
  },
  "endringer": {
-  "nye": 0,
-  "endret": 1,
-  "fjernet": 0,
-  "fil": "endringer/2026-12-16.json"
+  "nye": 26,
+  "endret": 34,
+  "fjernet": 5,
+  "fil": "endringer/2026-12-17.json"
  },
  "kilde": {
   "utgiver": "Lovdata",
@@ -26,9 +26,9 @@
     "sha256": "433ebd31318b873773ffe37b80001b32929ba8b6a4378bb865e2b6057227ab4b"
    },
    "gjeldende-sentrale-forskrifter.tar.bz2": {
-    "sist_endret": "2026-12-16T02:31:00Z",
-    "storrelse": 21703806,
-    "sha256": "9a328851a420e8124b00ebe90b4cd4dfe75895bfff2edd8646aa033e6883ae1a"
+    "sist_endret": "2026-12-17T02:31:00Z",
+    "storrelse": 21754397,
+    "sha256": "caa4fbbb8f56db0fe36f1e5ab3379b779b4070511a57e8def1779dadedfa65e0"
    }
   }
  },

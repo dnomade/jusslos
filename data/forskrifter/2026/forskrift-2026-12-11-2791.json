@@ -1,0 +1,74 @@
+{
+ "skjema": "1.0",
+ "type": "forskrift",
+ "datokode": "FOR-2026-12-11-2791",
+ "dokumentid": "SF/forskrift/2026-12-11-2791",
+ "departement": [
+  "Energidepartementet"
+ ],
+ "etat": [
+  "Reguleringsmyndigheten for energi"
+ ],
+ "ikraft": "2027-01-01",
+ "endrer": "forskrift/2025-01-14-50",
+ "hjemmel": [
+  {
+   "ref": "lov/1990-06-29-50/§4-11",
+   "tekst": "lov/1990-06-29-50/§4-11"
+  },
+  {
+   "ref": "forskrift/2019-10-24-1413/§8-5",
+   "tekst": "forskrift/2019-10-24-1413/§8-5"
+  }
+ ],
+ "kunngjort": "2026-12-15 15:00",
+ "korttittel": "Endr. i nettinntektsforskriften",
+ "tittel": "Forskrift om endring i forskrift om strømnettselskapenes inntekter (nettinntektsforskriften)",
+ "annet": "Hjemmel: Fastsatt av Reguleringsmyndigheten for energi 11. desember 2026, med hjemmel i lov 29. juni 1990 nr. 50 om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energiloven) § 4-11 og forskrift 24. oktober 2019 nr 1413 om nettregulering og energimarkedet (NEM) § 8-5.",
+ "refid": "forskrift/2026-12-11-2791",
+ "eli": "/eli/forskrift/2026/12/11/2791",
+ "url": "https://lovdata.no/dokument/SF/forskrift/2026-12-11-2791",
+ "innhold": [
+  {
+   "type": "seksjon",
+   "id": "kapittel-1",
+   "navn": "kapI",
+   "overskrift": "I",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "I forskrift 14. januar 2025 nr 50 om strømnettselskapenes inntekter (nettinntektsforskriften) gjøres følgende endring:\n§ 4-1 skal lyde:"
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-foreslåttparagraf-1",
+     "nummer": null,
+     "tittel": null,
+     "ledd": [
+      "§ 4-1. Justerte inntektsrammer ved KILE",
+      "Årlig inntektsramme skal kvalitetsjusteres som følge av avbruddskostnader for tilknyttede sluttbrukere. Dette gjelder avbruddskostnader for avbrudd som skyldes feil eller planlagte utkoblinger i høyspenningsanlegg eller feil i fordelingstransformator, avbrudd hvor feil i lavspenningsanlegg medfører utkobling i høyspenningsanlegg samt avbrudd ved samtidig, manuell utkobling av alle lavspenningskurser på samme fordelingstransformator, rapportert i henhold til forskrift 30. november 2004 nr. 1557 om leveringskvalitet i kraftsystemet.",
+      "Nettselskapenes totale avbruddskostnader fremkommer ved å summere kostnadene for alle avbrudd innenfor året. Kostnad for ett enkelt avbrudd fremkommer av § 4-2.",
+      "Avbruddskostnader som følge av systemvernutløsning som kompenseres økonomisk etter vedtak av systemansvarlig, jf. forskrift 7. mai 2002 nr. 448 om systemansvaret i kraftsystemet, inngår ikke i KILE-ordningen.",
+      "Avbruddskostnader som følge av rasjonering, jf. energiloven § 6-2, inngår ikke i KILE-ordningen, men skal fremkomme i nettselskapets rapportering til Reguleringsmyndigheten for energi.",
+      "Avbruddskostnader som følge av beredskapsøvelser på svartstart, separatdrift eller manuell styring når driftskontrollsystemet er helt eller delvis utilgjengelig, inngår ikke i KILE-ordningen dersom\na. øvelsen er koordinert med systemansvarlig,\nb. sluttbrukere som med rimelighet kan forventes å bli berørt av avbrudd, er varslet på forhånd, og\nc. nettselskapet kan dokumentere øvelsen og oppfyllelsen av kriteriene i bokstav a), b) og c).",
+      "Avbruddskostnadene skal likevel fremkomme i nettselskapets rapportering til Reguleringsmyndigheten for energi.",
+      "Hvem som er ansvarlig og berørt konsesjonær ved avbrutt effekt, ikke levert energi og KILE er definert i forskrift 30. november 2004 nr. 1557 om leveringskvalitet i kraftsystemet § 2A-3."
+     ],
+     "fremtidig": true
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-2",
+   "navn": "kapII",
+   "overskrift": "II",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "Endringen trer i kraft 1. januar 2027."
+    }
+   ]
+  }
+ ]
+}
