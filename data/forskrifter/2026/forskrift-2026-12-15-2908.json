@@ -1,0 +1,71 @@
+{
+ "skjema": "1.0",
+ "type": "forskrift",
+ "datokode": "FOR-2026-12-15-2908",
+ "dokumentid": "SF/forskrift/2026-12-15-2908",
+ "departement": [
+  "Energidepartementet"
+ ],
+ "etat": [
+  "Energi- og vannressursavdelingen"
+ ],
+ "ikraft": "2027-01-01",
+ "endrer": "forskrift/2025-09-08-1792",
+ "hjemmel": [
+  {
+   "ref": "lov/2025-06-20-44/§12",
+   "tekst": "lov/2025-06-20-44/§12"
+  },
+  {
+   "ref": "lov/2025-06-20-44/§13",
+   "tekst": "lov/2025-06-20-44/§13"
+  },
+  {
+   "ref": "lov/2025-06-20-44/§27",
+   "tekst": "lov/2025-06-20-44/§27"
+  }
+ ],
+ "kunngjort": "2026-12-17 14:45",
+ "tittel": "Forskrift om endring i forskrift om Norgespris og strømstønad til husholdninger som bruker fjernvarme",
+ "annet": "Hjemmel: Fastsatt av Energidepartementet 15. desember 2026 med hjemmel i lov 20. juni 2025 nr. 44 om Norgespris og strømstønad til husholdninger § 12, § 13 og § 27.",
+ "refid": "forskrift/2026-12-15-2908",
+ "eli": "/eli/forskrift/2026/12/15/2908",
+ "url": "https://lovdata.no/dokument/SF/forskrift/2026-12-15-2908",
+ "innhold": [
+  {
+   "type": "seksjon",
+   "id": "kapittel-1",
+   "navn": "kapI",
+   "overskrift": "I",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "I forskrift 8. september 2025 nr. 1792 om Norgespris og strømstønad til husholdninger som bruker fjernvarme gjøres følgende endringer:\n§ 9 annet ledd skal lyde:\nFor forbruk fra og med 1. januar 2027 til og med 31. desember 2027, er terskelverdien 79 øre per kWh eksklusiv merverdiavgift, og stønadsgraden er 90 prosent.\n§ 15 tredje ledd første punktum skal lyde:\nFor nye prisperioder fra og med 2027, skal kunder hvert år kunne bestille ordning for sikring av fjernvarmepris til og med 20. januar, med virkning fra 1. januar det aktuelle året.\n§ 19 skal lyde:"
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-foreslåttparagraf-1",
+     "nummer": null,
+     "tittel": null,
+     "ledd": [
+      "§ 19. Referansepris",
+      "For perioden 1. januar til 31. desember 2027, skal referanseprisen være 45 øre per kWh eksklusiv merverdiavgift."
+     ],
+     "fremtidig": true
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-2",
+   "navn": "kapII",
+   "overskrift": "II",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "Forskriften trer i kraft 1. januar 2027."
+    }
+   ]
+  }
+ ]
+}

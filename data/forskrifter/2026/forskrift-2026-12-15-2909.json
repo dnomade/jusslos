@@ -1,0 +1,64 @@
+{
+ "skjema": "1.0",
+ "type": "forskrift",
+ "datokode": "FOR-2026-12-15-2909",
+ "dokumentid": "SF/forskrift/2026-12-15-2909",
+ "departement": [
+  "Energidepartementet"
+ ],
+ "etat": [
+  "Energi- og vannressursavdelingen"
+ ],
+ "ikraft": "2027-01-01",
+ "endrer": "forskrift/2025-09-08-1791",
+ "hjemmel": [
+  {
+   "ref": "lov/2025-06-20-44/§6",
+   "tekst": "lov/2025-06-20-44/§6"
+  }
+ ],
+ "kunngjort": "2026-12-17 14:45",
+ "tittel": "Forskrift om endring i forskrift om strømstønad",
+ "annet": "Hjemmel: Fastsatt av Energidepartementet 15. desember 2026 med hjemmel i lov 20. juni 2025 nr. 44 om Norgespris og strømstønad til husholdninger § 6.",
+ "refid": "forskrift/2026-12-15-2909",
+ "eli": "/eli/forskrift/2026/12/15/2909",
+ "url": "https://lovdata.no/dokument/SF/forskrift/2026-12-15-2909",
+ "innhold": [
+  {
+   "type": "seksjon",
+   "id": "kapittel-1",
+   "navn": "kapI",
+   "overskrift": "I",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "I forskrift 8. september 2025 nr. 1791 om strømstønad gjøres følgende endring:\n§ 5 skal lyde:"
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-foreslåttparagraf-1",
+     "nummer": null,
+     "tittel": null,
+     "ledd": [
+      "§ 5. Beregning av strømstønad",
+      "Stønad skal beregnes etter lov om Norgespris og strømstønad til husholdninger § 6 første til fjerde ledd.",
+      "For forbruk fra og med 1. januar 2027 til og med 31. desember 2027 er terskelverdien 79 øre per kWh eksklusiv merverdiavgift, og stønadsgrad 90 prosent. Det skal beregnes strømstønad for de første 5 000 kWh per måned per målepunkt."
+     ],
+     "fremtidig": true
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-2",
+   "navn": "kapII",
+   "overskrift": "II",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "Forskriften trer i kraft 1. januar 2027."
+    }
+   ]
+  }
+ ]
+}

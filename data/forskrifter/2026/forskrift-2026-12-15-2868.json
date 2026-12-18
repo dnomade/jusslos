@@ -1,0 +1,67 @@
+{
+ "skjema": "1.0",
+ "type": "forskrift",
+ "datokode": "FOR-2026-12-15-2868",
+ "dokumentid": "SF/forskrift/2026-12-15-2868",
+ "departement": [
+  "Energidepartementet"
+ ],
+ "etat": [
+  "Energi- og vannressursavdelingen"
+ ],
+ "ikraft": "2027-01-01",
+ "endrer": "forskrift/2025-09-08-1790",
+ "hjemmel": [
+  {
+   "ref": "lov/2025-06-20-44/§8",
+   "tekst": "lov/2025-06-20-44/§8"
+  },
+  {
+   "ref": "lov/2025-06-20-44/§27",
+   "tekst": "lov/2025-06-20-44/§27"
+  }
+ ],
+ "kunngjort": "2026-12-16 14:50",
+ "tittel": "Forskrift om endring i forskrift om Norgespris",
+ "annet": "Hjemmel: Fastsatt av Energidepartementet 15. desember 2026 med hjemmel i lov 20. juni 2025 nr. 44 om Norgespris og strømstønad til husholdninger § 8 og § 27.",
+ "refid": "forskrift/2026-12-15-2868",
+ "eli": "/eli/forskrift/2026/12/15/2868",
+ "url": "https://lovdata.no/dokument/SF/forskrift/2026-12-15-2868",
+ "innhold": [
+  {
+   "type": "seksjon",
+   "id": "kapittel-1",
+   "navn": "kapI",
+   "overskrift": "I",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "I forskrift 8. september 2025 nr. 1790 om Norgespris gjøres følgende endringer:\n§ 5 tredje ledd annet punktum skal lyde:\nUnntak fra dette er bestilling til og med 20. januar, hvor avtale om sikring av strømpris vil gjelde fra 1. januar det aktuelle året.\n§ 10 skal lyde:"
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-foreslåttparagraf-1",
+     "nummer": null,
+     "tittel": null,
+     "ledd": [
+      "§ 10. Referansepris",
+      "Referansepris for perioden 1. januar til 31. desember 2027 er 45 øre per kWh, eksklusiv merverdiavgift."
+     ],
+     "fremtidig": true
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-2",
+   "navn": "kapII",
+   "overskrift": "II",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "Forskriften trer i kraft 1. januar 2027."
+    }
+   ]
+  }
+ ]
+}

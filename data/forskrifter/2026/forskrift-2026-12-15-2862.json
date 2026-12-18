@@ -1,0 +1,61 @@
+{
+ "skjema": "1.0",
+ "type": "forskrift",
+ "datokode": "FOR-2026-12-15-2862",
+ "dokumentid": "SF/forskrift/2026-12-15-2862",
+ "departement": [
+  "Energidepartementet",
+  "Landbruks- og matdepartementet"
+ ],
+ "etat": [
+  "Energi- og vannressursavdelingen"
+ ],
+ "ikraft": "2027-01-01",
+ "endrer": "forskrift/2022-06-30-1273",
+ "hjemmel": [
+  {
+   "ref": "lov/2025-06-20-44/§5",
+   "tekst": "lov/2025-06-20-44/§5"
+  },
+  {
+   "ref": "lov/2025-06-20-44/§27",
+   "tekst": "lov/2025-06-20-44/§27"
+  },
+  {
+   "ref": "lov/1995-05-12-23/§18",
+   "tekst": "lov/1995-05-12-23/§18"
+  }
+ ],
+ "kunngjort": "2026-12-16 14:50",
+ "tittel": "Forskrift om endring i midlertidig forskrift om støtte som følge av ekstraordinære utgifter til elektrisk kraft for jordbruksforetak, veksthus og vanningslag",
+ "annet": "Hjemmel: Fastsatt av Energidepartementet og Landbruks- og matdepartementet 15. desember 2026 med hjemmel i lov 20. juni 2025 nr. 44 om Norgespris og strømstønad til husholdninger § 5 andre ledd og § 27 og lov 12. mai 1995 nr. 23 om jord (jordlova) § 18.",
+ "refid": "forskrift/2026-12-15-2862",
+ "eli": "/eli/forskrift/2026/12/15/2862",
+ "url": "https://lovdata.no/dokument/SF/forskrift/2026-12-15-2862",
+ "innhold": [
+  {
+   "type": "seksjon",
+   "id": "kapittel-1",
+   "navn": "kapI",
+   "overskrift": "I",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "I midlertidig forskrift 30. juni 2022 nr. 1273 om støtte som følge av ekstraordinære utgifter til elektrisk kraft for jordbruksforetak, veksthus og vanningslag gjøres følgende endringer:\n§ 5 første ledd nytt siste punktum skal lyde:\nFor forbruk fra og med januar 2027 beregnes støttebeløp etter følgende formel:\n$$(\\text{stønadsgrunnlag} - \\text{79 øre per kWt eksklusive merverdiavgift}) \\cdot 0{,}80 \\cdot 1{,}25 \\cdot \\text{antall kWt forbruk}$$\n§ 6 første ledd nytt siste punktum skal lyde:\nFor forbruk fra og med januar 2027 beregnes støttebeløp etter følgende formel:\n$$(\\text{foretakets faktiske kostnader per kWt} - \\text{79 øre per kWt eksklusive merverdiavgift}) \\cdot 0{,}80 \\cdot 1{,}25 \\cdot \\text{antall kWt forbruk}$$\n§ 7 første ledd nytt siste punktum skal lyde:\nFor forbruk fra og med januar 2027 beregnes støttebeløp etter følgende formel:\n$$(\\text{foretakets faktiske kostnader per kWt} - \\text{79 øre per kWt eksklusive merverdiavgift}) \\cdot 0{,}80 \\cdot 1{,}25 \\cdot \\text{antall kWt forbruk}$$"
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-2",
+   "navn": "kapII",
+   "overskrift": "II",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "Forskriften trer i kraft 1. januar 2027."
+    }
+   ]
+  }
+ ]
+}

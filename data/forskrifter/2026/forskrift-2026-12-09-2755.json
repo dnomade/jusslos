@@ -10,6 +10,13 @@
   "Skattedirektoratet"
  ],
  "ikraft": "Inntektsåret 2026",
+ "siste_endring_ikraft": "2026-12-16",
+ "sist_endret_ved": [
+  {
+   "ref": "forskrift/2026-12-16-2869",
+   "tekst": "forskrift/2026-12-16-2869"
+  }
+ ],
  "hjemmel": [
   {
    "ref": "lov/2016-05-27-14/§9-8",
@@ -23,7 +30,7 @@
  "kunngjort": "2026-12-11 15:00",
  "korttittel": "Forskrift om takseringsregler, 2026",
  "tittel": "Forskrift om taksering av formues-, inntekts og fradragsposter mv. som må fastsettes ved skjønn til bruk ved fastsettingen for 2026",
- "annet": "Hjemmel: Fastsatt av Skattedirektoratet 9. desember 2026 med hjemmel i lov 27. mai 2016 nr. 14 om skatteforvaltning (skatteforvaltningsloven) § 9-8, jf. delegeringsvedtak 20. desember 2023 nr. 2226.",
+ "annet": "Hjemmel: Fastsatt av Skattedirektoratet 9. desember 2026 med hjemmel i lov 27. mai 2016 nr. 14 om skatteforvaltning (skatteforvaltningsloven) § 9-8, jf. delegeringsvedtak 20. desember 2023 nr. 2226.\nEndret ved forskrift 16 des 2026 nr. 2869.",
  "refid": "forskrift/2026-12-09-2755",
  "eli": "/eli/forskrift/2026/12/09/2755",
  "url": "https://lovdata.no/dokument/SF/forskrift/2026-12-09-2755",
@@ -1080,8 +1087,12 @@
      "type": "seksjon",
      "id": "kapittel-6-kapittel-1",
      "navn": null,
-     "overskrift": "Pris- og kostnadssoner til bruk ved fastsetting av formuesverdier for skog per 1. januar 2025",
+     "overskrift": "Pris- og kostnadssoner til bruk ved fastsetting av formuesverdier for skog per 1. januar 2027",
      "innhold": [
+      {
+       "type": "endring",
+       "tekst": "Endret ved forskrift 16 des 2026 nr. 2869."
+      },
       {
        "type": "tekst",
        "tekst": "Pris- og kostnadssoner\n| | Pris | Kostnad | Avkastningsverdi\n| Sone | Kr/m3 | Kr/m3 | (Priskostnad), Kr/m3\n| A1 | 315 | 185 | 130\n| A2 | 315 | 210 | 105\n| A3 | 315 | 235 | 80\n| B1 | 300 | 185 | 115\n| B2 | 300 | 210 | 90\n| B3 | 300 | 235 | 65\n| C1 | 260 | 185 | 75\n| C2 | 260 | 210 | 50\n| C3 | 260 | 235 | 25"

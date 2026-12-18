@@ -37,7 +37,7 @@
  "siste_rettelse": "2023-08-10 (matematisk formel tilpasset universell utforming)",
  "korttittel": "Forskrift om lån fra Husbanken",
  "tittel": "Forskrift om lån fra Husbanken",
- "annet": "Hjemmel: Fastsatt av Kommunal- og moderniseringsdepartementet 18. november 2019 med hjemmel i lov 29. mai 2009 nr. 30 om Husbanken § 1, § 8 og § 10 til oppfølging av Stortingets budsjettvedtak.\nEndret ved forskrifter 1 des 2019 nr. 1639, 14 april 2020 nr. 795, 25 juni 2024 nr. 1318 (i kraft 1 juli 2024), 17 feb 2025 nr. 233.\nRettet 10.08.2023 (matematisk formel tilpasset universell utforming).",
+ "annet": "Hjemmel: Fastsatt av Kommunal- og moderniseringsdepartementet 18. november 2019 med hjemmel i lov 29. mai 2009 nr. 30 om Husbanken § 1, § 8 og § 10 til oppfølging av Stortingets budsjettvedtak.\nEndret ved forskrifter 1 des 2019 nr. 1639, 14 april 2020 nr. 795, 25 juni 2024 nr. 1318 (i kraft 1 juli 2024), 17 feb 2025 nr. 233.\nEndres ved forskrift 15 des 2026 nr. 2878 (i kraft 1 jan 2027).\nRettet 10.08.2023 (matematisk formel tilpasset universell utforming).",
  "refid": "forskrift/2019-11-18-1546",
  "eli": "/eli/forskrift/2019/11/18/1546",
  "url": "https://lovdata.no/dokument/SF/forskrift/2019-11-18-1546",
@@ -107,6 +107,9 @@
      "ledd": [
       "Husbanken kan gi lån til boligkvalitet til enkeltpersoner, foretak, kommuner og fylkeskommuner.",
       "Ved oppføring av bolig for salg kan utbyggeren søke om tilsagn om lånefinansiering. Kjøperen av boligen kan søke Husbanken om å få overta lånetilsagnet."
+     ],
+     "endringer": [
+      "Endres ved forskrift 15 des 2026 nr. 2878 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -120,7 +123,7 @@
       "Husbanken kan også gi lån til bygg som ikke oppfyller vilkårene i annet ledd, men som har Svanemerke-sertifikat eller BREEAM-NOR-sertifikat «Very good», «Excellent» eller «Outstanding»."
      ],
      "endringer": [
-      "Endret ved forskrift 1 des 2019 nr. 1639."
+      "Endret ved forskrift 1 des 2019 nr. 1639. Endres ved forskrift 15 des 2026 nr. 2878 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -145,6 +148,19 @@
       "Husbanken skal som hovedregel kreve at oppgraderingsarbeidene har tiltak både innen energieffektivisering og tilgjengelighet. Husbanken kan gi lån til oppgradering av yttertak og lån til oppgradering av yttervegg inkludert vindu og dører. I tillegg til oppgradering av yttertak eller yttervegg må prosjektet inkludere oppgradering av felles trapperom eller to av følgende tiltak:\na. trinnfri atkomstvei\nb. oppgradering av inngangsdør eller inngangsparti\nc. overbygd inngangsparti med plass til vogn\nd. endret inngangsplan\ne. terskelfrie døråpninger\nf. tilgjengelig bad.",
       "Husbanken kan også gi lån til omfattende og gode tiltak på ett av disse områdene. Dette gjelder\na. etterinstallering eller oppgradering av heis\nb. tilgjengelig og synlig inngangsparti\nc. tiltak som gjør at alle nødvendige boligfunksjoner er på inngangsplanet\nd. utbedring av baderom\ne. Enovas krav for oppgradering av bolig.",
       "Før Husbanken kan gi lån til oppgradering, skal det gjøres en helhetlig vurdering av oppgraderingsbehov. Tiltak skal ikke hindre gjennomføring av andre viktige oppgraderingstiltak i fremtiden."
+     ],
+     "endringer": [
+      "Endres ved forskrift 15 des 2026 nr. 2878 (i kraft 1 jan 2027)."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-6",
+     "nummer": "§ 2-6",
+     "tittel": "Lån til transformasjon av bygg til boliger",
+     "ledd": [],
+     "endringer": [
+      "Tilføyes ved forskrift 15 des 2026 nr. 2878 (i kraft 1 jan 2027)."
      ]
     }
    ]

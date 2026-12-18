@@ -1,0 +1,100 @@
+{
+ "skjema": "1.0",
+ "type": "forskrift",
+ "datokode": "FOR-2026-12-15-2878",
+ "dokumentid": "SF/forskrift/2026-12-15-2878",
+ "departement": [
+  "Kommunal- og distriktsdepartementet"
+ ],
+ "etat": [
+  "Bolig- og bygningsavdelingen"
+ ],
+ "ikraft": "2027-01-01",
+ "endrer": "forskrift/2019-11-18-1546",
+ "hjemmel": [
+  {
+   "ref": "lov/2009-05-29-30/§1",
+   "tekst": "lov/2009-05-29-30/§1"
+  }
+ ],
+ "kunngjort": "2026-12-16 16:25",
+ "tittel": "Forskrift om endring i forskrift om lån fra Husbanken",
+ "annet": "Hjemmel: Fastsatt av Kommunal- og distriktsdepartementet 15. desember 2026 med hjemmel i lov 29. mai 2009 nr. 30 om Husbanken § 1.",
+ "refid": "forskrift/2026-12-15-2878",
+ "eli": "/eli/forskrift/2026/12/15/2878",
+ "url": "https://lovdata.no/dokument/SF/forskrift/2026-12-15-2878",
+ "innhold": [
+  {
+   "type": "seksjon",
+   "id": "kapittel-1",
+   "navn": "kapI",
+   "overskrift": "I",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "I forskrift 18. november 2019 nr. 1546 om forskrift om lån fra Husbanken gjøres følgende endringer:\n§ 2-2 andre ledd skal lyde:\nVed oppføring av boliger for salg og ved transformasjon av bygg til boliger for salg kan utbyggeren søke om tilsagn om lånefinansiering. Kjøperen av boligen kan søke Husbanken om å få overta lånetilsagnet.\n§ 2-3 skal lyde:"
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-foreslåttparagraf-1",
+     "nummer": null,
+     "tittel": null,
+     "ledd": [
+      "§ 2-3. Lån til oppføring av klimavennlige boliger",
+      "Husbanken kan gi lån til oppføring av klimavennlige boliger. Det må foreligge klimagassregnskap utarbeidet etter byggteknisk forskrift § 17-1. Det må også foreligge dokumentasjon som viser at klimagassutslipp ikke overstiger grenseverdiene i tabellen under. Ved vurderingen av om grenseverdiene i tabellen er oppfylt, skal beregningsomfanget etter byggteknisk forskrift § 17-2 legges til grunn.\nTabell: Husbankens grenseverdier\n| Bygningskategori | Grenseverdier\n[kg CO2-ekv./m2 BTA]\n| Boligblokk | 266\n| Oppvarmet kjeller | 222\n| Uoppvarmet kjeller | 181\n| Småhusprosjekter på minimum 1000 m2 BTA | 176\n| Oppvarmet kjeller | 237\n| Uoppvarmet kjeller | 193\n| Småhusprosjekter under 1000 m2 BTA | 198\n| Oppvarmet kjeller | 266\n| Uoppvarmet kjeller | 217",
+      "For bygninger som består av flere bygningskategorier, skal det i samsvar med byggteknisk forskrift § 17-2 (3), beregnes en egen grenseverdi for klimagassutslipp som omfatter hele bygningen. Grenseverdien beregnes basert på arealvekting av grenseverdiene som gjelder for hver av bygningskategoriene.",
+      "Klimagassregnskap skal rapporteres gjennom regelverksplattformen Fellestjenester plan og bygg eller gjennom en annen egnet kanal, etter bestemmelse fra Husbanken – Bolig- og bygningsdirektoratet."
+     ],
+     "fremtidig": true
+    },
+    {
+     "type": "tekst",
+     "tekst": "§ 2-5 skal lyde:"
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-foreslåttparagraf-2",
+     "nummer": null,
+     "tittel": null,
+     "ledd": [
+      "§ 2-5. Lån til oppgradering av eksisterende boliger",
+      "Husbanken kan gi lån til oppgraderingstiltak som gir vesentlig mer tilgjengelige eller energieffektive boliger.",
+      "Godkjente prosjektkostnader per bolig må være på minimum 2 ganger grunnbeløpet i folketrygden (2 G). Lånet skal i all hovedsak gå til tiltak som gir energieffektivisering eller økt tilgjengelighet, men en begrenset andel av lånet kan likevel gå til andre tiltak som bidrar til en moderne standard.",
+      "Ved lån til energieffektivisering må søker oppfylle kravene i enten punkt a eller b:\na. forbedring av energikarakter: Boliger med energimerke C, D og E må oppnå minimum én karakter forbedring. Boliger med energikarakterene F og G må oppnå minimum to karakterer forbedring. Det gis bare lån til oppgradering av boliger som før oppgradering har energikarakter C eller dårligere.\nb. prosentvis energieffektivisering: Energieffektiviteten i boligene må forbedres med minimum 30 prosent. Beregningen skal baseres på levert energi grensesnitt etter NS 3031:2025 (kWh/m2/oppvarmet BRA per år)."
+     ],
+     "fremtidig": true
+    },
+    {
+     "type": "tekst",
+     "tekst": "Ny § 2-6 skal lyde:"
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-foreslåttparagraf-3",
+     "nummer": null,
+     "tittel": null,
+     "ledd": [
+      "§ 2-6. Lån til transformasjon av bygg til boliger",
+      "Husbanken kan gi lån til transformasjon av bygg til boliger, med formål om å bidra til bedre utnyttelse av eksisterende bebyggelse og en sirkulær økonomi.",
+      "Husbanken krever at lånsøker:\na. fremlegger en mulighetsstudie og rapport fra forprosjekt, inkludert en sirkularitetsindeks og en byggteknisk analyse\nb. sannsynliggjør gjennom dokumentasjonen i bokstav a at prosjektet gir flere sentrumsnære boliger i et område med mangel på slike boliger\nc. sannsynliggjør gjennom dokumentasjonen i bokstav a at prosjektet gir en mer bærekraftig ressursutnyttelse sammenliknet med å rive bygget og bygge nytt.",
+      "Husbanken legger til grunn kommunens vurdering av om det kan gis unntak fra plan- og bygningsloven § 31-4.",
+      "Husbanken vurderer søknadene etter en skjønnsmessig helhetsvurdering. Ved vurderingen skal det særlig legges vekt på behovet for flere boliger i kommunen, fordelene ved tiltaket, økonomien i prosjektet og gjennomføringsevne."
+     ],
+     "fremtidig": true
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-2",
+   "navn": "kapII",
+   "overskrift": "II",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "Forskriften trer i kraft 1. januar 2027."
+    }
+   ]
+  }
+ ]
+}

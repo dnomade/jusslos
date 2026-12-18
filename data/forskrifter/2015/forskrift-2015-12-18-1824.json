@@ -11,11 +11,11 @@
  ],
  "kunngjort_i": "I 2015 hefte 17",
  "ikraft": "2016-01-01, med virkning for regnskapsår påbegynt 1. januar 2016 og senere",
- "siste_endring_ikraft": "2024-11-01",
+ "siste_endring_ikraft": "2026-12-15",
  "sist_endret_ved": [
   {
-   "ref": "forskrift/2024-11-01-2610",
-   "tekst": "forskrift/2024-11-01-2610"
+   "ref": "forskrift/2026-12-15-2857",
+   "tekst": "forskrift/2026-12-15-2857"
   }
  ],
  "gjelder_for": "Norge",
@@ -31,12 +31,16 @@
   {
    "ref": "lov/1998-07-17-56/§10-1",
    "tekst": "lov/1998-07-17-56/§10-1"
+  },
+  {
+   "ref": "forskrift/2022-03-29-484/§6",
+   "tekst": "forskrift/2022-03-29-484/§6"
   }
  ],
  "kunngjort": "2016-01-05 15:45",
  "siste_rettelse": "2022-09-13 (tilbakeført til versjon før endring 17 aug 2022 nr. 1453)",
  "tittel": "Forskrift om årsregnskap for livsforsikringsforetak",
- "annet": "Hjemmel: Fastsatt av Finansdepartementet 18. desember 2015 med hjemmel i lov 17. juli 1998 nr. 56 om årsregnskap m.v. (regnskapsloven) § 1-5 trettende ledd, § 8-1 tredje ledd og § 10-1 første ledd.\nEndret ved forskrifter 16 des 2016 nr. 1656, 20 des 2018 nr. 2208, 22 des 2021 nr. 3894 (i kraft 1 jan 2022), 2 mars 2022 nr. 334, 7 april 2022 nr. 556, 20 des 2018 nr. 2208 (i kraft 1 jan 2023, endringen endret ved forskrifter 12 feb 2021 nr. 1225 og 19 okt 2022 nr. 1766), 17 aug 2022 nr. 1453 (i kraft 1 jan 2023), 4 juli 2023 nr. 1243, 20 des 2023 nr. 2228 (i kraft 1 jan 2024), 1 nov 2024 nr. 2610.\nRettet 01.01.2017 (begrep i § 1-1, § 2-4 og § 4-7), 05.01.2017 (begrep i § 4-4), 01.01.2022 (tegnsetting i lister tilpasset universell utforming), 13.09.2022 (tilbakeført til versjon før endring 17 aug 2022 nr. 1453).",
+ "annet": "Hjemmel: Fastsatt av Finansdepartementet 18. desember 2015 med hjemmel i lov 17. juli 1998 nr. 56 om årsregnskap m.v. (regnskapsloven) § 1-5 trettende ledd, § 8-1 tredje ledd og § 10-1 første ledd, jf. delegeringsvedtak 29. mars 2022 nr. 484 § 6 første ledd nr. 2.\nEndret ved forskrifter 16 des 2016 nr. 1656, 20 des 2018 nr. 2208, 22 des 2021 nr. 3894 (i kraft 1 jan 2022), 2 mars 2022 nr. 334, 7 april 2022 nr. 556, 20 des 2018 nr. 2208 (i kraft 1 jan 2023, endringen endret ved forskrifter 12 feb 2021 nr. 1225 og 19 okt 2022 nr. 1766), 17 aug 2022 nr. 1453 (i kraft 1 jan 2023), 4 juli 2023 nr. 1243, 20 des 2023 nr. 2228 (i kraft 1 jan 2024), 1 nov 2024 nr. 2610, 15 des 2026 nr. 2857 (bl.a. hjemmel).\nRettet 01.01.2017 (begrep i § 1-1, § 2-4 og § 4-7), 05.01.2017 (begrep i § 4-4), 01.01.2022 (tegnsetting i lister tilpasset universell utforming), 13.09.2022 (tilbakeført til versjon før endring 17 aug 2022 nr. 1453).",
  "refid": "forskrift/2015-12-18-1824",
  "eli": "/eli/forskrift/2015/12/18/1824",
  "url": "https://lovdata.no/dokument/SF/forskrift/2015-12-18-1824",
@@ -530,12 +534,12 @@
        "nummer": "§ 4-13",
        "tittel": "Andre inntekter og kostnader – resultatpost 19",
        "ledd": [
-        "(1) Andre inntekter og kostnader omfatter inntekts- og kostnadsposter som ikke blir innregnet i resultatet i henhold til IFRS, jf. IAS 1.7.",
-        "(2) Resultatpost 19.1 omfatter andre inntekter og kostnader som etter IFRS ikke vil bli omklassifisert til resultatet, jf. IAS 1.82A litra a). Resultatpost 19.1.2 omfatter estimatendringer knyttet til ytelsesbaserte pensjonsordninger, jf. IAS 19.120 litra c).",
-        "(3) Resultatpost 19.2 omfatter andre inntekter og kostnader som etter IFRS senere vil bli omklassifisert til resultatet når særlige vilkår er oppfylt, jf. IAS 1.82A litra b). Resultatpost 19.2.1 omfatter verdiendringer på renteinstrumenter som regnskapsføres etter IFRS 9.4.1.2A."
+        "(1) Andre inntekter og kostnader omfatter inntekts- og kostnadsposter som ikke blir innregnet i resultatet i henhold til IFRS, jf. IFRS 18.86 litra b).",
+        "(2) Resultatpost 19.1 omfatter andre inntekter og kostnader som etter IFRS ikke vil bli omklassifisert til resultatet, jf. IFRS 18.88 litra b). Resultatpost 19.1.2 omfatter estimatendringer knyttet til ytelsesbaserte pensjonsordninger, jf. IAS 19.120 litra c).",
+        "(3) Resultatpost 19.2 omfatter andre inntekter og kostnader som etter IFRS senere vil bli omklassifisert til resultatet når særlige vilkår er oppfylt, jf. IFRS 18.88 litra a). Resultatpost 19.2.1 omfatter verdiendringer på renteinstrumenter som regnskapsføres etter IFRS 9.4.1.2A."
        ],
        "endringer": [
-        "Endret ved forskrifter 20 des 2018 nr. 2208 (med virkning fra regnskapsåret 2018), 20 des 2018 nr. 2208 (i kraft 1 jan 2023, endringen endret ved forskrift 12 feb 2021 nr. 1225)."
+        "Endret ved forskrifter 20 des 2018 nr. 2208 (med virkning fra regnskapsåret 2018), 20 des 2018 nr. 2208 (i kraft 1 jan 2023, endringen endret ved forskrift 12 feb 2021 nr. 1225), 15 des 2026 nr. 2857 (med virkning for regnskapsår påbegynt 1 jan 2027 eller senere)."
        ]
       }
      ]
@@ -741,12 +745,12 @@
        "nummer": "§ 5-4",
        "tittel": "Opplysninger om regnskapsprinsipper mv.",
        "ledd": [
-        "(1) Det skal gis opplysninger om viktige regnskapsprinsipper og viktige kilder til estimeringsusikkerhet i samsvar med IAS 1.117-133. Endringer i hvilke prinsipper som anvendes skal begrunnes.",
+        "(1) Det skal gis opplysninger om viktige regnskapsprinsipper og viktige kilder til estimeringsusikkerhet i samsvar med IAS 8.31A-I. Endringer i hvilke prinsipper som anvendes skal begrunnes.",
         "(2) Det skal opplyses om datterforetak anvender andre regnskapsprinsipper enn de som anvendes i morselskapets selskapsregnskap.",
         "(3) Kontinuitet ved regnskapsføring av fusjon skal opplyses og begrunnes."
        ],
        "endringer": [
-        "Endret ved forskrift 16 des 2016 nr. 1656 (med virkning fra regnskapsåret 2016)."
+        "Endret ved forskrifter 16 des 2016 nr. 1656 (med virkning fra regnskapsåret 2016), 15 des 2026 nr. 2857 (med virkning for regnskapsår påbegynt 1 jan 2027 eller senere)."
        ]
       },
       {
@@ -1246,11 +1250,11 @@
         "(1) Det skal opplyses om firma, forretningskontor, eierandel og stemmeandel for datterforetak, tilknyttet foretak og felles kontrollert virksomhet.",
         "(2) Regnskapspliktig som med hjemmel i regnskapsloven § 3-7 ikke har utarbeidet konsernregnskap, skal opplyse om firma og forretningskontor for morselskapet.",
         "(3) Det skal gis opplysninger om aksjer og andeler i foretak i samme konsern i henhold til norsk regnskapsstandard nr. 17 Virksomhetskjøp. Det skal gis opplysninger om aksjer og andeler i tilknyttede foretak og felleskontrollert virksomhet i henhold til foreløpig norsk regnskapsstandard Investering i tilknyttet foretak og felleskontrollert virksomhet.",
-        "(4) For investeringer i datterforetak som innregnes og måles i samsvar med IAS 39, skal det gis opplysninger i henhold til IFRS 13. For investeringer i datterforetak som innregnes og måles etter egenkapitalmetoden, skal det gis følgende opplysninger for hver investering og samlet:\nVerdi i balansen ved periodens begynnelse\n+/– Tilgang/avgang i perioden\n+/– Resultatandel\n+/– Internfortjenester\nUtbytte\n+/– Egenkapitaljustering ført direkte mot egenkapitalen\n+/– Innbetalt i balansen ved periodens slutt\n= Verdi i balansen ved periodens slutt\nAvskrevet merverdi i perioden\nMerverdi ved periodens slutt\nEventuelle avvikende regnskapsår og forskjellige regnskapsprinsipper",
+        "(4) For investeringer i datterforetak som innregnes og måles i samsvar med IFRS 9, skal det gis opplysninger i henhold til IFRS 13. For investeringer i datterforetak som innregnes og måles etter egenkapitalmetoden, skal det gis følgende opplysninger for hver investering og samlet:\nVerdi i balansen ved periodens begynnelse\n+/– Tilgang/avgang i perioden\n+/– Resultatandel\n+/– Internfortjenester\nUtbytte\n+/– Egenkapitaljustering ført direkte mot egenkapitalen\n+/– Innbetalt i balansen ved periodens slutt\n= Verdi i balansen ved periodens slutt\nAvskrevet merverdi i perioden\nMerverdi ved periodens slutt\nEventuelle avvikende regnskapsår og forskjellige regnskapsprinsipper",
         "(5) For andeler i tilknyttet foretak og felleskontrollert virksomhet som er kjøpt i perioden og regnskapsføres etter egenkapitalmetoden, skal det i tillegg til opplysninger som nevnt i fjerde ledd annet punktum opplyses om anskaffelseskost og balanseført egenkapital på kjøpstidspunktet."
        ],
        "endringer": [
-        "Endret ved forskrifter 16 des 2016 nr. 1656 (med virkning fra regnskapsåret 2016), 20 des 2018 nr. 2208 (i kraft 1 jan 2023, endringen endret ved forskrift 12 feb 2021 nr. 1225, tidligere § 5-39)."
+        "Endret ved forskrifter 16 des 2016 nr. 1656 (med virkning fra regnskapsåret 2016), 20 des 2018 nr. 2208 (i kraft 1 jan 2023, endringen endret ved forskrift 12 feb 2021 nr. 1225, tidligere § 5-39), 15 des 2026 nr. 2857."
        ]
       },
       {

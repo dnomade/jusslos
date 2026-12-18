@@ -1,0 +1,101 @@
+{
+ "skjema": "1.0",
+ "type": "forskrift",
+ "datokode": "FOR-2026-12-15-2880",
+ "dokumentid": "SF/forskrift/2026-12-15-2880",
+ "departement": [
+  "Kommunal- og distriktsdepartementet"
+ ],
+ "etat": [
+  "Bolig- og bygningsavdelingen"
+ ],
+ "ikraft": "2027-01-01",
+ "endrer": "forskrift/2017-06-19-840",
+ "hjemmel": [
+  {
+   "ref": "lov/2008-06-27-71/§21-10",
+   "tekst": "lov/2008-06-27-71/§21-10"
+  },
+  {
+   "ref": "lov/2008-06-27-71/§29-5",
+   "tekst": "lov/2008-06-27-71/§29-5"
+  }
+ ],
+ "kunngjort": "2026-12-16 16:25",
+ "korttittel": "Endr. i Byggteknisk forskrift (TEK17)",
+ "tittel": "Forskrift om endring i forskrift om tekniske krav til byggverk (Byggteknisk forskrift)",
+ "annet": "Hjemmel: Fastsatt av Kommunal- og distriktsdepartementet 15. desember 2026 med hjemmel i lov 27. juni 2008 nr. 71 om planlegging og byggesaksbehandling (plan- og bygningsloven) § 21-10 andre ledd og § 29-5.",
+ "refid": "forskrift/2026-12-15-2880",
+ "eli": "/eli/forskrift/2026/12/15/2880",
+ "url": "https://lovdata.no/dokument/SF/forskrift/2026-12-15-2880",
+ "innhold": [
+  {
+   "type": "seksjon",
+   "id": "kapittel-1",
+   "navn": "kapI",
+   "overskrift": "I",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "I forskrift 19. juni 2017 nr. 840 om tekniske krav til byggverk (Byggteknisk forskrift) gjøres følgende endringer:\n§ 17-1 skal lyde:"
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-foreslåttparagraf-1",
+     "nummer": null,
+     "tittel": null,
+     "ledd": [
+      "§ 17-1. Klimagassregnskap fra materialer",
+      "(1) For følgende tiltak skal det utarbeides et klimagassregnskap basert på metoden i Norsk Standard NS 3720:2026 Metode for klimagassberegninger for bygninger, som minimum skal inkludere informasjonsmodulene A1–A5, B2 og B4 for bygningsdelene angitt i tabellen Bygningsdeler 1:\na. oppføring og hovedombygging av boligblokk og yrkesbygning\nb. oppføring og hovedombygging av småhus som i byggesaken samlet omfatter minimum 1000 m2 bruttoareal (BTA)."
+     ],
+     "fremtidig": true
+    },
+    {
+     "type": "tekst",
+     "tekst": "Tabell: Bygningsdeler 1\n| Bygningsdel[*] | Navn\n| 21 | Grunn og fundamenter\n| 22 | Bæresystem\n| 23 | Yttervegg\n| 24 | Innervegg\n| 25 | Dekker\n| 26 | Yttertak\n| 28 | Trapper og balkonger\n| 61 | Prefabrikkerte rom\n(2) Ved utarbeidelse av klimagassregnskap etter første ledd, skal følgende legges til grunn:\na. Beregningsperiode på 50 år\nb. Basisscenarioet i NS 3720:2026\nc. Ved bruk av generiske, normerte og erfaringsmessige utslippsverdier i modul A1–A3 skal det gis et påslag på 25 %. Påslaget gjelder ikke for brukte byggevarer.\n(3) For tiltak som i byggesaken samlet omfatter minimum 5000 m2 bruttoareal (BTA), skal klimagassregnskapet etter første ledd i tillegg inkludere følgende bygningsdeler:\nTabell: Bygningsdeler 2\n| Bygningsdel[*] | Navn\n| 31 | Sanitær\n| 32 | Varme\n| 33 | Brannslokking\n| 35 | Varmepumpe- og kuldeinstallasjoner\n| 36 | Luftbehandling\n| 37 | Komfortkjøling\n| 47 | Lokal elkraftproduksjon\n§ 17-2 skal lyde:"
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-foreslåttparagraf-2",
+     "nummer": null,
+     "tittel": null,
+     "ledd": [
+      "§ 17-2. Grenseverdier for klimagassutslipp fra materialer",
+      "(1) For bygningskategoriene i tabellen Grenseverdier skal klimagassutslipp ikke overstige angitte grenseverdier. Dette gjelder for informasjonsmodulene A1-A4, A5.3, B2 og B4. Kravet til grenseverdier gjelder for bygningsdelene angitt i tabellen Bygningsdeler."
+     ],
+     "fremtidig": true
+    },
+    {
+     "type": "tekst",
+     "tekst": "Tabell: Grenseverdier\n| Bygningskategori | Grenseverdier\n[kg CO2-ekv./ m2 BTA]\n| Småhus (samlet areal i byggesaken 1000 m2 BTA) | 220\n| Barnehage | 370\n| Skolebygning | 370\n| Boligblokk | 354\n| Kontorbygning | 396\n| Forretningsbygning | 326\n| Sykehjem | 373\n| Hotell | 465\n| Oppvarmet kjeller | 296\n| Uoppvarmet kjeller | 241\nTabell: Bygningsdeler\n| Bygningsdel[*] | Navn\n| 22 | Bæresystem\n| 23 | Yttervegg\n| 24 | Innervegg\n| 25 | Dekker\n| 26 | Yttertak\n| 28 | Trapper og balkonger\n| 61 | Prefabrikkerte rom\n(2) For bygningsdel 25 Dekker i tabellen Bygningsdeler skal kun 100 mm av armert betong inkluderes i bygningsdel 252 (Gulv på grunn, bunnplate). Dersom armert betong utgjør mindre enn 100 mm, skal den reelle tykkelsen på den armerte betongen legges til grunn.\n(3) For bygninger som består av flere bygningskategorier, skal det beregnes en egen grenseverdi for klimagassutslipp som omfatter hele bygningen. Grenseverdien beregnes ut fra en arealvekting av grenseverdiene som gjelder for hver av bygningskategoriene etter formelen nedenfor, der n er antall bygningskategorier:\n$$Grenseverdi = \\frac{\\sum_{i=1}^{n} (BTA_i \\times Grenseverdi_i)}{BTA_{total}}$$"
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-2",
+   "navn": "kapII",
+   "overskrift": "II",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "Forskriften trer i kraft 1. januar 2027.\nFor søknader om rammetillatelse og søknader om tillatelse i ett trinn, som kommer inn til kommunen før 1. juli 2027, kan tiltakshaver velge å benytte bestemmelsene slik de lød før forskriftsendringen."
+    }
+   ]
+  }
+ ],
+ "fotnoter": [
+  {
+   "nr": "*",
+   "tekst": "Tallene refererer til Norsk Standard NS 3451:2022 Bygningsdelstabell og systemkodetabell for bygninger og tilhørende uteområder."
+  },
+  {
+   "nr": "*",
+   "tekst": "Tallene refererer til Norsk Standard NS 3451:2022 Bygningsdelstabell og systemkodetabell for bygninger og tilhørende uteområder."
+  },
+  {
+   "nr": "*",
+   "tekst": "Tallene refererer til Norsk Standard NS 3451:2022 Bygningsdelstabell og systemkodetabell for bygninger og tilhørende uteområder."
+  }
+ ]
+}

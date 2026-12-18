@@ -26,7 +26,7 @@
  ],
  "kunngjort": "2025-06-23 13:25",
  "tittel": "Forskrift om HMS-kort i virksomheter som transporterer andres varer med bil",
- "annet": "Hjemmel: Fastsatt av Direktoratet for arbeidstilsynet 20. juni 2025 med hjemmel i lov 17. juni 2005 nr. 62 om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven) § 1-4 første ledd og § 4-1 syvende ledd, jf. delegeringsvedtak 29. juni 2021 nr. 2280.",
+ "annet": "Hjemmel: Fastsatt av Direktoratet for arbeidstilsynet 20. juni 2025 med hjemmel i lov 17. juni 2005 nr. 62 om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven) § 1-4 første ledd og § 4-1 syvende ledd, jf. delegeringsvedtak 29. juni 2021 nr. 2280.\nEndres ved forskrift 15 des 2026 nr. 2865 (i kraft 1 jan 2027).",
  "refid": "forskrift/2025-06-20-1152",
  "eli": "/eli/forskrift/2025/06/20/1152",
  "url": "https://lovdata.no/dokument/SF/forskrift/2025-06-20-1152",
@@ -180,12 +180,19 @@
    "overskrift": "Kapittel 3. Avsluttende bestemmelser",
    "innhold": [
     {
+     "type": "endring",
+     "tekst": "Endres ved forskrift 15 des 2026 nr. 2865 (i kraft 1 jan 2027)."
+    },
+    {
      "type": "paragraf",
      "id": "kapittel-3-paragraf-1",
      "nummer": "§ 3-1",
      "tittel": "Straff",
      "ledd": [
       "Forsettlig eller uaktsom overtredelse av denne forskriften eller vedtak gitt i medhold av denne, eller medvirkning til dette, er straffbart i henhold til arbeidsmiljøloven kapittel 19."
+     ],
+     "endringer": [
+      "Endres ved forskrift 15 des 2026 nr. 2865 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -195,6 +202,9 @@
      "tittel": "Ikrafttredelse",
      "ledd": [
       "Forskriften trer i kraft 1. januar 2026."
+     ],
+     "endringer": [
+      "Endres ved forskrift 15 des 2026 nr. 2865 (i kraft 1 jan 2027)."
      ]
     }
    ]
