@@ -1,0 +1,90 @@
+{
+ "skjema": "1.0",
+ "type": "stortingsvedtak",
+ "datokode": "FOR-2026-12-14-2936",
+ "dokumentid": "STV/forskrift/2026-12-14-2936",
+ "departement": [
+  "Stortinget"
+ ],
+ "ikraft": "Budsjettåret 2027",
+ "hjemmel": [
+  {
+   "ref": "lov/1814-05-17/§75",
+   "tekst": "lov/1814-05-17/§75"
+  },
+  {
+   "ref": "lov/2026-06-19-41",
+   "tekst": "lov/2026-06-19-41"
+  }
+ ],
+ "kunngjort": "2026-12-18 09:30",
+ "tittel": "Stortingsvedtak om CO2-avgift på mineralske produkter for 2027",
+ "annet": "Hjemmel: Vedtatt av Stortinget 14. desember 2026 med hjemmel i Kongeriket Norges Grunnlov 17. mai 1814 § 75 bokstav a, jf. lov 19. juni 2026 nr. 41 om særavgifter (særavgiftsloven).",
+ "refid": "forskrift/2026-12-14-2936",
+ "eli": "/eli/forskrift/2026/12/14/2936",
+ "url": "https://lovdata.no/dokument/STV/forskrift/2026-12-14-2936",
+ "innhold": [
+  {
+   "type": "paragraf",
+   "id": "paragraf-1",
+   "nummer": "§ 1",
+   "tittel": "Avgiftsplikt",
+   "ledd": [
+    "Fra 1. januar 2027 skal det betales CO2-avgift for mineralske produkter etter satsene i dette vedtaket og reglene i særavgiftsloven."
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-2",
+   "nummer": "§ 2",
+   "tittel": "Avgiftssats for mineralolje",
+   "ledd": [
+    "Det skal betales avgift for mineralolje med kr 5,13 per liter.",
+    "For mineralolje til innenriks ikke-kvotepliktig luftfart, skal det betales avgift med kr 4,85 per liter.",
+    "For mineralolje til kvotepliktig sjøfart som er omfattet av innsatsfordelingsforordningen, skal det betales avgift med kr 2,59 per liter."
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-3",
+   "nummer": "§ 3",
+   "tittel": "Avgiftssats for bensin",
+   "ledd": [
+    "Det skal betales avgift for bensin med kr 4,40 per liter."
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-4",
+   "nummer": "§ 4",
+   "tittel": "Avgiftssats for naturgass",
+   "ledd": [
+    "Det skal betales avgift for naturgass med kr 3,78 per Sm3.",
+    "For naturgass til kjemisk reduksjon og til elektrolyse, metallurgiske og mineralogiske prosesser, skal det betales avgift med kr 0,57 per Sm3.",
+    "For naturgass til veksthusnæringen, skal det betales avgift med kr 1,89 per Sm3.",
+    "For naturgass til kvotepliktig sjøfart som er omfattet av innsatsfordelingsforordningen, skal det betales avgift med kr 1,93 per Sm3."
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-5",
+   "nummer": "§ 5",
+   "tittel": "Avgiftssats for LPG",
+   "ledd": [
+    "Det skal betales avgift for LPG med kr 5,70 per kg.",
+    "For LPG til kjemisk reduksjon og til elektrolyse, metallurgiske og mineralogiske prosesser, skal det betales avgift med kr 0,86 per kg.",
+    "For LPG til veksthusnæringen, skal det betales avgift med kr 2,85 per kg.",
+    "For LPG til kvotepliktig sjøfart som er omfattet av innsatsfordelingsforordningen, skal det betales avgift med kr 2,92 per kg."
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-6",
+   "nummer": "§ 6",
+   "tittel": "Refusjonssats for karbonfangst og -lagring",
+   "ledd": [
+    "For mineralske produkter som er fritatt for avgift fordi utslippet av CO2 fra produktene er fanget og lagret, refunderes avgift med kr 1 900 per tonn CO2."
+   ]
+  }
+ ]
+}

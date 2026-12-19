@@ -499,6 +499,9 @@
      "ledd": [
       "Kollektive forvaltningsorganisasjoner og brukere skal forhandle om lisensiering av rettigheter i god tro, og de skal gi hverandre opplysninger som er nødvendige for forhandlingene."
      ],
+     "endringer": [
+      "Endres ved lov 18 des 2026 nr. 91 (i kraft fra den tid Kongen bestemmer)."
+     ],
      "fotnoter": [
       {
        "nr": "1",
@@ -580,6 +583,16 @@
        "tekst": "EØS-avtalen vedlegg XVII nr. 11 (direktiv 2014/26/EU art. 17)."
       }
      ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-7-paragraf-7",
+     "nummer": "§ 31 a",
+     "tittel": "Tvisteløsning ved brukerens rapporteringsplikt",
+     "ledd": [],
+     "endringer": [
+      "Tilføyes ved lov 18 des 2026 nr. 91 (i kraft fra den tid Kongen bestemmer)."
+     ]
     }
    ]
   },
@@ -608,6 +621,16 @@
     {
      "type": "paragraf",
      "id": "kapittel-8-paragraf-2",
+     "nummer": "§ 32 a",
+     "tittel": "Opplysninger til rettighetshavere om bruk av avtalelisens",
+     "ledd": [],
+     "endringer": [
+      "Tilføyes ved lov 18 des 2026 nr. 91 (i kraft fra den tid Kongen bestemmer)."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-8-paragraf-3",
      "nummer": "§ 33",
      "tittel": "Opplysninger til andre kollektive forvaltningsorganisasjoner",
      "ledd": [
@@ -622,7 +645,7 @@
     },
     {
      "type": "paragraf",
-     "id": "kapittel-8-paragraf-3",
+     "id": "kapittel-8-paragraf-4",
      "nummer": "§ 34",
      "tittel": "Opplysningsplikt om repertoaret",
      "ledd": [
@@ -639,7 +662,7 @@
     },
     {
      "type": "paragraf",
-     "id": "kapittel-8-paragraf-4",
+     "id": "kapittel-8-paragraf-5",
      "nummer": "§ 35",
      "tittel": "Offentliggjøring av opplysninger på organisasjonens nettsted",
      "ledd": [
@@ -654,7 +677,7 @@
     },
     {
      "type": "paragraf",
-     "id": "kapittel-8-paragraf-5",
+     "id": "kapittel-8-paragraf-6",
      "nummer": "§ 36",
      "tittel": "Årlig åpenhetsrapport",
      "ledd": [

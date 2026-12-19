@@ -1,0 +1,110 @@
+{
+ "skjema": "1.0",
+ "type": "stortingsvedtak",
+ "datokode": "FOR-2026-12-14-2946",
+ "dokumentid": "STV/forskrift/2026-12-14-2946",
+ "departement": [
+  "Stortinget"
+ ],
+ "ikraft": "Budsjettåret 2027",
+ "hjemmel": [
+  {
+   "ref": "lov/1814-05-17/§75",
+   "tekst": "lov/1814-05-17/§75"
+  },
+  {
+   "ref": "lov/2026-06-19-41",
+   "tekst": "lov/2026-06-19-41"
+  }
+ ],
+ "kunngjort": "2026-12-18 09:30",
+ "tittel": "Stortingsvedtak om engangsavgift på motorvogner mv. for 2027",
+ "annet": "Hjemmel: Vedtatt av Stortinget 14. desember 2026 med hjemmel i Kongeriket Norges Grunnlov 17. mai 1814 § 75 bokstav a, jf. lov 19. juni 2026 nr. 41 om særavgifter (særavgiftsloven).",
+ "refid": "forskrift/2026-12-14-2946",
+ "eli": "/eli/forskrift/2026/12/14/2946",
+ "url": "https://lovdata.no/dokument/STV/forskrift/2026-12-14-2946",
+ "innhold": [
+  {
+   "type": "paragraf",
+   "id": "paragraf-1",
+   "nummer": "§ 1",
+   "tittel": "Avgiftsplikt",
+   "ledd": [
+    "Fra 1. januar 2027 skal det betales engangsavgift og vrakpantavgift for motorvogner etter satsene i dette vedtaket og reglene i særavgiftsloven."
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-2",
+   "nummer": "§ 2",
+   "tittel": "Avgiftssats – engangsavgift for personbiler, varebiler klasse 1 og minibusser klasse 1",
+   "ledd": [
+    "For personbiler, varebiler klasse 1 og minibusser klasse 1 skal det beregnes engangsavgift med kr 13,05 per kg for den delen av egenvekten som overstiger 500 kg."
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-3",
+   "nummer": "§ 3",
+   "tittel": "Avgiftssats – engangsavgift for personbiler, varebiler klasse 1 og minibusser klasse 1 med stempeldrevet forbrenningsmotor",
+   "ledd": [
+    "For personbiler, varebiler klasse 1 og minibusser klasse 1 med stempeldrevet forbrenningsmotor skal det beregnes engangsavgift med følgende satser:\na. egenvekt, med kr 267 per kg for den delen av vekten som overstiger 1 200 kg\nb. CO2-utslipp\n| per g/km | kr\n| 0–100 | 822\n| 101–150 | 1 643\n| 151–225 | 3 286\n| over 225 | 5 135"
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-4",
+   "nummer": "§ 4",
+   "tittel": "Avgiftssats – engangsavgift for varebiler klasse 2 og lastebiler klasse 1 med stempeldrevet forbrenningsmotor",
+   "ledd": [
+    "For motorvogner varebiler klasse 2 og lastebiler klasse 1 med stempeldrevet forbrenningsmotor skal det beregnes engangsavgift med følgende satser:\na. egenvekt, med kr 31 per kg for den delen av vekten som overstiger 1 200 kg\nb. CO2-utslipp\n| per g/km | kr\n| 0–150 | 713\n| over 150 | 1 232"
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-5",
+   "nummer": "§ 5",
+   "tittel": "Avgiftssats – engangsavgift for minibusser klasse 2 med stempeldrevet forbrenningsmotor",
+   "ledd": [
+    "For motorvogner minibusser klasse 2 med stempeldrevet forbrenningsmotor skal det beregnes engangsavgift med følgende satser:\na. egenvekt, med kr 61 per kg for den delen av vekten som overstiger 1 200 kg\nb. CO2-utslipp\n| per g/km | kr\n| 0–100 | 189\n| 101–150 | 378\n| 151–225 | 756\n| over 225 | 1 181"
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-6",
+   "nummer": "§ 6",
+   "tittel": "Avgiftssats – engangsavgift for campingbiler med stempeldrevet forbrenningsmotor",
+   "ledd": [
+    "For campingbiler med stempeldrevet forbrenningsmotor skal det beregnes engangsavgift med følgende satser:\na. egenvekt\n| per kg | kr\n| 0–500 | 0\n| 501–1 200 | 6,89\n| 1 201–1 400 | 17,17\n| 1 401–1 500 | 53,67\n| over 1 500 | 62,42\nb. slagvolum\n| per cm3 | bensindrevne | ikke bensindrevne\n| | kr | kr\n| 0–700 | 4,44 | 3,40\n| 701–1 250 | 17,86 | 14,57\n| 1 251–1 650 | 41,29 | 33,72\n| over 1 650 | 42,38 | 34,67"
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-7",
+   "nummer": "§ 7",
+   "tittel": "Avgiftssats – engangsavgift for motorsykler med stempeldrevet forbrenningsmotor",
+   "ledd": [
+    "For motorsykler med stempeldrevet forbrenningsmotor med plikt til å dokumentere CO2-utslipp skal det beregnes engangsavgift med følgende satser:\na. CO2-utslipp\n| per g/km | kr\n| 0–75 | 0\n| 76–135 | 830,18\n| over 135 | 1 122,52\nb. slagvolum\n| per cm3 | kr\n| 0–500 | 0\n| 501–900 | 37,31\n| over 900 | 87,19",
+    "For motorsykler med stempeldrevet forbrenningsmotor uten plikt til å dokumentere drivstofforbruk og CO2-utslipp skal det beregnes engangsavgift med kr 10 071,35 per enhet (stykkavgift) og\na. motoreffekt\n| per kW | kr\n| 0–11 | 0\n| over 11 | 318,91\nb. slagvolum\n| per cm3 | kr\n| 0–500 | 0\n| 501–900 | 40,99\n| over 900 | 89,90"
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-8",
+   "nummer": "§ 8",
+   "tittel": "Avgiftssats – engangsavgift for beltemotorsykler med stempeldrevet forbrenningsmotor",
+   "ledd": [
+    "For beltemotorsykler med stempeldrevet forbrenningsmotor skal det beregnes engangsavgift med følgende satser:\na. egenvekt\n| per kg | kr\n| 0–100 | 17,52\n| 101–200 | 35,05\n| over 200 | 70,07\nb. motoreffekt\n| per Kw | kr\n| 0–20 | 28,14\n| 21–40 | 56,31\n| over 40 | 112,59\nc. slagvolum\n| per cm3 | kr\n| 0–500 | 0\n| over 500 | 12,32"
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-9",
+   "nummer": "§ 9",
+   "tittel": "Avgiftssats – vrakpantavgift",
+   "ledd": [
+    "Det skal beregnes vrakpantavgift med følgende satser:\na. personbiler, varebiler klasse 1 og 2, minibusser klasse 1 og 2, campingbiler og beltemotorsykler: kr 2 400\nb. motorsykler og mopeder: kr 500\nc. lastebiler som ikke omfattes av engangsavgiften: kr 5 000\nd. campingvogner: kr 3 000"
+   ]
+  }
+ ]
+}
