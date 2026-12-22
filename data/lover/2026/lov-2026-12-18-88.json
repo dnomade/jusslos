@@ -6,7 +6,7 @@
  "departement": [
   "Justis- og beredskapsdepartementet"
  ],
- "ikraft": "Kongen bestemmer",
+ "ikraft": "2027-02-01",
  "endrer": "lov/2008-05-15-35",
  "rettsomrade": [
   "Utlendingsrett"
@@ -43,9 +43,15 @@
    "innhold": [
     {
      "type": "tekst",
-     "tekst": "Loven gjelder fra den tid Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelsene til forskjellig tid."
+     "tekst": "Loven gjelder fra den tid[1] Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelsene til forskjellig tid."
     }
    ]
+  }
+ ],
+ "fotnoter": [
+  {
+   "nr": "1",
+   "tekst": "Fra 1. februar 2027 iflg. res. 18 des 2026 nr. 3009."
   }
  ]
 }

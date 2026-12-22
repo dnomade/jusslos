@@ -20,6 +20,7 @@
  "kunngjort": "2020-04-17 12:10",
  "korttittel": "Lov om god handelsskikk i dagligvarekjeden",
  "tittel": "Lov om god handelsskikk i dagligvarekjeden",
+ "annet": "Lovens tittel endres ved lov 21 des 2026 nr. 108 (i kraft 1 mai 2027 iflg. res. 21 des 2026 nr. 3018).",
  "refid": "lov/2020-04-17-29",
  "eli": "/eli/lov/2020/04/17/29",
  "url": "https://lovdata.no/dokument/NL/lov/2020-04-17-29",
@@ -48,6 +49,9 @@
       "Loven gjelder for forhandlinger og avtaler om leveranser av dagligvarer\na. som er ment for videresalg til forbrukere gjennom utsalgssteder som har salg av dagligvarer som en vesentlig del av sin virksomhet, eller\nb. for salg til storhusholdning gjennom en part som også leverer dagligvarer til utsalgssteder som nevnt i bokstav a.",
       "Loven gjelder ikke salg til forbrukere. Loven gjelder heller ikke forhandlinger og avtaler mellom primærprodusenter og industriaktører.",
       "Loven gjelder for forhandlinger og avtaler som foretas, har virkning eller er egnet til å ha virkning her i riket."
+     ],
+     "endringer": [
+      "Endres ved lov 21 des 2026 nr. 108 (i kraft 1 mai 2027 iflg. res. 21 des 2026 nr. 3018)."
      ]
     }
    ]
@@ -97,6 +101,26 @@
     {
      "type": "paragraf",
      "id": "kapittel-2-paragraf-5",
+     "nummer": "§ 6 a",
+     "tittel": "Rimelig forhold mellom betalinger og tjenesteleveranser",
+     "ledd": [],
+     "endringer": [
+      "Tilføyes ved lov 21 des 2026 nr. 108 (i kraft 1 mai 2027 iflg. res. 21 des 2026 nr. 3018)."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-6",
+     "nummer": "§ 6 b",
+     "tittel": "Vilkår for å gjennomføre visse betalinger",
+     "ledd": [],
+     "endringer": [
+      "Tilføyes ved lov 21 des 2026 nr. 108 (i kraft 1 mai 2027 iflg. res. 21 des 2026 nr. 3018)."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-2-paragraf-7",
      "nummer": "§ 7",
      "tittel": "Ansvar for svinn og kundereklamasjoner",
      "ledd": [
@@ -105,7 +129,7 @@
     },
     {
      "type": "paragraf",
-     "id": "kapittel-2-paragraf-6",
+     "id": "kapittel-2-paragraf-8",
      "nummer": "§ 8",
      "tittel": "Delisting og oppsigelse",
      "ledd": [
@@ -114,16 +138,19 @@
     },
     {
      "type": "paragraf",
-     "id": "kapittel-2-paragraf-7",
+     "id": "kapittel-2-paragraf-9",
      "nummer": "§ 9",
      "tittel": "Vern mot etterligninger",
      "ledd": [
       "Næringsdrivende i dagligvarebransjen må ikke anvende etterlignende kjennetegn, produkter, kataloger, reklamemidler eller andre frambringelser på slik måte og under slike omstendigheter at det må anses som en urimelig utnyttelse av en annens innsats eller resultater og fører med seg fare for forveksling."
+     ],
+     "endringer": [
+      "Endres ved lov 21 des 2026 nr. 108 (i kraft 1 mai 2027 iflg. res. 21 des 2026 nr. 3018)."
      ]
     },
     {
      "type": "paragraf",
-     "id": "kapittel-2-paragraf-8",
+     "id": "kapittel-2-paragraf-10",
      "nummer": "§ 10",
      "tittel": "Trusler",
      "ledd": [
@@ -204,7 +231,7 @@
       "Konkurransetilsynet kan også treffe vedtak som stadfester at det har skjedd en overtredelse av en eller flere av bestemmelsene i §§ 3 til 10."
      ],
      "endringer": [
-      "Endret ved lov 22 des 2025 nr. 129 (i kraft 30 april 2026 iflg. res. 17 april 2026 nr. 601)."
+      "Endret ved lov 22 des 2025 nr. 129 (i kraft 30 april 2026 iflg. res. 17 april 2026 nr. 601). Endres ved lov 21 des 2026 nr. 108 (i kraft 1 mai 2027 iflg. res. 21 des 2026 nr. 3018)."
      ]
     },
     {
@@ -231,7 +258,7 @@
       "Endelig vedtak om overtredelsesgebyr er tvangsgrunnlag for utlegg."
      ],
      "endringer": [
-      "Endret ved lover 4 mars 2022 nr. 7 (i kraft 22 juni 2022 iflg. res. 22 juni 2022 nr. 1143), 22 des 2025 nr. 129 (i kraft 30 april 2026 iflg. res. 17 april 2026 nr. 601)."
+      "Endret ved lover 4 mars 2022 nr. 7 (i kraft 22 juni 2022 iflg. res. 22 juni 2022 nr. 1143), 22 des 2025 nr. 129 (i kraft 30 april 2026 iflg. res. 17 april 2026 nr. 601). Endres ved lov 21 des 2026 nr. 108 (i kraft 1 mai 2027 iflg. res. 21 des 2026 nr. 3018)."
      ]
     },
     {
@@ -274,6 +301,9 @@
      "tittel": "Forskrifter",
      "ledd": [
       "Kongen kan gi forskrifter om\na. lovens anvendelse på Svalbard, og fastsette særlige regler av hensyn til de stedlige forholdene,\nb. avgrensning av virkeområdet og presisering av adferdsnormene i §§ 4 til 9,\nc. dagligvaremyndighetenes organisering og saksbehandling,\nd. nærmere regler om opplysningsplikt og gransking,\ne. nærmere regler om ileggelse av tvangsmulkt,\nf. utmåling av overtredelsesgebyr, og\ng. innføring av EØS-regelverk om forretningspraksis for dagligvarebransjen."
+     ],
+     "endringer": [
+      "Endres ved lov 21 des 2026 nr. 108 (i kraft 1 mai 2027 iflg. res. 21 des 2026 nr. 3018)."
      ]
     },
     {

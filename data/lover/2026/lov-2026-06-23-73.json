@@ -6,7 +6,7 @@
  "departement": [
   "Justis- og beredskapsdepartementet"
  ],
- "ikraft": "Kongen bestemmer",
+ "ikraft": "2027-01-01",
  "endrer": "lov/1981-05-22-25",
  "rettsomrade": [
   "Sivil- og straffeprosess > Straffeprosess/straffeprosessloven"
@@ -43,9 +43,15 @@
    "innhold": [
     {
      "type": "tekst",
-     "tekst": "Loven gjelder fra det tidspunktet Kongen bestemmer. Kongen kan gi nærmere overgangsregler."
+     "tekst": "Loven gjelder fra det tidspunktet[1] Kongen bestemmer. Kongen kan gi nærmere overgangsregler."
     }
    ]
+  }
+ ],
+ "fotnoter": [
+  {
+   "nr": "1",
+   "tekst": "Fra 1. januar 2027 iflg. res. 18 des 2026 nr. 3077."
   }
  ]
 }

@@ -6,12 +6,12 @@
  "departement": [
   "Finansdepartementet"
  ],
- "ikraft": "2024-01-12 med virkning fra og med inntektsåret 2024",
- "siste_endring_ikraft": "2025-12-22",
+ "ikraft": "2024-01-12 med virkning fra inntektsåret 2024",
+ "siste_endring_ikraft": "2026-12-21",
  "sist_endret_ved": [
   {
-   "ref": "lov/2025-12-22-123",
-   "tekst": "lov/2025-12-22-123"
+   "ref": "lov/2026-12-21-102",
+   "tekst": "lov/2026-12-21-102"
   }
  ],
  "rettsomrade": [
@@ -54,11 +54,12 @@
         "(5) Suppleringsskatten beregnes etter reglene i kapittel 5.",
         "(6) Særregler om beregning av suppleringsskatt ved omorganiseringer og i holdingstrukturer mv. er gitt i kapittel 6.",
         "(7) Særregler om beregning av suppleringsskatt for enheter med deltakerfastsetting, enheter med overskuddsbeskatning ved utdeling og investeringsenheter mv. er gitt i kapittel 7.",
-        "(8) Enheter som er unntatte enheter etter § 1-3, er ikke omfattet av reglene om suppleringsskatt.",
-        "(9) Suppleringsskatt svares til staten."
+        "(8) Safe Harbour-regler er gitt i kapittel 8.",
+        "(9) Enheter som er unntatte enheter etter § 1-3, er ikke omfattet av reglene om suppleringsskatt.",
+        "(10) Suppleringsskatt svares til staten."
        ],
        "endringer": [
-        "Endret ved lover 25 juni 2024 nr. 66 (med virkning fra inntektsåret 2024), 22 des 2025 nr. 123 (med virkning fra inntektsåret 2024)."
+        "Endret ved lover 25 juni 2024 nr. 66 (med virkning fra inntektsåret 2024), 22 des 2025 nr. 123 (med virkning fra inntektsåret 2024), 21 des 2026 nr. 102 (med virkning fra inntektsåret 2026)."
        ]
       },
       {
@@ -434,10 +435,10 @@
         "(5) Justeringen for utsatt skatt skal ikke inkludere:\na. utsatt skattekostnad for poster som er unntatt fra beregningen av justert resultat etter kapittel 3,\nb. utsatt skattekostnad for ikke anerkjente avsetninger og ukrevde avsetninger,\nc. effekten av en verdijustering eller en justering for effekten av en ikke-bokført utsatt skattefordel,\nd. utsatt skattekostnad som skyldes en omberegning som følge av en endring av den nasjonale skattesatsen, og\ne. utsatt skattekostnad som gjelder opparbeiding og bruk av skattefradrag. Dette gjelder ikke når bruk av skattefradrag trer i stedet for fremføring av underskudd. Skattefradrag anses for å tre i stedet for fremføring av underskudd dersom:\n1. jurisdiksjonen krever at inntekt med kilde i utlandet føres mot innenlands underskudd før kreditfradrag for utenlandsk skatt kan benyttes,\n2. konsernenheten har, fra inneværende år eller fremført fra tidligere år, et innenlands underskudd som helt eller delvis er ført til fradrag mot inntekt med kilde i utlandet, og\n3. de interne skattereglene tillater at kreditfradrag for utenlandsk skatt føres til fradrag mot en skatteplikt i et etterfølgende år for inntekt som skal være med i beregningen av konsernenhetens justerte resultat.",
         "(6) Dersom en utsatt skattefordel for et regnskapsår er ført basert på en skattesats som er lavere enn 15 prosent, kan den regnes om med en sats på 15 prosent det regnskapsåret underskuddet blir et justert underskudd, forutsatt at den skattepliktige kan vise at den utsatte skattefordelen er knyttet til et justert underskudd. Økes en utsatt skattefordel i samsvar med første punktum, skal justeringen for utsatt skatt reduseres tilsvarende.",
         "(7) En utsatt skatteforpliktelse som ikke er reversert i løpet av de fem etterfølgende regnskapsårene, skal tilbakeføres i den utstrekning den ble tatt hensyn til i justeringen for utsatt skatt for en konsernenhet. Tilbakeføringen består i at den effektive skattesatsen og suppleringsskatten for det femte foregående regnskapsåret til det inneværende regnskapsåret skal beregnes på nytt i samsvar med § 5-4 første ledd, uten den tilbakeførte skattekostnaden. Den tilbakeførte utsatte skatteforpliktelsen for inneværende regnskapsår skal tilsvare økningen i kategorien av utsatt skatteforpliktelse som var tatt med i justeringen for utsatt skatt i det femte foregående året som ikke er reversert innen utgangen av regnskapsåret.",
-        "(8) Skatteforpliktelse knyttet til poster som nevnt i a til i nedenfor, skal likevel ikke tilbakeføres:\na. fradrag for kostpris på fysiske eiendeler,\nb. utgift til lisens eller lignende ordning fra en stat for bruk av fast eiendom eller utnyttelse av naturressurser, som innebærer betydelig investering i fysiske eiendeler,\nc. kostnader til forskning og utvikling,\nd. kostnader til dekommisjonering og utbedring,\ne. regnskapsføring til virkelig verdi ved urealisert netto gevinst,\nf. netto gevinst på omregning av utenlandsk valuta,\ng. forsikringsreserver og utsatt anskaffelseskost på forsikringspoliser,\nh. gevinst fra salg av fysisk eiendom som ligger i samme jurisdiksjon som konsernenheten, og som reinvesteres i fysiske eiendeler i jurisdiksjonen, og\ni. tilleggsbeløp oppstått som følge av endringer i regnskapsprinsipp for postene nevnt under a til h."
+        "(8) Skatteforpliktelse knyttet til poster som nevnt i a til i nedenfor, skal likevel ikke tilbakeføres:\na. fradrag for kostpris på fysiske eiendeler,\nb. utgift til lisens eller lignende ordning fra en stat for bruk av fast eiendom eller utnyttelse av naturressurser, som innebærer betydelig investering i fysiske eiendeler,\nc. kostnader til forskning og utvikling,\nd. kostnader til dekommisjonering og utbedring,\ne. regnskapsføring til virkelig verdi ved urealisert netto gevinst,\nf. netto gevinst på omregning av utenlandsk valuta,\ng. forsikringsreserver og utsatt anskaffelseskost på forsikringspoliser,\nh. gevinst fra salg av fysiske eiendeler som ligger i samme jurisdiksjon som konsernenheten, og som reinvesteres i fysiske eiendeler i jurisdiksjonen, og\ni. tilleggsbeløp oppstått som følge av endringer i regnskapsprinsipp for postene nevnt under a til h."
        ],
        "endringer": [
-        "Endret ved lover 25 juni 2024 nr. 66 (med virkning fra inntektsåret 2024), 22 des 2025 nr. 123 (med virkning fra inntektsåret 2024)."
+        "Endret ved lover 25 juni 2024 nr. 66 (med virkning fra inntektsåret 2024), 22 des 2025 nr. 123 (med virkning fra inntektsåret 2024), 21 des 2026 nr. 102 (med virkning fra inntektsåret 2026)."
        ]
       },
       {
@@ -553,8 +554,11 @@
        "nummer": "§ 5-6",
        "tittel": "Minoritetseide konsernenheter",
        "ledd": [
-        "(1) For konsernenheter som er del av et minoritetseid underkonsern, skal den effektive skattesatsen og suppleringsskatten for en jurisdiksjon beregnes som om underkonsernet var et eget konsern i samsvar med reglene i kapittel 3 til 7. Slike konsernenheters justerte skatter og justerte resultat skal holdes utenfor ved beregningen av resten av konsernets effektive skattesats og samlede overskudd etter § 5-2 første og andre ledd.",
-        "(2) For en minoritetseid konsernenhet som ikke er del av et minoritetseid underkonsern og ikke er en investeringsenhet, skal den effektive skattesatsen og suppleringsskatten beregnes isolert for konsernenheten i samsvar med reglene i kapittel 3 til 7. Konsernenhetens justerte skatter og justerte resultat skal holdes utenfor ved beregningen av resten av konsernets effektive skattesats og samlede overskudd etter § 5-2 første og andre ledd."
+        "(1) For konsernenheter som er del av et minoritetseid underkonsern, skal den effektive skattesatsen og suppleringsskatten for en jurisdiksjon beregnes som om underkonsernet var et eget konsern i samsvar med reglene i kapittel 3 til 8. Slike konsernenheters justerte skatter og justerte resultat skal holdes utenfor ved beregningen av resten av konsernets effektive skattesats og samlede overskudd etter § 5-2 første og andre ledd.",
+        "(2) For en minoritetseid konsernenhet som ikke er del av et minoritetseid underkonsern og ikke er en investeringsenhet, skal den effektive skattesatsen og suppleringsskatten beregnes isolert for konsernenheten i samsvar med reglene i kapittel 3 til 8. Konsernenhetens justerte skatter og justerte resultat skal holdes utenfor ved beregningen av resten av konsernets effektive skattesats og samlede overskudd etter § 5-2 første og andre ledd."
+       ],
+       "endringer": [
+        "Endret ved lov 21 des 2026 nr. 102 (med virkning fra inntektsåret 2026)."
        ]
       },
       {
@@ -564,6 +568,9 @@
        "tittel": "Safe Harbour-regler",
        "ledd": [
         "Departementet kan gi forskrift til gjennomføring av Safe Harbour-regler som godkjennes av Inclusive Framework."
+       ],
+       "endringer": [
+        "Oppheves ved lov 21 des 2026 nr. 102 (i kraft 4 jan 2027)."
        ]
       }
      ]
@@ -616,12 +623,12 @@
        "nummer": "§ 6-3",
        "tittel": "Felleskontrollert virksomhet (joint ventures)",
        "ledd": [
-        "(1) Reglene i kapittel 3 til 7 gjelder for felleskontrollert virksomhet og dens underenheter. Det skal beregnes suppleringsskatt for slike som om de var konsernenheter i et eget, separat konsern hvor den felleskontrollerte virksomheten er konsernets øverste morselskap. Ved beregningen av suppleringsskatt for det felleskontrollerte konsernet skal regnskapsspråket som benyttes ved utarbeidelse av den felleskontrollerte virksomhetens konsernregnskap, legges til grunn.",
+        "(1) Reglene i kapittel 3 til 8 gjelder for felleskontrollert virksomhet og dens underenheter. Det skal beregnes suppleringsskatt for slike som om de var konsernenheter i et eget, separat konsern hvor den felleskontrollerte virksomheten er konsernets øverste morselskap. Ved beregningen av suppleringsskatt for det felleskontrollerte konsernet skal regnskapsspråket som benyttes ved utarbeidelse av den felleskontrollerte virksomhetens konsernregnskap, legges til grunn.",
         "(2) Et morselskap som direkte eller indirekte har eierinteresser i den felleskontrollerte virksomheten eller dens underenheter, skal anvende skatteinkluderingsregelen på sin andel av suppleringsskatten for medlemmer av det felleskontrollerte konsernet i samsvar med §§ 2-1 til 2-5.",
-        "(3) Øverste morselskaps andel av suppleringsskatten for medlemmer av felleskontrollert konsern skal reduseres med hvert morselskaps andel av suppleringsskatten fra medlemmene som er skattepliktige etter en kvalifisert regel om skatteinkludering etter andre ledd. Eventuelt restbeløp skal legges til konsernets skattefordelingsbeløp etter § 2-11 første ledd."
+        "(3) Det felleskontrollerte konsernets suppleringsskatt skal reduseres med hvert morselskaps andel av suppleringsskatten fra hvert medlem av det felleskontrollerte konsernet som er skattepliktig etter en kvalifisert regel om skatteinkludering etter andre ledd. Eventuelt restbeløp skal legges til konsernets skattefordelingsbeløp etter § 2-11 første ledd."
        ],
        "endringer": [
-        "Endret ved lover 20 des 2024 nr. 92 (i kraft 1 jan 2025, med virkning fra inntektsåret 2025), 22 des 2025 nr. 123 (med virkning fra inntektsåret 2024)."
+        "Endret ved lover 20 des 2024 nr. 92 (i kraft 1 jan 2025, med virkning fra inntektsåret 2025), 22 des 2025 nr. 123 (med virkning fra inntektsåret 2024), 21 des 2026 nr. 102 (med virkning fra inntektsåret 2026)."
        ]
       },
       {
@@ -745,6 +752,150 @@
        ],
        "endringer": [
         "Endret ved lover 25 juni 2024 nr. 66 (med virkning fra inntektsåret 2024), 22 des 2025 nr. 123 (med virkning fra inntektsåret 2024)."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "seksjon",
+     "id": "kapittel-1-kapittel-8",
+     "navn": "kap8",
+     "overskrift": "Kapittel 8 Safe Harbour",
+     "innhold": [
+      {
+       "type": "endring",
+       "tekst": "Tilføyd ved lov 21 des 2026 nr. 102 (med virkning fra inntektsåret 2026)."
+      },
+      {
+       "type": "seksjon",
+       "id": "kapittel-1-kapittel-8-kapittel-1",
+       "navn": "kapA",
+       "overskrift": "A Generelle bestemmelser",
+       "innhold": [
+        {
+         "type": "endring",
+         "tekst": "Tilføyd ved lov 21 des 2026 nr. 102 (med virkning fra inntektsåret 2026)."
+        },
+        {
+         "type": "paragraf",
+         "id": "kapittel-1-kapittel-8-kapittel-1-paragraf-1",
+         "nummer": "§ 8-1",
+         "tittel": "Safe Harbour-regler",
+         "ledd": [
+          "Dette kapittelet gjelder Safe Harbour-regler. Safe Harbour-regler uten tidsbegrensning er fastsatt i §§ 8-10 til 8-15. En tidsbegrenset Safe Harbour-regel er fastsatt i § 8-20. Med Safe Harbour-regler menes regler som gir rapporterende konsernenhet en valgadgang til å sette suppleringsskatt til null dersom vilkårene for å bruke den aktuelle Safe Harbour-regelen er oppfylt. For § 8-14 settes suppleringsskatten til null så langt suppleringsskatten skyldes kvalifiserte skatteinsentiver for regnskapsåret."
+         ],
+         "endringer": [
+          "Tilføyd ved lov 21 des 2026 nr. 102 (med virkning fra inntektsåret 2026)."
+         ]
+        }
+       ]
+      },
+      {
+       "type": "seksjon",
+       "id": "kapittel-1-kapittel-8-kapittel-2",
+       "navn": "kapB",
+       "overskrift": "B Safe Harbour-regler uten tidsbegrensning",
+       "innhold": [
+        {
+         "type": "endring",
+         "tekst": "Tilføyd ved lov 21 des 2026 nr. 102 (med virkning fra inntektsåret 2026)."
+        },
+        {
+         "type": "paragraf",
+         "id": "kapittel-1-kapittel-8-kapittel-2-paragraf-1",
+         "nummer": "§ 8-10",
+         "tittel": "Forenklet effektiv skattesats Safe Harbour",
+         "ledd": [
+          "Departementet kan gi nærmere regler om at suppleringsskatt kan settes til null ved bruk av forenklet effektiv skattesats Safe Harbour."
+         ],
+         "endringer": [
+          "Tilføyd ved lov 21 des 2026 nr. 102 (med virkning fra inntektsåret 2026)."
+         ]
+        },
+        {
+         "type": "paragraf",
+         "id": "kapittel-1-kapittel-8-kapittel-2-paragraf-2",
+         "nummer": "§ 8-11",
+         "tittel": "Kvalifisert nasjonal suppleringsskatt Safe Harbour",
+         "ledd": [
+          "Departementet kan gi nærmere regler om at suppleringsskatt kan settes til null ved bruk av kvalifisert nasjonal suppleringsskatt Safe Harbour."
+         ],
+         "endringer": [
+          "Tilføyd ved lov 21 des 2026 nr. 102 (med virkning fra inntektsåret 2026)."
+         ]
+        },
+        {
+         "type": "paragraf",
+         "id": "kapittel-1-kapittel-8-kapittel-2-paragraf-3",
+         "nummer": "§ 8-12",
+         "tittel": "Sidestilt regelverk Safe Harbour",
+         "ledd": [
+          "Departementet kan gi nærmere regler om at suppleringsskatt kan settes til null ved bruk av sidestilt regelverk Safe Harbour."
+         ],
+         "endringer": [
+          "Tilføyd ved lov 21 des 2026 nr. 102 (med virkning fra inntektsåret 2026)."
+         ]
+        },
+        {
+         "type": "paragraf",
+         "id": "kapittel-1-kapittel-8-kapittel-2-paragraf-4",
+         "nummer": "§ 8-13",
+         "tittel": "Øverste morselskap Safe Harbour",
+         "ledd": [
+          "Departementet kan gi nærmere regler om at suppleringsskatt etter en kvalifisert regel om skattefordeling kan settes til null ved bruk av øverste morselskap Safe Harbour."
+         ],
+         "endringer": [
+          "Tilføyd ved lov 21 des 2026 nr. 102 (med virkning fra inntektsåret 2026)."
+         ]
+        },
+        {
+         "type": "paragraf",
+         "id": "kapittel-1-kapittel-8-kapittel-2-paragraf-5",
+         "nummer": "§ 8-14",
+         "tittel": "Substansbasert skatteinsentiv Safe Harbour",
+         "ledd": [
+          "Departementet kan gi nærmere regler om at suppleringsskatt kan settes til null ved bruk av substansbasert skatteinsentiv Safe Harbour så langt suppleringsskatten skyldes kvalifiserte skatteinsentiver for regnskapsåret."
+         ],
+         "endringer": [
+          "Tilføyd ved lov 21 des 2026 nr. 102 (med virkning fra inntektsåret 2026)."
+         ]
+        },
+        {
+         "type": "paragraf",
+         "id": "kapittel-1-kapittel-8-kapittel-2-paragraf-6",
+         "nummer": "§ 8-15",
+         "tittel": "Forenklet beregningsmetode Safe Harbour",
+         "ledd": [
+          "Departementet kan gi nærmere regler om at suppleringsskatt kan settes til null ved bruk av forenklet beregningsmetode Safe Harbour."
+         ],
+         "endringer": [
+          "Tilføyd ved lov 21 des 2026 nr. 102 (med virkning fra inntektsåret 2026)."
+         ]
+        }
+       ]
+      },
+      {
+       "type": "seksjon",
+       "id": "kapittel-1-kapittel-8-kapittel-3",
+       "navn": "kapC",
+       "overskrift": "C Safe Harbour-regler med tidsbegrensning",
+       "innhold": [
+        {
+         "type": "endring",
+         "tekst": "Tilføyd ved lov 21 des 2026 nr. 102 (med virkning fra inntektsåret 2026)."
+        },
+        {
+         "type": "paragraf",
+         "id": "kapittel-1-kapittel-8-kapittel-3-paragraf-1",
+         "nummer": "§ 8-20",
+         "tittel": "Land-for-land-rapportering Safe Harbour",
+         "ledd": [
+          "Departementet kan gi nærmere regler om at suppleringsskatt kan settes til null ved bruk av land-for-land-rapportering Safe Harbour."
+         ],
+         "endringer": [
+          "Tilføyd ved lov 21 des 2026 nr. 102 (med virkning fra inntektsåret 2026)."
+         ]
+        }
        ]
       }
      ]

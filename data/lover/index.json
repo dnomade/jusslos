@@ -516,8 +516,8 @@
   "korttittel": "Lov om AFP for medlemmer av Statens pensjonskasse",
   "id": "lov/2010-06-25-28",
   "fil": "2010/lov-2010-06-25-28.json",
-  "sist_endret": "2026-01-01",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-21",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om avtaler om deltidsbruksrett og langtidsferieprodukter mv. (tidspartloven)",
@@ -556,8 +556,8 @@
   "korttittel": "Barnehageloven – bhl",
   "id": "lov/2005-06-17-64",
   "fil": "2005/lov-2005-06-17-64.json",
-  "sist_endret": "2026-08-01",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-21",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om barneombud [barneombudsloven]",
@@ -581,7 +581,7 @@
   "id": "lov/2021-06-18-97",
   "fil": "2021/lov-2021-06-18-97.json",
   "sist_endret": "2026-07-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om behandling av forbrukerklager i Forbrukertilsynet og Forbrukerklageutvalget (forbrukerklageloven)",
@@ -708,8 +708,8 @@
   "korttittel": "Skattebetalingsloven – sktbl",
   "id": "lov/2005-06-17-67",
   "fil": "2005/lov-2005-06-17-67.json",
-  "sist_endret": "2026-07-01",
-  "endret_i_repo": "2026-12-19"
+  "sist_endret": "2026-12-21",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om betalingssystemer m.v.",
@@ -1032,6 +1032,14 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Lov om endringar i folketrygdloven og enkelte andre lover (oppfølging av tiltak i forslaget til statsbudsjett for 2027 m.m.)",
+  "korttittel": "Endringslov til folketrygdloven og enkelte andre lover",
+  "id": "lov/2026-12-21-93",
+  "fil": "2026/lov-2026-12-21-93.json",
+  "sist_endret": "2026-12-21, 2027-01-01, 2027-04-01",
+  "endret_i_repo": "2026-12-22"
+ },
+ {
   "tittel": "Lov om endringar i lov 4. desember 1992 nr. 127 om kringkasting",
   "korttittel": "Endringslov til kringkastingsloven",
   "id": "lov/2005-06-17-98",
@@ -1046,6 +1054,14 @@
   "fil": "2023/lov-2023-06-02-22.json",
   "sist_endret": "2023-07-01, 2024-01-01, Kongen bestemmer",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Lov om endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA))",
+  "korttittel": "Endringslov til lov om medisinsk utstyr",
+  "id": "lov/2026-12-21-106",
+  "fil": "2026/lov-2026-12-21-106.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om endringar i lov om Overenskomst om internasjonal jernbanetrafikk (COTIF-lova)",
@@ -1148,8 +1164,8 @@
   "korttittel": "Endringslov til barnevernsloven",
   "id": "lov/2026-06-19-35",
   "fil": "2026/lov-2026-06-19-35.json",
-  "sist_endret": "2026-06-19, Kongen bestemmer",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-06-19, 2027-01-01",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om endringer i barnevernsloven mv. (kvalitetsløftet i barnevernet)",
@@ -1212,8 +1228,8 @@
   "korttittel": "Endringslov til finansforetaksloven mv.",
   "id": "lov/2026-06-19-40",
   "fil": "2026/lov-2026-06-19-40.json",
-  "sist_endret": "2026-07-01, 2027-01-01, Kongen bestemmer",
-  "endret_i_repo": "2026-12-19"
+  "sist_endret": "2026-07-01, 2027-01-01",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om endringer i finansforetaksloven mv. (innskuddsgaranti og krisehåndtering av banker)",
@@ -1440,6 +1456,22 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Lov om endringer i lov om god handelsskikk i dagligvarekjeden mv. (presiseringer i god handelsskikk-standarden mv.)",
+  "korttittel": "Endringslov til lov om god handelsskikk i dagligvarekjeden mv.",
+  "id": "lov/2026-12-21-108",
+  "fil": "2026/lov-2026-12-21-108.json",
+  "sist_endret": "2026-12-21, 2027-05-01",
+  "endret_i_repo": "2026-12-22"
+ },
+ {
+  "tittel": "Lov om endringer i lov om oppheving av lov om avgift på utslipp av CO2 i petroleumsvirksomhet på kontinentalsokkelen",
+  "korttittel": "Endringslov til lov om oppheving av lov om avgift på utslipp av CO2",
+  "id": "lov/2026-12-21-101",
+  "fil": "2026/lov-2026-12-21-101.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-22"
+ },
+ {
   "tittel": "Lov om endringer i lov om Statens pensjonsfond",
   "korttittel": "Endringslov til lov om Statens pensjonsfond",
   "id": "lov/2023-12-20-104",
@@ -1486,6 +1518,22 @@
   "fil": "2025/lov-2025-06-20-75.json",
   "sist_endret": "2027-01-01",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Lov om endringer i merverdiavgiftskompensasjonsloven",
+  "korttittel": "Endringslov til merverdiavgiftskompensasjonsloven",
+  "id": "lov/2026-12-21-96",
+  "fil": "2026/lov-2026-12-21-96.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-22"
+ },
+ {
+  "tittel": "Lov om endringer i merverdiavgiftsloven",
+  "korttittel": "Endringslov til merverdiavgiftsloven",
+  "id": "lov/2026-12-21-99",
+  "fil": "2026/lov-2026-12-21-99.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om endringer i pasient- og brukerrettighetsloven og helse- og omsorgstjenesteloven (rett til opphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester – kriterier og ventelister)",
@@ -1560,6 +1608,14 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Lov om endringer i rettsgebyrloven (nedjustering av gebyret for behandling av begjæringer om tvangssalg etter tvangsfullbyrdelsesloven)",
+  "korttittel": "Endringslov til rettsgebyrloven",
+  "id": "lov/2026-12-21-107",
+  "fil": "2026/lov-2026-12-21-107.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-22"
+ },
+ {
   "tittel": "Lov om endringer i rettshjelpsloven mv. (prioriterte sakstyper for rettshjelp mv.)",
   "korttittel": "Endringslov til rettshjelpsloven mv.",
   "id": "lov/2025-06-20-82",
@@ -1624,12 +1680,28 @@
   "endret_i_repo": "2026-12-19"
  },
  {
+  "tittel": "Lov om endringer i skattebetalingsloven",
+  "korttittel": "Endringslov til skattebetalingsloven",
+  "id": "lov/2026-12-21-98",
+  "fil": "2026/lov-2026-12-21-98.json",
+  "sist_endret": "2026-12-21, 2027-01-01",
+  "endret_i_repo": "2026-12-22"
+ },
+ {
   "tittel": "Lov om endringer i skatteforvaltningsloven",
   "korttittel": "Endringslov til skatteforvaltningsloven",
   "id": "lov/2026-12-18-85",
   "fil": "2026/lov-2026-12-18-85.json",
   "sist_endret": "2027-01-01",
   "endret_i_repo": "2026-12-19"
+ },
+ {
+  "tittel": "Lov om endringer i skatteforvaltningsloven",
+  "korttittel": "Endringslov til skatteforvaltningsloven",
+  "id": "lov/2026-12-21-100",
+  "fil": "2026/lov-2026-12-21-100.json",
+  "sist_endret": "2026-12-21, 2027-01-01",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om endringer i skatteloven",
@@ -1654,6 +1726,14 @@
   "fil": "2026/lov-2026-12-18-87.json",
   "sist_endret": "2027-01-01",
   "endret_i_repo": "2026-12-19"
+ },
+ {
+  "tittel": "Lov om endringer i skatteloven",
+  "korttittel": "Endringslov til skatteloven",
+  "id": "lov/2026-12-21-95",
+  "fil": "2026/lov-2026-12-21-95.json",
+  "sist_endret": "2026-12-21, 2026-12-21 med virkning fra inntektsåret 2027",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om endringer i spesialisthelsetjenesteloven og pasient- og brukerrettighetsloven (lovfesting av systemet for nye metoder m.m.)",
@@ -1700,8 +1780,8 @@
   "korttittel": "Endringslov til straffeprosessloven",
   "id": "lov/2026-06-23-73",
   "fil": "2026/lov-2026-06-23-73.json",
-  "sist_endret": "Kongen bestemmer",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om endringer i straffeprosessloven mv. (prosessuelle regler for selvstendig inndragning)",
@@ -1718,6 +1798,22 @@
   "fil": "2026/lov-2026-06-19-62.json",
   "sist_endret": "Kongen bestemmer",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Lov om endringer i suppleringsskatteloven",
+  "korttittel": "Endringslov til suppleringsskatteloven",
+  "id": "lov/2026-12-21-102",
+  "fil": "2026/lov-2026-12-21-102.json",
+  "sist_endret": "2026-12-21 med virkning fra inntektsåret 2026, 2027-01-04",
+  "endret_i_repo": "2026-12-22"
+ },
+ {
+  "tittel": "Lov om endringer i særavgiftsloven",
+  "korttittel": "Endringslov til særavgiftsloven",
+  "id": "lov/2026-12-21-104",
+  "fil": "2026/lov-2026-12-21-104.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om endringer i tobakksskadeloven (endringer i gebyr- og avgiftssystemet og høyere strafferammer)",
@@ -1760,6 +1856,14 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Lov om endringer i trossamfunnsloven mv. (taushetsplikt)",
+  "korttittel": "Endringslov til trossamfunnsloven mv",
+  "id": "lov/2026-12-21-94",
+  "fil": "2026/lov-2026-12-21-94.json",
+  "sist_endret": "2028-01-01",
+  "endret_i_repo": "2026-12-22"
+ },
+ {
   "tittel": "Lov om endringer i trygderettsloven mv. (ankeerklæring til Trygderetten, avgjørelse innen seks måneder mv.)",
   "korttittel": "Endringslov til trygderettsloven mv.",
   "id": "lov/2025-06-20-38",
@@ -1772,8 +1876,8 @@
   "korttittel": "Endringslov til utlendingsloven",
   "id": "lov/2026-12-18-88",
   "fil": "2026/lov-2026-12-18-88.json",
-  "sist_endret": "Kongen bestemmer",
-  "endret_i_repo": "2026-12-19"
+  "sist_endret": "2027-02-01",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om endringer i utlendingsloven (overføring av driften av utlendingsinternatet fra politiet til kriminalomsorgen, restriksjoner under oppholdet mv.)",
@@ -1877,7 +1981,7 @@
   "id": "lov/2026-02-06-3",
   "fil": "2026/lov-2026-02-06-3.json",
   "sist_endret": "2027-01-01, Kongen bestemmer",
-  "endret_i_repo": "2026-12-02"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om endringer i verdipapirhandelloven mv. (lettelser i prospekt- og verdipapirregelverket)",
@@ -2037,7 +2141,7 @@
   "id": "lov/2015-12-04-95",
   "fil": "2015/lov-2015-12-04-95.json",
   "sist_endret": "2025-07-01",
-  "endret_i_repo": "2026-12-19"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om felles regler for det indre marked for naturgass (naturgassloven)",
@@ -2085,7 +2189,7 @@
   "id": "lov/2015-04-10-17",
   "fil": "2015/lov-2015-04-10-17.json",
   "sist_endret": "2026-08-01",
-  "endret_i_repo": "2026-12-19"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om finansiell sikkerhetsstillelse",
@@ -2101,7 +2205,7 @@
   "id": "lov/2024-06-21-41",
   "fil": "2024/lov-2024-06-21-41.json",
   "sist_endret": "2026-08-01",
-  "endret_i_repo": "2026-12-19"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om fiskeretten i Tanavassdraget (Tanaloven)",
@@ -2133,7 +2237,7 @@
   "id": "lov/2026-02-06-2",
   "fil": "2026/lov-2026-02-06-2.json",
   "sist_endret": "2026-07-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om folkehelsearbeid (folkehelseloven)",
@@ -2164,8 +2268,8 @@
   "korttittel": "Folketrygdloven – ftrl",
   "id": "lov/1997-02-28-19",
   "fil": "1997/lov-1997-02-28-19.json",
-  "sist_endret": "2026-10-01",
-  "endret_i_repo": "2026-12-01"
+  "sist_endret": "2026-12-21",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om Folketrygdfondet",
@@ -2293,7 +2397,7 @@
   "id": "lov/2021-12-22-163",
   "fil": "2021/lov-2021-12-22-163.json",
   "sist_endret": "2026-01-01",
-  "endret_i_repo": "2026-11-14"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om forsikringsvirksomhet (forsikringsvirksomhetsloven)",
@@ -2301,7 +2405,7 @@
   "id": "lov/2005-06-10-44",
   "fil": "2005/lov-2005-06-10-44.json",
   "sist_endret": "2026-07-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om forskjellige forhold vedkommende Røros Kobberverks Skogvæsen",
@@ -2357,7 +2461,7 @@
   "id": "lov/2014-06-20-28",
   "fil": "2014/lov-2014-06-20-28.json",
   "sist_endret": "2026-04-01",
-  "endret_i_repo": "2026-12-19"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om forvaltning av naturens mangfold (naturmangfoldloven)",
@@ -2653,7 +2757,7 @@
   "id": "lov/2020-04-17-29",
   "fil": "2020/lov-2020-04-17-29.json",
   "sist_endret": "2026-04-30",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om godkjenning av klageorganer for forbrukersaker (godkjenningsloven)",
@@ -3037,15 +3141,15 @@
   "id": "lov/2020-06-19-95",
   "fil": "2020/lov-2020-06-19-95.json",
   "sist_endret": "2023-07-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om infrastruktur for alternativt drivstoff",
   "korttittel": "Lov om infrastruktur for alternativt drivstoff",
   "id": "lov/2026-06-19-63",
   "fil": "2026/lov-2026-06-19-63.json",
-  "sist_endret": "Kongen bestemmer",
-  "endret_i_repo": "2026-11-21"
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om infrastruktur for geografisk informasjon (geodataloven)",
@@ -3100,8 +3204,8 @@
   "korttittel": "Innkrevingsloven",
   "id": "lov/2025-04-25-12",
   "fil": "2025/lov-2025-04-25-12.json",
-  "sist_endret": "2026-07-01",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-21",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om innkreving av underholdsbidrag mv. (bidragsinnkrevingsloven)",
@@ -3293,7 +3397,7 @@
   "id": "lov/2003-12-12-108",
   "fil": "2003/lov-2003-12-12-108.json",
   "sist_endret": "2022-06-15",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om kompensasjonsordning for kjemikalieskadde oljepionerar",
@@ -3421,7 +3525,7 @@
   "id": "lov/2014-06-20-30",
   "fil": "2014/lov-2014-06-20-30.json",
   "sist_endret": "2025-07-01",
-  "endret_i_repo": "2026-12-19"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om krigspensjonering for hjemmestyrkepersonell og sivilpersoner",
@@ -3461,7 +3565,7 @@
   "id": "lov/2025-05-27-20",
   "fil": "2025/lov-2025-05-27-20.json",
   "sist_endret": "2025-07-01",
-  "endret_i_repo": "2026-12-19"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om kulturminner [kulturminneloven]",
@@ -3581,7 +3685,7 @@
   "id": "lov/2022-12-16-91",
   "fil": "2022/lov-2022-12-16-91.json",
   "sist_endret": "2026-08-01",
-  "endret_i_repo": "2026-11-14"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om lønnsnemnd i arbeidstvister (lønnsnemndloven)",
@@ -3590,6 +3694,14 @@
   "fil": "2012/lov-2012-01-27-10.json",
   "sist_endret": "2012-12-14",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo / NHO i forbindelse med tariffrevisjonen 2026 av Overenskomst 453 – Blindeforbundet, barnevern, asylmottak, kino, m.fl.",
+  "korttittel": "Lov om lønnsnemndbehandling, Fagforbundet/LO og NHO Geneo / NHO",
+  "id": "lov/2026-12-21-92",
+  "fil": "2026/lov-2026-12-21-92.json",
+  "sist_endret": "2026-12-21",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om lønnsplikt under permittering (permitteringslønnsloven)",
@@ -3645,7 +3757,7 @@
   "id": "lov/2020-05-07-37",
   "fil": "2020/lov-2020-05-07-37.json",
   "sist_endret": "2026-07-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om mekling og rettergang i sivile tvister (tvisteloven)",
@@ -3653,7 +3765,7 @@
   "id": "lov/2005-06-17-90",
   "fil": "2005/lov-2005-06-17-90.json",
   "sist_endret": "2026-07-01",
-  "endret_i_repo": "2026-12-19"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om mellomfolkeleg-privatrettslege reglar for lausøyrekjøp [kjøpslovvalgsloven]",
@@ -3685,7 +3797,7 @@
   "id": "lov/2009-06-19-58",
   "fil": "2009/lov-2009-06-19-58.json",
   "sist_endret": "2026-07-01",
-  "endret_i_repo": "2026-11-14"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om mesterbrev i håndverk og annen næring [mesterbrevloven]",
@@ -3989,7 +4101,7 @@
   "id": "lov/2024-06-21-40",
   "fil": "2024/lov-2024-06-21-40.json",
   "sist_endret": "2024-10-01",
-  "endret_i_repo": "2026-12-19"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om obduksjon og avgjeving av lik til undervisning og forsking (obduksjonslova)",
@@ -4028,8 +4140,8 @@
   "korttittel": "Anskaffelsesloven",
   "id": "lov/2016-06-17-73",
   "fil": "2016/lov-2016-06-17-73.json",
-  "sist_endret": "2026-07-01",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-21",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om offentlige organers ansvar for bruk av tolk mv. (tolkeloven)",
@@ -4229,7 +4341,7 @@
   "id": "lov/2023-12-20-96",
   "fil": "2023/lov-2023-12-20-96.json",
   "sist_endret": "Kongen bestemmer",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om oppheving av lov om erverv av næringsverksemd",
@@ -4444,8 +4556,8 @@
   "korttittel": "Lov om pensjon for oppdragstaker i barnevernet",
   "id": "lov/2010-02-12-4",
   "fil": "2010/lov-2010-02-12-4.json",
-  "sist_endret": "2025-12-22",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-21",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om pensjonsordning for Stortingets ombudsmann for forvaltningen",
@@ -4725,7 +4837,7 @@
   "id": "lov/1976-12-17-100",
   "fil": "1976/lov-1976-12-17-100.json",
   "sist_endret": "2013-03-16",
-  "endret_i_repo": "2026-11-25"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om reservasjonssystemer for flyreiser mv.",
@@ -4797,7 +4909,7 @@
   "id": "lov/1981-05-22-25",
   "fil": "1981/lov-1981-05-22-25.json",
   "sist_endret": "2026-10-01",
-  "endret_i_repo": "2026-12-19"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om rettergangsordningens ikrafttræden",
@@ -4806,6 +4918,14 @@
   "fil": "1918/lov-1918-08-14-4.json",
   "sist_endret": "2008-01-01",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Lov om rettidig tilgjengelighet og forsyning av forsvarsprodukter (forsvarsforsyningsloven)",
+  "korttittel": "Forsvarsforsyningsloven",
+  "id": "lov/2026-12-21-105",
+  "fil": "2026/lov-2026-12-21-105.json",
+  "sist_endret": "2026-12-21",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om rettsforhold og forvaltning av grunn og naturressurser i Finnmark (Finnmarksloven)",
@@ -4821,7 +4941,7 @@
   "id": "lov/1982-12-17-86",
   "fil": "1982/lov-1982-12-17-86.json",
   "sist_endret": "2026-10-01",
-  "endret_i_repo": "2026-11-14"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om rettshøve mellom grannar (grannelova)",
@@ -4837,7 +4957,7 @@
   "id": "lov/2020-11-20-128",
   "fil": "2020/lov-2020-11-20-128.json",
   "sist_endret": "2025-04-01",
-  "endret_i_repo": "2026-12-19"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om Riksrevisjonen (riksrevisjonsloven)",
@@ -4980,8 +5100,8 @@
   "korttittel": "Skatteloven – sktl",
   "id": "lov/1999-03-26-14",
   "fil": "1999/lov-1999-03-26-14.json",
-  "sist_endret": "2026-07-01",
-  "endret_i_repo": "2026-12-19"
+  "sist_endret": "2026-12-21",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om skatt på honorar til utenlandske artister mv (artistskatteloven)",
@@ -5004,8 +5124,8 @@
   "korttittel": "Skatteforvaltningsloven – sktfvl",
   "id": "lov/2016-05-27-14",
   "fil": "2016/lov-2016-05-27-14.json",
-  "sist_endret": "2026-01-01",
-  "endret_i_repo": "2026-12-19"
+  "sist_endret": "2026-12-21",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om skattlegging av personer på Jan Mayen og i Antarktis (Jan Mayen-skatteloven)",
@@ -5285,7 +5405,7 @@
   "id": "lov/2005-05-20-28",
   "fil": "2005/lov-2005-05-20-28.json",
   "sist_endret": "2026-07-01",
-  "endret_i_repo": "2026-12-19"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om straffebestemmelser for utenlandske militærpersoner som er internert her i riket under krig mellem fremmede magter",
@@ -5348,8 +5468,8 @@
   "korttittel": "Suppleringsskatteloven",
   "id": "lov/2024-01-12-1",
   "fil": "2024/lov-2024-01-12-1.json",
-  "sist_endret": "2025-12-22",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-21",
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om Svalbard [Svalbardloven]",
@@ -5381,7 +5501,7 @@
   "id": "lov/2026-06-19-41",
   "fil": "2026/lov-2026-06-19-41.json",
   "sist_endret": "2027-01-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om særlige rådgjerder under krig, krigsfare og liknende forhold [beredskapsloven]",
@@ -5509,7 +5629,7 @@
   "id": "lov/2018-06-01-23",
   "fil": "2018/lov-2018-06-01-23.json",
   "sist_endret": "2026-08-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om tinglysing [tinglysingsloven]",
@@ -5565,7 +5685,7 @@
   "id": "lov/2020-04-24-31",
   "fil": "2020/lov-2020-04-24-31.json",
   "sist_endret": "2026-01-01",
-  "endret_i_repo": "2026-11-14"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om tvangsfullbyrdelse (tvangsfullbyrdelsesloven)",
@@ -5653,7 +5773,7 @@
   "id": "lov/2008-05-15-35",
   "fil": "2008/lov-2008-05-15-35.json",
   "sist_endret": "2026-10-01",
-  "endret_i_repo": "2026-12-19"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om utlevering av lovbrytere m.v. [utleveringsloven]",
@@ -5821,7 +5941,7 @@
   "id": "lov/2011-11-25-44",
   "fil": "2011/lov-2011-11-25-44.json",
   "sist_endret": "2025-07-01",
-  "endret_i_repo": "2026-12-19"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om verdipapirhandel (verdipapirhandelloven)",
@@ -5829,7 +5949,7 @@
   "id": "lov/2007-06-29-75",
   "fil": "2007/lov-2007-06-29-75.json",
   "sist_endret": "2026-08-01",
-  "endret_i_repo": "2026-12-19"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om verdipapirsentraler og verdipapiroppgjør mv. (verdipapirsentralloven)",
@@ -5837,7 +5957,7 @@
   "id": "lov/2019-03-15-6",
   "fil": "2019/lov-2019-03-15-6.json",
   "sist_endret": "2026-07-01",
-  "endret_i_repo": "2026-11-14"
+  "endret_i_repo": "2026-12-22"
  },
  {
   "tittel": "Lov om vergemål (vergemålsloven)",

@@ -760,6 +760,16 @@
       "Andel hydrogen i naturgass og LPG er fritatt for avgift.",
       "Naturgass og LPG som er avgiftspliktig etter § 13-1, er fritatt for avgift."
      ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-12-paragraf-10",
+     "nummer": "§ 12-10",
+     "tittel": "Avgiftsfritak for fiske og fangst",
+     "ledd": [],
+     "endringer": [
+      "Tilføyes ved lov 21 des 2026 nr. 104 (i kraft 1 jan 2027)."
+     ]
     }
    ]
   },
@@ -768,7 +778,38 @@
    "id": "kapittel-13",
    "navn": "kap13",
    "overskrift": "Kapittel 13 CO2-avgift i petroleumsvirksomheten",
-   "innhold": []
+   "innhold": [
+    {
+     "type": "paragraf",
+     "id": "kapittel-13-paragraf-1",
+     "nummer": "§ 13-1",
+     "tittel": "Avgiftsplikt",
+     "ledd": [],
+     "endringer": [
+      "Tilføyes ved lov 21 des 2026 nr. 104 (i kraft 1 jan 2027)."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-13-paragraf-2",
+     "nummer": "§ 13-2",
+     "tittel": "Registrering i Særavgiftsregisteret",
+     "ledd": [],
+     "endringer": [
+      "Tilføyes ved lov 21 des 2026 nr. 104 (i kraft 1 jan 2027)."
+     ]
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-13-paragraf-3",
+     "nummer": "§ 13-3",
+     "tittel": "Avgiftspliktig",
+     "ledd": [],
+     "endringer": [
+      "Tilføyes ved lov 21 des 2026 nr. 104 (i kraft 1 jan 2027)."
+     ]
+    }
+   ]
   },
   {
    "type": "seksjon",
