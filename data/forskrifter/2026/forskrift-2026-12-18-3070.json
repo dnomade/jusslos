@@ -1,0 +1,56 @@
+{
+ "skjema": "1.0",
+ "type": "forskrift",
+ "datokode": "FOR-2026-12-18-3070",
+ "dokumentid": "SF/forskrift/2026-12-18-3070",
+ "departement": [
+  "Finansdepartementet"
+ ],
+ "etat": [
+  "Finansmarkedsavdelingen"
+ ],
+ "ikraft": "2026-12-18",
+ "hjemmel": [
+  {
+   "ref": "lov/2026-12-18-79",
+   "tekst": "lov/2026-12-18-79"
+  }
+ ],
+ "kunngjort": "2026-12-21 16:00",
+ "tittel": "Forskrift om overgangsregler til lov 18. desember 2026 nr. 79 om endringer i regnskapsloven mv. (forenkling)",
+ "annet": "Hjemmel: Fastsatt av Finansdepartementet 18. desember 2026 med hjemmel i lov 18. desember 2026 nr. 79 om endringer i regnskapsloven mv. (forenkling) del X nr. 2.",
+ "refid": "forskrift/2026-12-18-3070",
+ "eli": "/eli/forskrift/2026/12/18/3070",
+ "url": "https://lovdata.no/dokument/SF/forskrift/2026-12-18-3070",
+ "innhold": [
+  {
+   "type": "seksjon",
+   "id": "kapittel-1",
+   "navn": "kapI",
+   "overskrift": "I",
+   "innhold": [
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-paragraf-1",
+     "nummer": "§ 1",
+     "tittel": "Overgangsregler",
+     "ledd": [
+      "Endringene gjelder for regnskapsår som starter 1. januar 2026 eller senere, med unntak av loven del I § 2-4 tredje ledd, § 2-4a, § 7-1, § 7-1b og loven del VIII § 9-7a fjerde ledd, som gjelder for regnskapsår som starter 1. januar 2027 eller senere."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-2",
+   "navn": "kapII",
+   "overskrift": "II",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "Forskriften trer i kraft straks."
+    }
+   ]
+  }
+ ]
+}

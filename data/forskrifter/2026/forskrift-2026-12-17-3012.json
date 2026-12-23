@@ -1,0 +1,68 @@
+{
+ "skjema": "1.0",
+ "type": "forskrift",
+ "datokode": "FOR-2026-12-17-3012",
+ "dokumentid": "SF/forskrift/2026-12-17-3012",
+ "departement": [
+  "Samferdselsdepartementet"
+ ],
+ "etat": [
+  "Vegdirektoratet"
+ ],
+ "ikraft": "2027-01-15",
+ "endrer": "forskrift/2004-01-19-298",
+ "hjemmel": [
+  {
+   "ref": "lov/1965-06-18-4/§24",
+   "tekst": "lov/1965-06-18-4/§24"
+  },
+  {
+   "ref": "forskrift/2003-09-29-1196",
+   "tekst": "forskrift/2003-09-29-1196"
+  }
+ ],
+ "kunngjort": "2026-12-21 13:10",
+ "korttittel": "Endr. i førerkortforskriften",
+ "tittel": "Forskrift om endring i forskrift om førerkort (førerkortforskriften)",
+ "annet": "Hjemmel: Fastsatt av Vegdirektoratet 17. desember 2026 med hjemmel i lov 18. juni 1965 nr. 4 om vegtrafikk (vegtrafikkloven) § 24, jf. delegeringsvedtak 29. september 2003 nr. 1196.",
+ "refid": "forskrift/2026-12-17-3012",
+ "eli": "/eli/forskrift/2026/12/17/3012",
+ "url": "https://lovdata.no/dokument/SF/forskrift/2026-12-17-3012",
+ "innhold": [
+  {
+   "type": "seksjon",
+   "id": "kapittel-1",
+   "navn": "kapI",
+   "overskrift": "I",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "I forskrift 19. januar 2004 nr. 298 om førerkort m.m. (førerkortforskriften) gjøres følgende endring:\nVedlegg 1 § 11 skal lyde:"
+    },
+    {
+     "type": "paragraf",
+     "id": "kapittel-1-foreslåttparagraf-1",
+     "nummer": null,
+     "tittel": null,
+     "ledd": [
+      "§ 11. Vurdering ved ikke oppfylte krav til synsstyrke eller synsfelt",
+      "I særlige tilfeller, og etter uttalelse fra øyelege, kan det gis førerett i førerkortgruppe 1 selv om kravene til synsstyrke eller synsfelt ikke er oppfylt. Synsfunksjonen må ikke være ytterligere svekket på grunn av andre forhold. Kjørevurdering må være gjennomført etter anmodning fra statsforvalteren, og førerett må være anbefalt av Statens vegvesen."
+     ],
+     "fremtidig": true
+    }
+   ]
+  },
+  {
+   "type": "seksjon",
+   "id": "kapittel-2",
+   "navn": "kapII",
+   "overskrift": "II",
+   "innhold": [
+    {
+     "type": "tekst",
+     "tekst": "Endringen trer i kraft 15. januar 2027."
+    }
+   ]
+  }
+ ]
+}

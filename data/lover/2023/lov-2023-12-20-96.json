@@ -6,7 +6,7 @@
  "departement": [
   "Finansdepartementet"
  ],
- "ikraft": "Kongen bestemmer",
+ "ikraft": "2027-01-01",
  "endrer": "lov/1990-12-21-72",
  "rettsomrade": [
   "Energirett > Petroleumsvirksomhet",
@@ -41,13 +41,19 @@
    "innhold": [
     {
      "type": "tekst",
-     "tekst": "Loven trer i kraft fra den tid Kongen bestemmer."
+     "tekst": "Loven trer i kraft fra den tid[1] Kongen bestemmer."
     },
     {
      "type": "endring",
      "tekst": "Endres ved lov 21 des 2026 nr. 101 (i kraft 1 jan 2027)."
     }
    ]
+  }
+ ],
+ "fotnoter": [
+  {
+   "nr": "1",
+   "tekst": "Fra 1. januar 2027 iflg. res. 21 des 2026 nr. 3083."
   }
  ]
 }

@@ -6,7 +6,7 @@
  "departement": [
   "Finansdepartementet"
  ],
- "ikraft": "Kongen bestemmer",
+ "ikraft": "2027-01-01",
  "endrer": "lov/2005-12-21-123",
  "rettsomrade": [
   "Selskaper, fond og foreninger > Fond",
@@ -42,9 +42,15 @@
    "innhold": [
     {
      "type": "tekst",
-     "tekst": "Loven trer i kraft fra den tid Kongen bestemmer."
+     "tekst": "Loven trer i kraft fra den tid[1] Kongen bestemmer."
     }
    ]
+  }
+ ],
+ "fotnoter": [
+  {
+   "nr": "1",
+   "tekst": "Fra 1. januar 2027 iflg. res. 21 des 2026 nr. 3084."
   }
  ]
 }
