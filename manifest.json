@@ -1,34 +1,34 @@
 {
  "skjema": "1.0",
- "dataversjon": "2026-12-23.9d6e4450",
- "forrige_dataversjon": "2026-12-22.8644179b",
- "oppdatert": "2026-12-23T03:15:49+00:00",
+ "dataversjon": "2026-12-24.f25bf1cf",
+ "forrige_dataversjon": "2026-12-23.9d6e4450",
+ "oppdatert": "2026-12-24T03:16:11+00:00",
  "antall": {
   "delegering": 1436,
-  "forskrift": 3609,
+  "forskrift": 3630,
   "instruks": 186,
   "lov": 782,
   "stortingsvedtak": 116
  },
  "endringer": {
-  "nye": 24,
-  "endret": 33,
-  "fjernet": 2,
-  "fil": "endringer/2026-12-23.json"
+  "nye": 22,
+  "endret": 26,
+  "fjernet": 1,
+  "fil": "endringer/2026-12-24.json"
  },
  "kilde": {
   "utgiver": "Lovdata",
   "api": "https://api.lovdata.no/v1/publicData",
   "pakker": {
    "gjeldende-lover.tar.bz2": {
-    "sist_endret": "2026-12-23T02:31:00Z",
-    "storrelse": 5877642,
-    "sha256": "628da2840c43558b2d749b6450963cc6a9147d48184d05d7e6463802545268d1"
+    "sist_endret": "2026-12-24T02:31:00Z",
+    "storrelse": 5877107,
+    "sha256": "e5a05ff4e101f8d357fa0f2b1c1be3ec20c34a9c448d98e8a32f5ba91e448d98"
    },
    "gjeldende-sentrale-forskrifter.tar.bz2": {
-    "sist_endret": "2026-12-23T02:31:00Z",
-    "storrelse": 21921285,
-    "sha256": "58f30eaf5901b7e75ca3af569b3194eb14a5c9afab8a23b63ea14f5659ca54ec"
+    "sist_endret": "2026-12-24T02:31:00Z",
+    "storrelse": 22007716,
+    "sha256": "4af081b0cbb8c8d1efb98040226262f2c59e98f3a3ed59d321219af1392f590f"
    }
   }
  },

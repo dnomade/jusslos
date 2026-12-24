@@ -7,15 +7,15 @@
   "Arbeids- og inkluderingsdepartementet"
  ],
  "etat": [
-  "Pensjonsavd."
+  "Pensjonsavdelingen"
  ],
  "kunngjort_i": "Avd I 1997 544",
  "ikraft": "1997-05-01",
- "siste_endring_ikraft": "2020-04-07",
+ "siste_endring_ikraft": "2026-12-21",
  "sist_endret_ved": [
   {
-   "ref": "forskrift/2020-04-07-726",
-   "tekst": "forskrift/2020-04-07-726"
+   "ref": "forskrift/2026-12-21-3144",
+   "tekst": "forskrift/2026-12-21-3144"
   }
  ],
  "gjelder_for": "Norge",
@@ -27,7 +27,7 @@
  ],
  "korttittel": "Yrkessykdomsforskriften",
  "tittel": "Forskrift om yrkessykdommer, klimasykdommer og epidemiske sykdommer som skal likestilles med yrkesskade.",
- "annet": "Fastsatt av Sosial- og helsedepartementet 11. mars 1997 med hjemmel i lov 28. februar 1997 nr. 19 om folketrygd § 13-4 første ledd.\nEndret ved forskrifter 28 juli 1997 nr. 902, 7 april 2020 nr. 726.",
+ "annet": "Fastsatt av Sosial- og helsedepartementet 11. mars 1997 med hjemmel i lov 28. februar 1997 nr. 19 om folketrygd § 13-4 første ledd.\nEndret ved forskrifter 28 juli 1997 nr. 902, 7 april 2020 nr. 726, 21 des 2026 nr. 3144.",
  "refid": "forskrift/1997-03-11-220",
  "eli": "/eli/forskrift/1997/03/11/220",
  "url": "https://lovdata.no/dokument/SF/forskrift/1997-03-11-220",
@@ -38,28 +38,46 @@
    "nummer": "§ 1",
    "tittel": "Yrkessykdommer som skal likestilles med yrkesskade",
    "ledd": [
-    "A. Sykdommer som skyldes forgiftning eller annen kjemisk påvirkning.\nB. Allergiske og idiosynkratiske hud- og lungesykdommer.\nC. Sykdommer som skyldes strålingsenergi.\nD. Nedsatt hørsel som skyldes larm fra maskiner, verktøy, prosesser og annet.\nE. Lungesykdommer som skyldes påvirkning av finfordelte stoffer.\nF. Sykdommer i armer og hender, herunder vasospastisk syndrom i hendene, samt nevropatier, når sykdommen er framkalt av vibrasjoner overført fra vibrerende maskiner, pressluftverktøy, bankehammere o.l.\nG. Sykdommer som skyldes endringer i barometertrykket under visse arbeidsforhold som hos dykkere, flygere og andre. Herunder medregnes også skader på sentralnervesystemet. Videre medregnes sykdom som skyldes forholdene under opphold i trykkammer.\nH. Sykdommer som skyldes smitte\n1. under arbeid i laboratorium hvor en arbeider med vedkommende smittestoff.\n2. under arbeid på lege- eller tannlegekontor, sosialkontor, i medisinske institusjoner, sosiale institusjoner og utekontakter, barneheim, aldersheim o.l. eller ved annen yrkesutøvelse der virksomheten skjer i miljøer med særskilt sykdoms- eller smittefare. Følgende sykdommer omfattes:\na. tuberkulose,\nb. poliomyelitt med lammelser,\nc. difteri,\nd. tyfoidfeber,\ne. paratyfus A,\nf. smittsom gulsott,\ng. mononucleosis infectiosa,\nh. andre smittsomme sykdommer når den yrkesskadde har fått komplikasjon fra hjernen og/eller ryggmargen, hjertet, nyrer eller ledd,\ni. serum-hepatitt og sykdommer med liknende infeksjonsmåte, herunder AIDS og HIV-smitte,\nj. paratyfus B, andre salmonelloser og dysenteri når sykdommen etterfølges av en langvarig eller konstant smittebærertilstand.\nk. smitte med meticillinresistente gule stafylokokker (MRSA),\nl. covid-19 med alvorlige komplikasjoner.\n3. under arbeid med dyr eller planter som lider av en infeksjon framkalt av vedkommende smittestoff, eller under arbeid med dyre- eller planteprodukter som er infisert av smittestoffet.\nI. Sykdommer etter vaksinasjon som har samband med yrket."
+    "A. Sykdommer som skyldes forgiftning eller annen kjemisk påvirkning, se også § 2.\nB. Allergiske og idiosynkratiske hud- og lungesykdommer.\nC. Sykdommer som skyldes strålingsenergi.\nD. Nedsatt hørsel som skyldes larm fra maskiner, verktøy, prosesser og annet.\nE. Lungesykdommer som skyldes påvirkning av finfordelte stoffer.\nF. Sykdommer i armer og hender, herunder vasospastisk syndrom i hendene, samt nevropatier, når sykdommen er framkalt av vibrasjoner overført fra vibrerende maskiner, pressluftverktøy, bankehammere o.l.\nG. Sykdommer som skyldes endringer i barometertrykket under visse arbeidsforhold som hos dykkere, flygere og andre. Herunder medregnes også skader på sentralnervesystemet. Videre medregnes sykdom som skyldes forholdene under opphold i trykkammer.\nH. Sykdommer som skyldes smitte\n1. under arbeid i laboratorium hvor en arbeider med vedkommende smittestoff.\n2. under arbeid på lege- eller tannlegekontor, sosialkontor, i medisinske institusjoner, sosiale institusjoner og utekontakter, barneheim, aldersheim o.l. eller ved annen yrkesutøvelse der virksomheten skjer i miljøer med særskilt sykdoms- eller smittefare. Følgende sykdommer omfattes:\na. tuberkulose,\nb. poliomyelitt med lammelser,\nc. difteri,\nd. tyfoidfeber,\ne. paratyfus A,\nf. smittsom gulsott,\ng. mononucleosis infectiosa,\nh. andre smittsomme sykdommer når den yrkesskadde har fått komplikasjon fra hjernen og/eller ryggmargen, hjertet, nyrer eller ledd,\ni. serum-hepatitt og sykdommer med liknende infeksjonsmåte, herunder AIDS og HIV-smitte,\nj. paratyfus B, andre salmonelloser og dysenteri når sykdommen etterfølges av en langvarig eller konstant smittebærertilstand.\nk. smitte med meticillinresistente gule stafylokokker (MRSA),\nl. covid-19 med alvorlige komplikasjoner.\n3. under arbeid med dyr eller planter som lider av en infeksjon framkalt av vedkommende smittestoff, eller under arbeid med dyre- eller planteprodukter som er infisert av smittestoffet.\nI. Sykdommer etter vaksinasjon som har samband med yrket."
    ],
    "endringer": [
-    "Endret ved forskrifter 28 juli 1997 nr. 902, 7 april 2020 nr. 726 (med virkning fra 1 mars 2020)."
+    "Endret ved forskrifter 28 juli 1997 nr. 902, 7 april 2020 nr. 726 (med virkning fra 1 mars 2020), 21 des 2026 nr. 3144 (med virkning fra 1 jan 2027)."
    ]
   },
   {
    "type": "paragraf",
    "id": "paragraf-2",
    "nummer": "§ 2",
-   "tittel": "Klimasykdommer og epidemiske sykdommer som skal likestilles med yrkesskade",
+   "tittel": "Visse kreftsykdommer som skal likestilles med yrkesskade i henhold til Stortingets vedtak 2. juni 2025 nr. 820",
    "ledd": [
-    "A. Følger av kulde og lav temperatur under arbeid i ishavsstrøk.\nB. Følger av sterk varme og sol under arbeid i tropiske eller subtropiske strøk.\nC. Karantenesykdommer\n- cholera asiatica (kolera)\n- febris flava (gul feber)\n- pestis (pest)\n- variola (kopper).\nD. Malaria."
+    "Melanom hudkreft, mesoteliom i lungehinne, bukhinne eller annen lokasjon, non-Hodgkin lymfom, prostatakreft, testikkelkreft, tykktarmskreft og urinblærekreft i brann- og feieryrket."
+   ],
+   "endringer": [
+    "Tilføyd ved forskrift 21 des 2026 nr. 3144 (med virkning fra 1 jan 2027)."
    ]
   },
   {
    "type": "paragraf",
    "id": "paragraf-3",
    "nummer": "§ 3",
+   "tittel": "Klimasykdommer og epidemiske sykdommer som skal likestilles med yrkesskade",
+   "ledd": [
+    "A. Følger av kulde og lav temperatur under arbeid i ishavsstrøk.\nB. Følger av sterk varme og sol under arbeid i tropiske eller subtropiske strøk.\nC. Karantenesykdommer\n- cholera asiatica (kolera)\n- febris flava (gul feber)\n- pestis (pest)\n- variola (kopper).\nD. Malaria."
+   ],
+   "endringer": [
+    "Endret ved forskrift 21 des 2026 nr. 3144 (med virkning fra 1 jan 2027, tidligere § 2)."
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-4",
+   "nummer": "§ 4",
    "tittel": "Ikrafttredelse",
    "ledd": [
     "Forskriften trer i kraft den 1. mai 1997."
+   ],
+   "endringer": [
+    "Endret ved forskrift 21 des 2026 nr. 3144 (med virkning fra 1 jan 2027, tidligere § 3)."
    ]
   }
  ]

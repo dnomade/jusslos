@@ -9,11 +9,18 @@
  "etat": [
   "Avdeling for digitaliseringspolitikk"
  ],
- "ikraft": "Departementet bestemmer",
+ "ikraft": "2026-12-16",
+ "siste_endring_ikraft": "2026-12-16",
+ "sist_endret_ved": [
+  {
+   "ref": "forskrift/2026-12-16-3082",
+   "tekst": "forskrift/2026-12-16-3082"
+  }
+ ],
  "hjemmel": [],
  "kunngjort": "2025-10-08 14:30",
  "tittel": "Forskrift om innkjøpsordning for funksjonell internettilgang",
- "annet": "Hjemmel: Fastsatt av Digitaliserings- og forvaltningsdepartementet 25. september 2025 til gjennomføring av Stortingets budsjettvedtak.",
+ "annet": "Hjemmel: Fastsatt av Digitaliserings- og forvaltningsdepartementet 25. september 2025 til gjennomføring av Stortingets budsjettvedtak.\nEndret ved forskrift 16 des 2026 nr. 3082 (ikrafttredelse).",
  "refid": "forskrift/2025-09-25-1997",
  "eli": "/eli/forskrift/2025/09/25/1997",
  "url": "https://lovdata.no/dokument/SF/forskrift/2025-09-25-1997",
@@ -247,7 +254,13 @@
      "nummer": "§ 19",
      "tittel": "Ikrafttredelse",
      "ledd": [
-      "Forskriften gjelder fra den tid departementet bestemmer."
+      "Forskriften gjelder fra den tid departementet bestemmer.[1]"
+     ],
+     "fotnoter": [
+      {
+       "nr": "1",
+       "tekst": "Fra 16. desember 2026 jf. vedtak 16 des 2026 nr. 3082."
+      }
      ]
     }
    ]
