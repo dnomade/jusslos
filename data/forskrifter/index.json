@@ -649,11 +649,11 @@
  },
  {
   "tittel": "Forskrift for skattemessig behandling av deltakere i samordning og omfordeling av andeler i petroleumsforekomst.",
-  "korttittel": "Forskr. for andeler i petroleumsforekomst",
+  "korttittel": null,
   "id": "forskrift/1988-12-02-998",
   "fil": "1988/forskrift-1988-12-02-998.json",
   "sist_endret": "2017-01-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-27"
  },
  {
   "tittel": "Forskrift for statlige, kommunale og fylkeskommunale etater og institusjoner om registrering av lønn og andre ytelser.",
@@ -2925,7 +2925,7 @@
   "id": "forskrift/1976-12-17-7",
   "fil": "1976/forskrift-1976-12-17-7.json",
   "sist_endret": "2017-01-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-27"
  },
  {
   "tittel": "Forskrift om bruk av omregningsfaktorer for omregning fra produktvekt og antall til rund vekt (forskrift om omregningsfaktorer)",
@@ -5440,6 +5440,14 @@
   "endret_i_repo": "2026-11-13"
  },
  {
+  "tittel": "Forskrift om endring i forskrift til utfylling og gjennomføring mv. av skatteloven av 26. mars 1999 nr. 14",
+  "korttittel": "Endr. i FSFIN Forskrift til skatteloven",
+  "id": "forskrift/2026-12-18-3089",
+  "fil": "2026/forskrift-2026-12-18-3089.json",
+  "sist_endret": "2027-01-01",
+  "endret_i_repo": "2026-12-27"
+ },
+ {
   "tittel": "Forskrift om endring i forskrifter på finansmarkedsområdet",
   "korttittel": null,
   "id": "forskrift/2026-12-10-2853",
@@ -7038,6 +7046,14 @@
   "fil": "2025/forskrift-2025-12-19-2806.json",
   "sist_endret": "2026-12-08",
   "endret_i_repo": "2026-12-11"
+ },
+ {
+  "tittel": "Forskrift om forbud mot fiske i gyteområder for torsk i Norges økonomiske sone sør for 62° i 2027",
+  "korttittel": null,
+  "id": "forskrift/2026-12-21-3170",
+  "fil": "2026/forskrift-2026-12-21-3170.json",
+  "sist_endret": "2027-01-01 – 2027-12-31",
+  "endret_i_repo": "2026-12-27"
  },
  {
   "tittel": "Forskrift om forbud mot fiske i oppvekstområder for torsk i Norges økonomiske sone sør for 62° N i 2026",
@@ -10418,10 +10434,10 @@
  {
   "tittel": "Forskrift om ikke-kommersiell forflytning av kjæledyr (kjæledyrforskriften)",
   "korttittel": "Kjæledyrforskriften",
-  "id": "forskrift/2016-05-19-542",
-  "fil": "2016/forskrift-2016-05-19-542.json",
-  "sist_endret": "2024-09-16",
-  "endret_i_repo": "2026-11-13"
+  "id": "forskrift/2026-12-17-3160",
+  "fil": "2026/forskrift-2026-12-17-3160.json",
+  "sist_endret": "2026-12-17",
+  "endret_i_repo": "2026-12-27"
  },
  {
   "tittel": "Forskrift om ikke-næringsmessig transport av dyr og transport av sirkusdyr",
@@ -10733,7 +10749,7 @@
   "id": "forskrift/2025-09-25-1997",
   "fil": "2025/forskrift-2025-09-25-1997.json",
   "sist_endret": "2026-12-16",
-  "endret_i_repo": "2026-12-24"
+  "endret_i_repo": "2026-12-27"
  },
  {
   "tittel": "Forskrift om innkjøpsregler i forsyningssektorene (forsyningsforskriften)",
@@ -12612,8 +12628,8 @@
   "korttittel": "Kravforskriften",
   "id": "forskrift/2014-12-10-1572",
   "fil": "2014/forskrift-2014-12-10-1572.json",
-  "sist_endret": "2017-09-08",
-  "endret_i_repo": "2026-11-13"
+  "sist_endret": "2026-12-21",
+  "endret_i_repo": "2026-12-27"
  },
  {
   "tittel": "Forskrift om krav til sykkel",
@@ -18389,7 +18405,7 @@
   "id": "forskrift/1976-12-17-8",
   "fil": "1976/forskrift-1976-12-17-8.json",
   "sist_endret": "1999-07-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-27"
  },
  {
   "tittel": "Forskrift om regnskapsføring av pensjonsforhold i helseforetak og regionale helseforetak",
@@ -18568,6 +18584,14 @@
   "endret_i_repo": "2026-11-27"
  },
  {
+  "tittel": "Forskrift om regulering av fisket etter brosme og lange nord for 62° N i 2027",
+  "korttittel": null,
+  "id": "forskrift/2026-12-21-3168",
+  "fil": "2026/forskrift-2026-12-21-3168.json",
+  "sist_endret": "2027-01-01 – 2027-12-31",
+  "endret_i_repo": "2026-12-27"
+ },
+ {
   "tittel": "Forskrift om regulering av fisket etter bunnfisk i Færøyenes fiskerisone i 2026",
   "korttittel": null,
   "id": "forskrift/2026-01-05-4",
@@ -18630,6 +18654,14 @@
   "fil": "2025/forskrift-2025-12-19-2813.json",
   "sist_endret": "2026-02-16",
   "endret_i_repo": "2026-11-13"
+ },
+ {
+  "tittel": "Forskrift om regulering av fisket etter hyse sør for 62 grader nord i Nordsjøen og Skagerrak i 2027",
+  "korttittel": null,
+  "id": "forskrift/2026-12-21-3175",
+  "fil": "2026/forskrift-2026-12-21-3175.json",
+  "sist_endret": "2027-01-01 – 2027-12-31",
+  "endret_i_repo": "2026-12-27"
  },
  {
   "tittel": "Forskrift om regulering av fisket etter kolmule i 2026",
@@ -18822,6 +18854,14 @@
   "fil": "2025/forskrift-2025-12-19-2805.json",
   "sist_endret": "2026-11-20",
   "endret_i_repo": "2026-11-25"
+ },
+ {
+  "tittel": "Forskrift om regulering av fisket etter torsk i Nordsjøen og Skagerrak i 2027",
+  "korttittel": null,
+  "id": "forskrift/2026-12-21-3169",
+  "fil": "2026/forskrift-2026-12-21-3169.json",
+  "sist_endret": "2027-01-01 – 2027-12-31",
+  "endret_i_repo": "2026-12-27"
  },
  {
   "tittel": "Forskrift om regulering av fisket etter torsk, hyse og sei nord for 62 grader nord i 2026",
@@ -19893,7 +19933,7 @@
   "id": "forskrift/2009-07-01-956",
   "fil": "2009/forskrift-2009-07-01-956.json",
   "sist_endret": "2024-01-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-27"
  },
  {
   "tittel": "Forskrift om samvirke mellom bestemmelsen i plan- og bygningsloven 14. juni 1985 nr. 77 og bestemmelsene i plan- og bygningsloven 27. juni 2008 nr. 71",
@@ -20693,7 +20733,7 @@
   "id": "forskrift/1993-04-30-316",
   "fil": "1993/forskrift-1993-04-30-316.json",
   "sist_endret": "2022-10-17",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-27"
  },
  {
   "tittel": "Forskrift om skikkethetsvurdering, utvisning, bortvisning og utestenging av studenter ved Politihøgskolen (skikkethetsforskriften)",
@@ -22676,8 +22716,8 @@
   "korttittel": "Forskrift om tilsetningsstoffer i forvarer",
   "id": "forskrift/2005-04-12-319",
   "fil": "2005/forskrift-2005-04-12-319.json",
-  "sist_endret": "2026-12-16",
-  "endret_i_repo": "2026-12-17"
+  "sist_endret": "2026-12-18",
+  "endret_i_repo": "2026-12-27"
  },
  {
   "tittel": "Forskrift om tilsetningsstoffer til næringsmidler",
@@ -25069,7 +25109,7 @@
   "id": "forskrift/2014-04-25-576",
   "fil": "2014/forskrift-2014-04-25-576.json",
   "sist_endret": "2024-01-01",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-27"
  },
  {
   "tittel": "Forskrift om utførelse av arbeid, psykososialt arbeidsmiljø, bruk av arbeidsutstyr og tilhørende tekniske krav (forskrift om utførelse av arbeid)",
@@ -25293,7 +25333,7 @@
   "id": "forskrift/1980-09-05-4",
   "fil": "1980/forskrift-1980-09-05-4.json",
   "sist_endret": "2025-06-25",
-  "endret_i_repo": "2026-11-13"
+  "endret_i_repo": "2026-12-27"
  },
  {
   "tittel": "Forskrift om utslippskrav til kjøretøy ved offentlig anskaffelse til veitransport",
@@ -27108,8 +27148,8 @@
   "korttittel": "FSFIN Forskrift til skatteloven",
   "id": "forskrift/1999-11-19-1158",
   "fil": "1999/forskrift-1999-11-19-1158.json",
-  "sist_endret": "2026-09-10",
-  "endret_i_repo": "2026-12-10"
+  "sist_endret": "2026-12-21",
+  "endret_i_repo": "2026-12-27"
  },
  {
   "tittel": "Forskrift til utfylling og gjennomføring mv. av suppleringsskatteloven av 12. januar 2024 nr. 1",

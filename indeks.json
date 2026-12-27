@@ -1,5 +1,5 @@
 {
- "dataversjon": "2026-12-24.f25bf1cf",
+ "dataversjon": "2026-12-27.ea1ea2d9",
  "dokumenter": {
   "DEL/forskrift/1957-06-07-3391": {
    "fil": "data/delegeringer/1957/del-forskrift-1957-06-07-3391.json",
@@ -13905,6 +13905,14 @@
    "sha256": "9f0c1aae06777d59a4a0539f5effe5b3e103ee8f9d4cfd2555b9c101ae2cbbe6",
    "endret": "2026-12-23"
   },
+  "STV/forskrift/2026-12-18-3163": {
+   "fil": "data/stortingsvedtak/2026/stv-forskrift-2026-12-18-3163.json",
+   "type": "stortingsvedtak",
+   "tittel": "Stortingsvedtak om inntekter ved tildeling av tillatelser for 2027",
+   "korttittel": null,
+   "sha256": "be062d030a3a65ce764b4beaaf0d653934de2a1c29ee5962b22fbb08f529bc38",
+   "endret": "2026-12-27"
+  },
   "forskrift/1896-06-26-9805": {
    "fil": "data/forskrifter/1896/forskrift-1896-06-26-9805.json",
    "type": "forskrift",
@@ -15078,16 +15086,16 @@
    "type": "forskrift",
    "tittel": "Forskrift om bruk av normpris ved skattefastsettingen (Undersjøiske naturforekomster mv.)",
    "korttittel": "Forskrift om bruk av normpris ved skattefastsettingen",
-   "sha256": "b8541d31c9ed1ee0c41c534516b11d23f4473875bb2a5ab3b7c604a6a6856691",
-   "endret": "2026-11-13"
+   "sha256": "a7157ba9f81150bd0e67eb9dd8495102cf31069cdec9d130af53c96bc498a36f",
+   "endret": "2026-12-27"
   },
   "forskrift/1976-12-17-8": {
    "fil": "data/forskrifter/1976/forskrift-1976-12-17-8.json",
    "type": "forskrift",
    "tittel": "Forskrift om regnskap for skattepliktige som driver petroleumsutvinning og rørledningstransport.",
    "korttittel": "Forskrift om regnskap for oljeskattepliktige",
-   "sha256": "8c2b1b4cc364d8b03c4a7785f43b5c73906e32eb0ce4e13c43ad547063f61363",
-   "endret": "2026-11-13"
+   "sha256": "57de55c0b5e4c635836cc41d3aace293e593ad7d83c63c71d91b87089123206e",
+   "endret": "2026-12-27"
   },
   "forskrift/1977-02-15-2": {
    "fil": "data/forskrifter/1977/forskrift-1977-02-15-2.json",
@@ -15422,8 +15430,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om utskriving, betaling og avregning av terminskatt m.v.",
    "korttittel": "Forskrift om utskriving m.v. av terminskatt",
-   "sha256": "52713f64201fad7afc77ad0c8210822f2a6148edb1f8f4299052b4d04fc8afee",
-   "endret": "2026-11-13"
+   "sha256": "f468b64e05b5b0f81b85638d9f9247139c5d9d20e4496e77a4495a4639e188ce",
+   "endret": "2026-12-27"
   },
   "forskrift/1980-09-05-5": {
    "fil": "data/forskrifter/1980/forskrift-1980-09-05-5.json",
@@ -16509,9 +16517,9 @@
    "fil": "data/forskrifter/1988/forskrift-1988-12-02-998.json",
    "type": "forskrift",
    "tittel": "Forskrift for skattemessig behandling av deltakere i samordning og omfordeling av andeler i petroleumsforekomst.",
-   "korttittel": "Forskr. for andeler i petroleumsforekomst",
-   "sha256": "13e6581b5cb63e5cdb17c886f3747bbeeff9531146a5825c3e78b902e965ae23",
-   "endret": "2026-11-13"
+   "korttittel": null,
+   "sha256": "efa12aae8f60fae8c427ebe24226db7ce2cfccb9cb5a82c597cc593e969ecbbc",
+   "endret": "2026-12-27"
   },
   "forskrift/1988-12-16-1133": {
    "fil": "data/forskrifter/1988/forskrift-1988-12-16-1133.json",
@@ -17246,8 +17254,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om skattlegging av inntekt vunnet ved utvinning og rørledningstransport av petroleum.",
    "korttittel": "Forskrift om skatt av petroleumsvirksomhet",
-   "sha256": "69adedb050ed6344d3055171c85a76bc46902083c6bb05483e02f230982e6187",
-   "endret": "2026-11-13"
+   "sha256": "321f427c3e4e2bb781d8ed524643aa9a5b559295ca354af5f6c29814ada50f5f",
+   "endret": "2026-12-27"
   },
   "forskrift/1993-04-30-318": {
    "fil": "data/forskrifter/1993/forskrift-1993-04-30-318.json",
@@ -19158,8 +19166,8 @@
    "type": "forskrift",
    "tittel": "Forskrift til utfylling og gjennomføring mv. av skatteloven av 26. mars 1999 nr. 14",
    "korttittel": "FSFIN Forskrift til skatteloven",
-   "sha256": "0af48d3f1c7d678a80a106d1e2e58222818757d90846f7630e8b9388d58f6082",
-   "endret": "2026-12-10"
+   "sha256": "14ec16887f1b1b20fdea7baee66bd44b982cf0e605347f7ec6678a9ca4266002",
+   "endret": "2026-12-27"
   },
   "forskrift/1999-11-22-1160": {
    "fil": "data/forskrifter/1999/forskrift-1999-11-22-1160.json",
@@ -21934,8 +21942,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om tilsetningsstoffer til bruk i fôrvarer",
    "korttittel": "Forskrift om tilsetningsstoffer i forvarer",
-   "sha256": "c24d9a73375193153cf333d3a5d8b7748cddfdb26e9ca1982f41c42b9ed2b9ec",
-   "endret": "2026-12-17"
+   "sha256": "d6787c5205f4a84dc3759790bd26c154c0483182b25bc0d6655871ec561dc8e1",
+   "endret": "2026-12-27"
   },
   "forskrift/2005-04-29-418": {
    "fil": "data/forskrifter/2005/forskrift-2005-04-29-418.json",
@@ -24486,8 +24494,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om samtykke til overdragelse av tillatelse og interesseoverføring etter petroleumsskatteloven § 10",
    "korttittel": "Forskrift om interesseoverføring etter petrsktl",
-   "sha256": "3911c205847e2490be580d095c5536454469f55b0240f97138919832d543ae45",
-   "endret": "2026-11-13"
+   "sha256": "41a3ad26a96a636924bf018bc17e44085665c6b90d1581d379668832a4e154eb",
+   "endret": "2026-12-27"
   },
   "forskrift/2009-07-03-971": {
    "fil": "data/forskrifter/2009/forskrift-2009-07-03-971.json",
@@ -27486,8 +27494,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om utfylling og gjennomføring av overgangsregel i lov 21. juni 2013 nr. 66 om endringar i lov 13. juni 1975 nr. 35 om skattlegging av undersjøiske petroleumsforekomster m.v.",
    "korttittel": "Forskrift om overgangsregel til petrsktl.",
-   "sha256": "674b46f895822de16b16ef34915410ab91279e4d580faf1853cb460cc4257aef",
-   "endret": "2026-11-13"
+   "sha256": "89445c4cada892a6a672be7cda13feba86745add29c42eda07890c2579e85955",
+   "endret": "2026-12-27"
   },
   "forskrift/2014-05-06-607": {
    "fil": "data/forskrifter/2014/forskrift-2014-05-06-607.json",
@@ -27998,8 +28006,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om krav til sporvei, tunnelbane, forstadsbane m.m. (kravforskriften)",
    "korttittel": "Kravforskriften",
-   "sha256": "803d78e8703ea47afe8ba894d2704f878c21c0f914cd0a128d66f17c9d141882",
-   "endret": "2026-11-13"
+   "sha256": "fb19e33f74ca07d549703a7ca15bcf6e85a6211e05a6b61077208acbcec62e9e",
+   "endret": "2026-12-27"
   },
   "forskrift/2014-12-10-1573": {
    "fil": "data/forskrifter/2014/forskrift-2014-12-10-1573.json",
@@ -29311,14 +29319,6 @@
    "tittel": "Forskrift om EØS-krav til sikkerhet for utstyr til elektronisk kommunikasjon",
    "korttittel": null,
    "sha256": "03bff9758b825bbed436f7544bdb9d27a36f13fcdc305aa5a9a19cd3a2039a82",
-   "endret": "2026-11-13"
-  },
-  "forskrift/2016-05-19-542": {
-   "fil": "data/forskrifter/2016/forskrift-2016-05-19-542.json",
-   "type": "forskrift",
-   "tittel": "Forskrift om ikke-kommersiell forflytning av kjæledyr (kjæledyrforskriften)",
-   "korttittel": "Kjæledyrforskriften",
-   "sha256": "8b5b2ea717e1eea73f3586247ff2a8d5bbf30c3dbf6101e830b812f36f439c3e",
    "endret": "2026-11-13"
   },
   "forskrift/2016-05-24-512": {
@@ -39214,8 +39214,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om innkjøpsordning for funksjonell internettilgang",
    "korttittel": null,
-   "sha256": "017ab015e18507578e5e18248f232d5dd955dceaa60a1adee5ef4f4a315f7dcb",
-   "endret": "2026-12-24"
+   "sha256": "ede74abb3a108f244cb3dbfbd6f8febf2a1b972a21ac810fdd58abaa7a36aee1",
+   "endret": "2026-12-27"
   },
   "forskrift/2025-09-26-1961": {
    "fil": "data/forskrifter/2025/forskrift-2025-09-26-1961.json",
@@ -42697,6 +42697,14 @@
    "sha256": "e2d73eaafb66092957ab0000bdc1ed851595141e9f5d528e4ae3cd57fc125a8a",
    "endret": "2026-12-24"
   },
+  "forskrift/2026-12-17-3160": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-17-3160.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om ikke-kommersiell forflytning av kjæledyr (kjæledyrforskriften)",
+   "korttittel": "Kjæledyrforskriften",
+   "sha256": "be27d8e4deba13b3df606fd048008b8b63e6b5e1eee2da55f5908ae53acd44e2",
+   "endret": "2026-12-27"
+  },
   "forskrift/2026-12-18-2978": {
    "fil": "data/forskrifter/2026/forskrift-2026-12-18-2978.json",
    "type": "forskrift",
@@ -42816,6 +42824,14 @@
    "korttittel": null,
    "sha256": "49f0d0dd1b69649d86ba9fd7d9c0f7f337c7231096ca2ffecd34ccf66cfe6226",
    "endret": "2026-12-24"
+  },
+  "forskrift/2026-12-18-3089": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-18-3089.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift til utfylling og gjennomføring mv. av skatteloven av 26. mars 1999 nr. 14",
+   "korttittel": "Endr. i FSFIN Forskrift til skatteloven",
+   "sha256": "dce32a1345c087db6170c8a2046a2470a21bba0ca5ae5bd810455f5d22b8bbe1",
+   "endret": "2026-12-27"
   },
   "forskrift/2026-12-18-3090": {
    "fil": "data/forskrifter/2026/forskrift-2026-12-18-3090.json",
@@ -42944,6 +42960,38 @@
    "korttittel": null,
    "sha256": "a0091041c821970a6ac886122618053b54512eba2d81e0f753ae70d5546c0db6",
    "endret": "2026-12-24"
+  },
+  "forskrift/2026-12-21-3168": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-21-3168.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om regulering av fisket etter brosme og lange nord for 62° N i 2027",
+   "korttittel": null,
+   "sha256": "66c1e89b38c3fef79ea80f4b8a0135ad48b2bf0746357a2be423d700f6c51617",
+   "endret": "2026-12-27"
+  },
+  "forskrift/2026-12-21-3169": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-21-3169.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om regulering av fisket etter torsk i Nordsjøen og Skagerrak i 2027",
+   "korttittel": null,
+   "sha256": "07b5f5fe2f7377f9439be4c0595609d1e480d38f8e125fda52212a8f9bec3c97",
+   "endret": "2026-12-27"
+  },
+  "forskrift/2026-12-21-3170": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-21-3170.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om forbud mot fiske i gyteområder for torsk i Norges økonomiske sone sør for 62° i 2027",
+   "korttittel": null,
+   "sha256": "1e05d290247f07b8a0a70038edd5627015e49320a773b76ab3470285a99be9a0",
+   "endret": "2026-12-27"
+  },
+  "forskrift/2026-12-21-3175": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-21-3175.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om regulering av fisket etter hyse sør for 62 grader nord i Nordsjøen og Skagerrak i 2027",
+   "korttittel": null,
+   "sha256": "008cfe2e72499dee0c43a50a169de0f3b1c7a3bb24802a823d6809c3bdce1cc3",
+   "endret": "2026-12-27"
   },
   "lov/1687-04-15": {
    "fil": "data/lover/1687/lov-1687-04-15.json",
