@@ -1,5 +1,5 @@
 {
- "dataversjon": "2026-12-27.ea1ea2d9",
+ "dataversjon": "2026-12-28.20eeb8db",
  "dokumenter": {
   "DEL/forskrift/1957-06-07-3391": {
    "fil": "data/delegeringer/1957/del-forskrift-1957-06-07-3391.json",
@@ -37038,8 +37038,8 @@
    "type": "forskrift",
    "tittel": "Forskrift til utfylling og gjennomføring mv. av suppleringsskatteloven av 12. januar 2024 nr. 1",
    "korttittel": null,
-   "sha256": "36012572dc67dee4186ed6047b9b3d6ed106e681af3e14a3c9dc240a4fa6ebcf",
-   "endret": "2026-11-13"
+   "sha256": "5e7b04e66b2244f785e424ad623bb2fd469b893655dc61808dce655a3be593ad",
+   "endret": "2026-12-28"
   },
   "forskrift/2024-04-03-556": {
    "fil": "data/forskrifter/2024/forskrift-2024-04-03-556.json",
@@ -42992,6 +42992,70 @@
    "korttittel": null,
    "sha256": "008cfe2e72499dee0c43a50a169de0f3b1c7a3bb24802a823d6809c3bdce1cc3",
    "endret": "2026-12-27"
+  },
+  "forskrift/2026-12-21-3194": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-21-3194.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om endring i forskrift til utfylling og gjennomføring mv. av suppleringsskatteloven av 12. januar 2024 nr. 1",
+   "korttittel": null,
+   "sha256": "5b3dadd40cbb1165670fa0aa75fc0f259e14182bb8050931e82f22ef7a14247d",
+   "endret": "2026-12-28"
+  },
+  "forskrift/2026-12-21-3195": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-21-3195.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om regulering av fisket etter sild i Nordsjøen og Skagerrak i 2027",
+   "korttittel": null,
+   "sha256": "37481700dc1cbca0b9b1f7b315162393b343e2747fbeb426bffa361be547fe6b",
+   "endret": "2026-12-28"
+  },
+  "forskrift/2026-12-22-3201": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-22-3201.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om regulering av fisket etter kolmule i 2027",
+   "korttittel": null,
+   "sha256": "75c9a07c07dc8bc509d436224a40fb21edfd053f2b5a0b6967a67c2f1b655f3f",
+   "endret": "2026-12-28"
+  },
+  "forskrift/2026-12-22-3204": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-22-3204.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om regulering av fisket etter torsk i fiskevernsonen ved Svalbard i 2027",
+   "korttittel": null,
+   "sha256": "4ba29ad106845772ad6ee3e32af2c37df58cf7eae8451f61ff54ccb4cad5b5ad",
+   "endret": "2026-12-28"
+  },
+  "forskrift/2026-12-22-3205": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-22-3205.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om regulering av fisket etter hyse i fiskevernsonen ved Svalbard i 2027",
+   "korttittel": null,
+   "sha256": "a42922207cfa2e19a3dcdb83c5c2fb201d53dd5bdf427b0fb40f6b60cb95cb83",
+   "endret": "2026-12-28"
+  },
+  "forskrift/2026-12-22-3206": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-22-3206.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om forbud mot å fiske norsk vårgytende sild i fiskevernsonen ved Svalbard i 2027",
+   "korttittel": null,
+   "sha256": "b423e504d68468022e796eab5aa9f53a31dbddc9e4ea07845b6e9a27196e6872",
+   "endret": "2026-12-28"
+  },
+  "forskrift/2026-12-22-3207": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-22-3207.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om forbud mot å fiske norsk vårgytende sild i territorialfarvannet ved Svalbard i 2027",
+   "korttittel": null,
+   "sha256": "b94f7f1fa8c3695f09746d7d0a83fa8ca905ebe8abc27742789d4ac8f7342838",
+   "endret": "2026-12-28"
+  },
+  "forskrift/2026-12-22-3208": {
+   "fil": "data/forskrifter/2026/forskrift-2026-12-22-3208.json",
+   "type": "forskrift",
+   "tittel": "Forskrift om regulering av fisket etter norsk vårgytende sild i 2027",
+   "korttittel": null,
+   "sha256": "b7e87a9aca8ec8ef5ac04f5d895b5bd5ee07df0d2ce514709dddd24bc587b904",
+   "endret": "2026-12-28"
   },
   "lov/1687-04-15": {
    "fil": "data/lover/1687/lov-1687-04-15.json",
