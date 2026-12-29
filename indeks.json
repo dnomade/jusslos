@@ -1,5 +1,5 @@
 {
- "dataversjon": "2026-12-28.20eeb8db",
+ "dataversjon": "2026-12-29.c4694273",
  "dokumenter": {
   "DEL/forskrift/1957-06-07-3391": {
    "fil": "data/delegeringer/1957/del-forskrift-1957-06-07-3391.json",
@@ -20982,8 +20982,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om særskilte beskyttelsestiltak ved innførsel av præriehunder fra USA, samt ikke-domestiserte gnagere og ekorn fra subsahariske land i Afrika i forbindelse med utbrudd av apekoppevirus",
    "korttittel": "Forskrift om tiltak mot apekoppvirus",
-   "sha256": "e3e1a7da46b7b05f3a8bc038cf36fbf43b85bd10f59863ec03e1ba1eae55988c",
-   "endret": "2026-11-13"
+   "sha256": "406bdc12fa52ec07dbe3479adb495a2fdd4aa2436e04598945dee59370a3aaf6",
+   "endret": "2026-12-29"
   },
   "forskrift/2003-07-10-957": {
    "fil": "data/forskrifter/2003/forskrift-2003-07-10-957.json",
@@ -22495,14 +22495,6 @@
    "tittel": "Forskrift om sivil fallskjermhopping (BSL D 4-2).",
    "korttittel": "Forskrift om sivil fallskjermhopping",
    "sha256": "beb5c2617edea07755af6de664706c599bd4d4a84845fc23807d8bf1b392dba7",
-   "endret": "2026-11-13"
-  },
-  "forskrift/2006-01-23-66": {
-   "fil": "data/forskrifter/2006/forskrift-2006-01-23-66.json",
-   "type": "forskrift",
-   "tittel": "Forskrift om særskilte beskyttelsestiltak i forbindelse med aviær influensa ved import av burfugl i privat eie fra visse tredjeland",
-   "korttittel": "Forskrift om import av burfugl",
-   "sha256": "da50dc34140d022ecee1f63d23ff6f26b2423f7444c38dc7e53ae328bc91ab79",
    "endret": "2026-11-13"
   },
   "forskrift/2006-01-31-103": {
@@ -35070,8 +35062,8 @@
    "type": "forskrift",
    "tittel": "Forskrift om helsesertifikater – landdyr og avlsmateriale derav – forordning (EU) 2021/403 (landdyrhelsesertifikatforskriften)",
    "korttittel": "Landdyrhelsesertifikatforskriften",
-   "sha256": "40356a2b931466efb2a05c6e15fd07cd4612929c01266c006f93d346ce079c3d",
-   "endret": "2026-11-13"
+   "sha256": "0e8d6806f393c4acb5344eca2aa612fa7f19b9861c150b2c655005f681d8e593",
+   "endret": "2026-12-29"
   },
   "forskrift/2022-04-06-630": {
    "fil": "data/forskrifter/2022/forskrift-2022-04-06-630.json",
@@ -35094,16 +35086,16 @@
    "type": "forskrift",
    "tittel": "Forskrift som utfyller dyrehelseforskriften med bestemmelser om melding, rapportering, overvåkning, utryddelsesprogram og sykdomsfri status for bestemte dyresykdommer (dyrehelseovervåkningsforskriften)",
    "korttittel": "Dyrehelseovervåkningsforskriften",
-   "sha256": "87079e4c5443e850c3b54948baf46791edb956c15ec5d445c7c648d7e8209e53",
-   "endret": "2026-12-17"
+   "sha256": "61fd650c2d01edb760bc1c8361243df021e8b11836f90eb108953686ef106141",
+   "endret": "2026-12-29"
   },
   "forskrift/2022-04-06-633": {
    "fil": "data/forskrifter/2022/forskrift-2022-04-06-633.json",
    "type": "forskrift",
    "tittel": "Forskrift som utfyller dyrehelseforskriften med bestemmelser om import av visse levende dyr, avlsmateriale og animalske produkter fra tredjestater (dyreimportforskriften)",
    "korttittel": "Dyreimportforskriften",
-   "sha256": "e7f7c061c2933dd1357a641f25d9d45a0e26bf6717a28cd30de545f6c9ee57b8",
-   "endret": "2026-12-24"
+   "sha256": "5a05d2030beb3bcfc443672b44c8e7454a5df5f3aef564736fdf3841733ad014",
+   "endret": "2026-12-29"
   },
   "forskrift/2022-04-06-634": {
    "fil": "data/forskrifter/2022/forskrift-2022-04-06-634.json",
@@ -35126,16 +35118,16 @@
    "type": "forskrift",
    "tittel": "Forskrift som utfyller dyrehelseforskriften med bestemmelser om forflytning av landdyr, rugeegg og animalske produkter fra landdyr i EØS-området (landdyrforflytningsforskriften)",
    "korttittel": "Landdyrforflytningsforskriften",
-   "sha256": "09fe60f6dd72f60f1128e7d97406dedd8dd28dbdcde6bfeb311a3764158e1874",
-   "endret": "2026-11-13"
+   "sha256": "b2af3372bbc00699aaeb97465f56e6ae48603edd35759c22450d8883afc14279",
+   "endret": "2026-12-29"
   },
   "forskrift/2022-04-07-637": {
    "fil": "data/forskrifter/2022/forskrift-2022-04-07-637.json",
    "type": "forskrift",
    "tittel": "Forskrift som utfyller dyrehelseforskriften med bestemmelser om landdyranlegg og rugerier og sporbarhet av landdyr og rugeegg (landdyrsporbarhetsforskriften)",
    "korttittel": "Landdyrsporbarhetsforskriften",
-   "sha256": "347eeb281ddc71ec9c7a2ac1e07fd74fdfebb0b79a60f7dd8717b79ce0a166e5",
-   "endret": "2026-11-13"
+   "sha256": "ec15763b63289d125e2843071c768bfe1596db0e91c97e4171e84b987c97a499",
+   "endret": "2026-12-29"
   },
   "forskrift/2022-04-08-2655": {
    "fil": "data/forskrifter/2022/forskrift-2022-04-08-2655.json",
