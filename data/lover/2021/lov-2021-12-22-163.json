@@ -7,11 +7,11 @@
   "Finansdepartementet"
  ],
  "ikraft": "2022-01-01, 2022-07-01",
- "siste_endring_ikraft": "2026-01-01",
+ "siste_endring_ikraft": "2027-01-01",
  "sist_endret_ved": [
   {
-   "ref": "lov/2025-06-20-106",
-   "tekst": "lov/2025-06-20-106 fra 2026-01-01"
+   "ref": "lov/2026-06-19-48",
+   "tekst": "lov/2026-06-19-48 fra 2027-01-01"
   }
  ],
  "endrer": "lov/2005-06-10-44\nlov/2005-06-10-41\nlov/2015-04-10-17",
@@ -363,12 +363,12 @@
      "nummer": "§ 6-5",
      "tittel": "Krav til hederlig vandel",
      "ledd": [
-      "Person som nevnt i §§ 6-1 til 6-4 skal ikke være dømt for straffbart forhold eller i stilling eller ved utøvelsen av andre verv ha utvist adferd som gir grunn til å anta at vedkommende ikke vil kunne ivareta stillingen eller vervet på en forsvarlig måte. Person som nevnt i §§ 6-1 til 6-4 skal heller ikke være under konkursbehandling, konkurskarantene eller gjeldsforhandling.",
-      "Kravene i første ledd skal dokumenteres gjennom foreleggelse av ordinær politiattest etter politiregisterloven § 40 og bekreftelse fra Brønnøysundregistrene om at personen ikke er under konkursbehandling, konkurskarantene eller gjeldsforhandling.",
+      "Person som nevnt i §§ 6-1 til 6-4 skal ikke være dømt for straffbart forhold eller i stilling eller ved utøvelsen av andre verv ha utvist adferd som gir grunn til å anta at vedkommende ikke vil kunne ivareta stillingen eller vervet på en forsvarlig måte. Person som nevnt i §§ 6-1 til 6-4 skal heller ikke være under konkursbehandling, konkurskarantene, rekonstruksjonsforhandling eller gjeldsforhandling.",
+      "Kravene i første ledd skal dokumenteres gjennom foreleggelse av ordinær politiattest etter politiregisterloven § 40 og bekreftelse fra Brønnøysundregistrene om at personen ikke er under konkursbehandling, konkurskarantene, rekonstruksjonsforhandling eller gjeldsforhandling.",
       "Departementet kan gi forskrifter som gjør unntak fra, avgrenser eller utfyller bestemmelsene i paragrafen her. Departementet kan herunder gi regler om begrenset politiattest."
      ],
      "endringer": [
-      "Endres ved lov 19 juni 2026 nr. 48 (i kraft 1 jan 2027 iflg. res. 13 nov 2026 nr. 2341)."
+      "Endret ved lov 19 juni 2026 nr. 48 (i kraft 1 jan 2027 iflg. res. 13 nov 2026 nr. 2341)."
      ]
     }
    ]
@@ -648,9 +648,13 @@
      "id": "kapittel-10-paragraf-6",
      "nummer": "§ 10-6",
      "tittel": "Forbud mot å ha ledelsesfunksjon",
-     "ledd": [],
+     "ledd": [
+      "Finanstilsynet kan treffe vedtak om at styremedlemmer, andre tillitsvalgte, oppdragstakere eller ansatte i foretak med tillatelse til å drive virksomhet som omfattes av loven, ikke kan ha ledelsesfunksjon i slike foretak dersom vedkommende må anses uskikket til dette på grunn av overtredelse eller medvirkning til overtredelse av bestemmelser gitt i eller i medhold av loven her. Vedtak som nevnt i første punktum kan også omfatte forbud mot å ha ledelsesfunksjon i forsikringsforetak.",
+      "Et vedtak etter første ledd kan gis med varighet på inntil fem år.",
+      "Departementet kan i forskrift gi regler som utfyller bestemmelsene i paragrafen her."
+     ],
      "endringer": [
-      "Tilføyes ved lov 19 juni 2026 nr. 40 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2988)."
+      "Tilføyd ved lov 19 juni 2026 nr. 40 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2988)."
      ]
     },
     {
@@ -658,9 +662,15 @@
      "id": "kapittel-10-paragraf-7",
      "nummer": "§ 10-7",
      "tittel": "Overtredelsesgebyr",
-     "ledd": [],
+     "ledd": [
+      "Finanstilsynet kan ilegge overtredelsesgebyr ved overtredelse av § 3-1, § 6-1, § 6-5, § 8-1 og § 9-1 og forskrifter i medhold av disse bestemmelsene. Første punktum gjelder tilsvarende dersom noen har fått tillatelse eller blitt registrert etter § 3-1 ved hjelp av uriktige opplysninger eller andre uregelmessigheter. Medvirkning til overtredelse av bestemmelser nevnt i første og annet punktum kan sanksjoneres på samme måte.",
+      "Fysiske personer kan ilegges overtredelsesgebyr for forsettlige eller uaktsomme overtredelser. Foretak kan ilegges overtredelsesgebyr for forsettlige eller uaktsomme overtredelser begått av foretaket eller noen som har handlet på foretakets vegne. Departementet kan i forskrift fastsette bestemmelser om kvalifisert skyldkrav som vilkår for å ilegge overtredelsesgebyr.",
+      "Fysiske personer kan ilegges overtredelsesgebyr på inntil 7 millioner kroner. Foretak kan ilegges overtredelsesgebyr på inntil 50 millioner kroner eller 5 prosent av den samlede årsomsetningen etter siste godkjente årsregnskap, dersom dette utgjør et høyere beløp. For et morforetak eller et datterforetak av et morforetak som skal utarbeide konsernregnskap etter direktiv 2013/34/EU, skal den relevante omsetningen være den totale årsomsetningen, eller tilsvarende inntekt etter relevante regnskapsdirektiver, etter siste tilgjengelige konsoliderte årsregnskap godkjent av ledelsen i det overordnede morforetaket. Overtredelsesgebyret kan fastsettes til inntil to ganger oppnådd fortjeneste eller unngått tap som følge av overtredelsen, dersom dette utgjør et høyere beløp enn etter første og annet punktum.",
+      "Adgangen til å ilegge overtredelsesgebyr foreldes fem år etter at overtredelsen opphørte. Fristen avbrytes ved at Finanstilsynet sender forhåndsvarsel eller treffer vedtak om overtredelsesgebyr.",
+      "Departementet kan i forskrift gi regler som utfyller bestemmelsene i paragrafen her."
+     ],
      "endringer": [
-      "Tilføyes ved lov 19 juni 2026 nr. 40 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2988)."
+      "Tilføyd ved lov 19 juni 2026 nr. 40 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2988)."
      ]
     },
     {
@@ -668,9 +678,11 @@
      "id": "kapittel-10-paragraf-8",
      "nummer": "§ 10-8",
      "tittel": "Momenter ved ileggelse og utmåling av overtredelsesgebyr",
-     "ledd": [],
+     "ledd": [
+      "Ved vurderingen av om overtredelsesgebyr skal ilegges, og ved utmåling kan det tas hensyn til\na. overtredelsens grovhet og varighet\nb. graden av skyld hos overtrederen\nc. overtrederens finansielle styrke, særlig samlet omsetning eller årsinntekt\nd. oppnådd fortjeneste eller unngått tap\ne. tap påført tredjemann som følge av overtredelsen\nf. vilje til å samarbeide med myndighetene\ng. overtrederens tiltak for å hindre gjentakelse\nh. tidligere overtredelser\ni. forhold som nevnt i forvaltningsloven § 46 annet ledd\nj. andre relevante forhold."
+     ],
      "endringer": [
-      "Tilføyes ved lov 19 juni 2026 nr. 40 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2988)."
+      "Tilføyd ved lov 19 juni 2026 nr. 40 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2988)."
      ]
     }
    ]

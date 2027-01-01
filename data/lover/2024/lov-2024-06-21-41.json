@@ -7,15 +7,11 @@
   "Finansdepartementet"
  ],
  "ikraft": "2025-04-01",
- "siste_endring_ikraft": "2026-08-01",
+ "siste_endring_ikraft": "2027-01-01",
  "sist_endret_ved": [
   {
-   "ref": "lov/2026-02-06-2",
-   "tekst": "lov/2026-02-06-2 fra 2026-08-01,"
-  },
-  {
-   "ref": "lov/2026-06-19-39",
-   "tekst": "lov/2026-06-19-39 fra 2026-07-01"
+   "ref": "lov/2026-06-19-40",
+   "tekst": "lov/2026-06-19-40 fra 2027-01-01"
   }
  ],
  "endrer": "lov/1956-12-07-1\nlov/1989-06-16-69\nlov/1998-07-17-56\nlov/2001-06-15-59\nlov/2001-12-14-95\nlov/2007-06-29-73\nlov/2007-06-29-75\nlov/2015-04-10-17\nlov/2020-11-20-128\nlov/2020-12-18-146\nlov/2021-06-18-136\nlov/2021-12-22-163",
@@ -417,9 +413,14 @@
      "id": "kapittel-6-paragraf-5",
      "nummer": "§ 6-5",
      "tittel": "Offentliggjøring av vedtak om administrative sanksjoner mv.",
-     "ledd": [],
+     "ledd": [
+      "(1) Finanstilsynet skal i den utstrekning dette ikke vil være i strid med lovbestemt taushetsplikt, offentliggjøre vedtak om forvaltningstiltak eller administrative sanksjoner når det følger av EØS-retten at slik offentliggjøring skal skje.",
+      "(2) Offentliggjøringen skal inneholde opplysninger om\na. hvilken bestemmelse som er overtrådt\nb. arten av overtredelsen\nc. type sanksjon eller tiltak som er ilagt\nd. identiteten til den fysiske eller juridiske personen som er ilagt sanksjonen eller tiltaket.",
+      "(3) Offentliggjorte vedtak skal være tilgjengelige på Finanstilsynets nettsted i minst fem år. Dersom offentliggjøringen skjer anonymisert, kan informasjonen beholdes lenger dersom det er nødvendig og forholdsmessig.",
+      "(4) Departementet kan i forskrift gi nærmere regler om offentliggjøring etter denne paragrafen."
+     ],
      "endringer": [
-      "Tilføyes ved lov 19 juni 2026 nr. 40 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2988). Endres ved lov 18 des 2026 nr. 83 (i kraft fra den tid Kongen bestemmer)."
+      "Tilføyd ved lov 19 juni 2026 nr. 40 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2988). Endres ved lov 18 des 2026 nr. 83 (i kraft fra den tid Kongen bestemmer)."
      ]
     }
    ]

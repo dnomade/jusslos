@@ -12,6 +12,13 @@
   "Avdeling for matpolitikk (LMD)"
  ],
  "ikraft": "2026-05-15",
+ "siste_endring_ikraft": "2027-01-01",
+ "sist_endret_ved": [
+  {
+   "ref": "forskrift/2026-12-17-3161",
+   "tekst": "forskrift/2026-12-17-3161 fra 2027-01-01"
+  }
+ ],
  "endrer": "forskrift/2008-12-22-1624\nforskrift/2022-06-11-1171\nforskrift/2020-03-09-717\nforskrift/2012-01-12-35\nforskrift/2020-08-24-1675\nforskrift/2010-02-26-247\nforskrift/2005-12-27-1726\nforskrift/2017-04-03-426\nforskrift/2010-03-03-307\nforskrift/2004-02-13-406\nforskrift/2004-01-28-221",
  "hjemmel": [
   {
@@ -85,7 +92,7 @@
  ],
  "kunngjort": "2026-05-07 15:05",
  "tittel": "Forskrift om gebyr til Mattilsynet",
- "annet": "Hjemmel: Fastsatt av Landbruks- og matdepartementet, Nærings- og fiskeridepartementet og Helse- og omsorgsdepartementet 27. april 2026 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) §§ 14, 15, 21, 23 fjerde ledd og 29a, jf. delegeringsvedtak 19. desember 2003 nr. 1790 og delegeringsvedtak 5. mai 2004 nr. 884, lov 19. juni 2009 nr. 97 om dyrevelferd (dyrevelferdsloven) § 29, jf. delegeringsvedtak 11. juni 2010 nr. 814, lov 15. juni 2001 nr. 75 om veterinærer og annet dyrehelsepersonell (dyrehelsepersonelloven) § 37a, jf. delegeringsvedtak 23. januar 2004 nr. 190, lov 4. desember 1992 nr. 130 om husdyravl (husdyravlsloven) § 6a, jf. delegeringsvedtak 23. januar 2004 nr. 191, lov 11. juni 1976 nr. 79 om kontroll med produkter og forbrukertjenester (produktkontrolloven) § 8a, jf. delegeringsvedtak 25. mai 2018 nr. 763 og delegeringsvedtak 17. september 2018 nr. 1473, lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) § 13g og Stortingets budsjettvedtak.\nEØS-henvisninger: EØS-avtalen vedlegg I kap. I del 1.1 nr. 11b og vedlegg II kap. XII nr. 164 (forordning (EU) 2017/625, endret ved forordning (EU) 2019/478, forordning (EU) 2019/2127 og forordning (EU) 2021/1756).",
+ "annet": "Hjemmel: Fastsatt av Landbruks- og matdepartementet, Nærings- og fiskeridepartementet og Helse- og omsorgsdepartementet 27. april 2026 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) §§ 14, 15, 21, 23 fjerde ledd og 29a, jf. delegeringsvedtak 19. desember 2003 nr. 1790 og delegeringsvedtak 5. mai 2004 nr. 884, lov 19. juni 2009 nr. 97 om dyrevelferd (dyrevelferdsloven) § 29, jf. delegeringsvedtak 11. juni 2010 nr. 814, lov 15. juni 2001 nr. 75 om veterinærer og annet dyrehelsepersonell (dyrehelsepersonelloven) § 37a, jf. delegeringsvedtak 23. januar 2004 nr. 190, lov 4. desember 1992 nr. 130 om husdyravl (husdyravlsloven) § 6a, jf. delegeringsvedtak 23. januar 2004 nr. 191, lov 11. juni 1976 nr. 79 om kontroll med produkter og forbrukertjenester (produktkontrolloven) § 8a, jf. delegeringsvedtak 25. mai 2018 nr. 763 og delegeringsvedtak 17. september 2018 nr. 1473, lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) § 13g og Stortingets budsjettvedtak.\nEØS-henvisninger: EØS-avtalen vedlegg I kap. I del 1.1 nr. 11b og vedlegg II kap. XII nr. 164 (forordning (EU) 2017/625, endret ved forordning (EU) 2019/478, forordning (EU) 2019/2127 og forordning (EU) 2021/1756).\nEndret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027).",
  "refid": "forskrift/2026-04-27-745",
  "eli": "/eli/forskrift/2026/04/27/745",
  "url": "https://lovdata.no/dokument/SF/forskrift/2026-04-27-745",
@@ -203,8 +210,11 @@
      "nummer": "§ 3-2",
      "tittel": "Gebyr for virksomheter som driver med økologisk akvakulturproduksjon",
      "ledd": [
-      "Virksomheter som driver med primærproduksjon av økologiske akvakulturprodukter betaler et grunngebyr på kr 3 850 per år. I tillegg betaler de følgende gebyrer:\na. kr 1 270 per time for gjennomføring av inspeksjon\nb. kr 1 270 per time for saksbehandling\nc. analysegebyr til selvkost for analyser av produkter eller i produksjonen\nd. gebyr tilsvarende statens satser for utgifter til reise, diett og overnatting i forbindelse med inspeksjon.",
+      "Virksomheter som driver med primærproduksjon av økologiske akvakulturprodukter betaler et grunngebyr på kr 3 965 per år. I tillegg betaler de følgende gebyrer:\na. kr 1 305 per time for gjennomføring av inspeksjon\nb. kr 1 305 per time for saksbehandling.\nc. analysegebyr til selvkost for analyser av produkter eller i produksjonen\nd. gebyr tilsvarende statens satser for utgifter til reise, diett og overnatting i forbindelse med inspeksjon.",
       "Virksomheter som driver med både primærproduksjon og foredling av akvakulturprodukter, skal kun betale gebyrer etter denne paragrafen."
+     ],
+     "endringer": [
+      "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -213,7 +223,10 @@
      "nummer": "§ 3-3",
      "tittel": "Gebyr for virksomheter som driver med primærproduksjon av økologiske landbruksprodukter",
      "ledd": [
-      "Virksomheter som driver med primærproduksjon av økologiske landbruksprodukter betaler et grunngebyr på kr 2 195 per år. I tillegg betaler de følgende gebyrer:\na. kr 910 per år om virksomheten har husdyr eller driver parallellproduksjon\nb. kr 9,40 per dekar karensareal eller økologisk areal per år\nc. kr 985 ved utmelding av kontrollordningen etter inspeksjonsbesøket. Gebyr etter a) eller b) betales ikke i slike tilfeller."
+      "Virksomheter som driver med primærproduksjon av økologiske landbruksprodukter betaler et grunngebyr på kr 2 260 per år. I tillegg betaler de følgende gebyrer:\na. kr 935 per år om virksomheten har husdyr eller driver parallellproduksjon\nb. kr 9,68 per dekar karensareal eller økologisk areal per år\nc. kr 1 015 ved utmelding av kontrollordningen etter inspeksjonsbesøket. Gebyr etter a eller b betales ikke i slike tilfeller."
+     ],
+     "endringer": [
+      "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -222,8 +235,11 @@
      "nummer": "§ 3-4",
      "tittel": "Gebyr for virksomheter som driver økologisk med annet enn primærproduksjon",
      "ledd": [
-      "Virksomheter som driver med produksjon, omsetning, eksport eller import av økologiske næringsmidler, fôr eller andre foredlede eller avledede produkter, betaler følgende grunngebyr per år:\na. kr 8 020 for virksomheter som produserer, herunder pakker, merker eller foredler, eller importerer økologiske produkter fra land utenfor EØS-området\nb. kr 2 010 for virksomheter som lagrer eller omsetter økologiske produkter og virksomheter som gjør endringer i merkingen dersom dette bare innebærer oversettelse av denne til norsk\nc. kr 985 for gårdsbruk som driver foredling.",
+      "Virksomheter som driver med produksjon, omsetning, eksport eller import av økologiske næringsmidler, fôr eller andre foredlede eller avledede produkter, betaler følgende grunngebyr per år:\na. kr 8 260 for virksomheter som produserer, herunder pakker, merker eller foredler, eller importerer økologiske produkter fra land utenfor EØS-området\nb. kr 2 070 for virksomheter som lagrer eller omsetter økologiske produkter og virksomheter som gjør endringer i merkingen dersom dette bare innebærer oversettelse av denne til norsk\nc. kr 1 015 for gårdsbruk som driver foredling.",
       "Virksomheter som kun driver med foredling og ikke primærproduksjon av økologiske akvakulturprodukter, betaler gebyr etter denne paragrafen."
+     ],
+     "endringer": [
+      "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -233,7 +249,10 @@
      "tittel": "Halvt gebyr og tilleggsgebyr",
      "ledd": [
       "Ved tilknytning etter 1. september betaler foredlingsvirksomheter, jf. § 3-4, halvt gebyr for årlig deltakelse i kontrollordningen.",
-      "Virksomheter som driver primærproduksjon, jf. § 3-2 og § 3-3, og foredlingsvirksomheter, jf. § 3-4, betaler følgende tilleggsgebyr:\na. kr 6 025 for virksomheter som ønsker inspeksjon på kort varsel med ferdigstilling innen 12 uker\nb. kr 5 020 dersom virksomhetene avbestiller en inspeksjon mindre enn en uke før avtalt tidspunkt eller ikke møter opp til avtalt inspeksjon, med mindre det kan dokumenteres gyldige grunner for avbestillingen eller uteblivelsen."
+      "Virksomheter som driver primærproduksjon, jf. § 3-2 og § 3-3, og foredlingsvirksomheter, jf. § 3-4, betaler følgende tilleggsgebyr:\na. kr 6 205 for virksomheter som ønsker inspeksjon på kort varsel med ferdigstilling innen 12 uker.\nb. kr 5 170 dersom virksomhetene avbestiller en inspeksjon mindre enn en uke før avtalt tidspunkt eller ikke møter opp til avtalt inspeksjon, med mindre det kan dokumenteres gyldige grunner for avbestillingen eller uteblivelsen."
+     ],
+     "endringer": [
+      "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -260,8 +279,11 @@
      "tittel": "Gebyr for kjøttkontroll ved slakteri med kontinuerlig post mortem kontroll",
      "ledd": [
       "Slakteri for tamme hov- og klauvdyr, oppdrettsvilt eller fjørfe der post mortem kontrollen foregår kontinuerlig mens det slaktes, skal betale gebyr til Mattilsynet for pålagt kjøttkontroll. Gebyrpliktig kontroll omfatter ante mortem kontroll utført på slakteriet, post mortem kontroll inkludert etterkontroll av slakt og trikinundersøkelse. I fjørfeslakterier hvor slakteripersonalet i samsvar med artikkel 18 nr. 3 i forordning (EU) 2017/625, bistår Mattilsynet i post mortem kontrollen, omfatter gebyret også Mattilsynets lovpålagte tilstedeværelse under denne kontrollen.",
-      "Gebyret fastsettes på grunnlag av antall dagsverk kjøttkontroll, à 7,5 timeverk, i henhold til årsplan fra slakteriet, etter en dagsverksats på kr 7 500. For arbeid før kl. 07.00 og etter kl.17.00 fra mandag til fredag, betales et tillegg på 40 % av en timeverksats på kr 1000. For arbeid mellom kl. 21.00 og 06.00 fra mandag til fredag, og på lørdager, søndager og offentlige helge- og høytidsdager, utgjør tillegget 80 %.",
-      "Gebyret skal likevel ikke overstige kr 2,10 per kilo slakt som gjennomsnitt på årsbasis."
+      "Gebyret fastsettes på grunnlag av antall dagsverk kjøttkontroll, à 7,5 timeverk, i henhold til årsplan fra slakteriet, etter en dagsverksats på kr 7 725. For arbeid før kl. 07.00 og etter kl. 17.00 fra mandag til fredag, betales et tillegg på 40 % av en timeverksats på kr 1030. For arbeid mellom kl. 21.00 og 06.00 fra mandag til fredag, og på lørdager, søndager og offentlige helge- og høytidsdager, utgjør tillegget 80 %.",
+      "Gebyret skal likevel ikke overstige kr 2,16 per kilo slakt som gjennomsnitt på årsbasis."
+     ],
+     "endringer": [
+      "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -271,9 +293,12 @@
      "tittel": "Gebyr for kjøttkontroll ved slakteri med utsatt post mortem kontroll",
      "ledd": [
       "Slakterier for tamme hov- og klauvdyr, oppdrettsvilt eller fjørfe med utsatt post mortem kontroll, skal betale gebyr til Mattilsynet. Gebyrpliktig kontroll omfatter ante mortem kontroll utført på slakteriet, post mortem kontroll inkludert etterkontroll av slakt og trikinundersøkelse. I tillegg skal gebyret dekke reisetid, reiseutgifter og medgått ventetid.",
-      "Gebyret fastsettes på grunnlag av hvert påbegynt timeverk etter en timeverksats på kr 1 000. For arbeid før kl. 07.00 og etter kl.17.00 fra mandag til fredag, betales et tillegg på 40 % av timeverksatsen. For arbeid mellom kl. 21.00 og 06.00 fra mandag til fredag, på lørdager, søndager og offentlige helge- og høytidsdager, utgjør tillegget 80 %. Til dekning av reisetid og reiseutgifter skal kr 1 000 legges til.",
-      "Gebyret skal likevel ikke overstige kr 2,10 per kilo slakt ved den gjennomførte kontrollen.",
-      "Dersom meldt slakting ikke finner sted, skal slakteriet betale gebyr på kr 2 000 for dekning av Mattilsynets utgifter ved oppmøte og reise."
+      "Gebyret fastsettes på grunnlag av hvert påbegynt timeverk etter en timeverksats på kr 1 030. For arbeid før kl. 07.00 og etter kl. 17.00 fra mandag til fredag, betales et tillegg på 40 % av timeverksatsen. For arbeid mellom kl. 21.00 og 06.00 fra mandag til fredag, på lørdager, søndager og offentlige helge- og høytidsdager, utgjør tillegget 80 %. Til dekning av reisetid og reiseutgifter skal kr 1 030 legges til.",
+      "Gebyret skal likevel ikke overstige kr 2,16 per kilo slakt ved den gjennomførte kontrollen.",
+      "Dersom meldt slakting ikke finner sted, skal slakteriet betale gebyr på kr 2 060 for dekning av Mattilsynets utgifter ved oppmøte og reise."
+     ],
+     "endringer": [
+      "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -283,8 +308,11 @@
      "tittel": "Gebyr for kontroll av kjøtt fra viltlevende vilt",
      "ledd": [
       "Viltbehandlingsanlegg som fremstiller kjøtt fra viltlevende vilt for pålagt kjøttkontroll, skal betale gebyr til Mattilsynet. Gebyrpliktig kontroll omfatter post mortem kontroll og kontroll av erklæring fra kompetent jeger.",
-      "For kontroll av viltlevende storvilt utgjør gebyret kr 190 per dyr.",
-      "For hvert kontrollbesøk med kontroll av viltlevende småvilt utgjør gebyret kr 190 per 10 dyr."
+      "For kontroll av viltlevende storvilt utgjør gebyret kr 196 per dyr.",
+      "For hvert kontrollbesøk med kontroll av viltlevende småvilt utgjør gebyret kr 196 per 10 dyr."
+     ],
+     "endringer": [
+      "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -294,7 +322,10 @@
      "tittel": "Gebyr for kontroll av oppdrettsvilt som er avlivet på oppdrettsstedet",
      "ledd": [
       "Slakteri og viltbehandlingsanlegg som fremstiller kjøtt fra oppdrettsvilt som er avlivet på oppdrettsstedet, for pålagt kjøttkontroll, skal betale gebyr til Mattilsynet. Gebyrpliktig kontroll omfatter post mortem kontroll og kontroll av attest som følger med dyrene inn.",
-      "Gebyret utgjør kr 190 per dyr."
+      "Gebyret utgjør kr 196 per dyr."
+     ],
+     "endringer": [
+      "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -351,8 +382,11 @@
      "nummer": "§ 5-2",
      "tittel": "Gebyr for grensekontroll av animalske næringsmidler og produkter",
      "ledd": [
-      "For import av alle animalske næringsmidler, andre produkter av animalsk opprinnelse og høy og halm skal det betales\na. kr 3 295 per forsendelse og\nb. kr 110,75 per tonn for fisk og fiskevarer, animalske produkter som ikke er næringsmidler, samt høy og halm, eller\nc. kr 1,12 per kg for andre næringsmidler enn fisk og fiskevarer eller\nd. kr 26,45 per tonn for fiskemel og fullfôr til fisk eller\ne. kr 22,00 per tonn for fiskeolje og olje for sjøpattedyr.",
-      "For import av forsendelser med en nettovekt under 100 kg, betales i stedet kr 2 200 per forsendelse."
+      "For import av alle animalske næringsmidler, andre produkter av animalsk opprinnelse og høy og halm skal det betales\na. kr 3 405 per forsendelse og\nb. kr 114,07 per tonn for fisk og fiskevarer, animalske produkter som ikke er næringsmidler, samt høy og halm, eller\nc. kr 1,15 per kg for andre næringsmidler enn fisk og fiskevarer eller\nd. kr 27,24 per tonn for fiskemel og fullfôr til fisk eller\ne. kr 22,66 per tonn for fiskeolje og olje for sjøpattedyr.",
+      "For import av forsendelser med en nettovekt under 100 kg, betales i stedet kr 2 270 per forsendelse."
+     ],
+     "endringer": [
+      "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -361,8 +395,11 @@
      "nummer": "§ 5-3",
      "tittel": "Gebyr for grensekontroll av levende dyr",
      "ledd": [
-      "For import av levende dyr skal det betales\na. kr 3 295 per forsendelse og\nb. kr 110,75 per tonn for storfe, dyr av hestefamilien, svin, sauer, geiter, fjørfe, kaniner, smått fuglevilt, smått marklevende vilt, villsvin eller drøvtyggere.",
-      "For import av forsendelser med en nettovekt under 100 kg, betales i stedet kr 2 200 per forsendelse."
+      "For import av levende dyr skal det betales\na. kr 3 405 per forsendelse og\nb. kr 114,07 per tonn for storfe, dyr av hestefamilien, svin, sauer, geiter, fjørfe, kaniner, smått fuglevilt, smått marklevende vilt, villsvin eller drøvtyggere.",
+      "For import av forsendelser med en nettovekt under 100 kg, betales i stedet kr 2 270 per forsendelse."
+     ],
+     "endringer": [
+      "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -371,7 +408,10 @@
      "nummer": "§ 5-4",
      "tittel": "Gebyr for kontroll av ikke-animalske næringsmidler og fôrvarer",
      "ledd": [
-      "For import av forsendelser av ikke-animalske næringsmidler og fôrvarer, som etter forskrift skal kontrolleres ved innførsel til EU/EØS, skal det betales:\na. kr 1 850 per forsendelse for dokumentkontroll,\nb. kr 1 100 per påbegynte time når det gjennomføres identitetskontroll og fysisk kontroll av forsendelsen, og\nc. utgiftene for analyseprøvene for forsendelsen."
+      "For import av forsendelser av ikke-animalske næringsmidler og fôrvarer, som etter forskrift skal kontrolleres ved innførsel til EU/EØS, skal det betales:\na. kr 1 905 per forsendelse for dokumentkontroll,\nb. kr 1 135 per påbegynte time når det gjennomføres identitetskontroll og fysisk kontroll av forsendelsen, og\nc. utgiftene for analyseprøvene for forsendelsen."
+     ],
+     "endringer": [
+      "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -380,9 +420,12 @@
      "nummer": "§ 5-5",
      "tittel": "Gebyr for grensekontroll ved transitt, omlasting og gjeninnførsel",
      "ledd": [
-      "Ved transitt av forsendelse skal det, i stedet for gebyr etter reglene i § 5-2 og § 5-3, betales\na. kr 1 100 per forsendelse og\nb. kr 359 for hvert påbegynte kvarter for hver av Mattilsynets medarbeidere som deltar ved kontroll av forsendelsen.",
-      "Ved omlasting av forsendelse skal det betales\na. kr 288 for hvert påbegynte kvarter, og\nb. dersom Mattilsynet må foreta dokumentkontroll, kr 1 100 eller\nc. dersom Mattilsynet må underkaste forsendelsen endelig veterinærkontroll, gebyr etter reglene i § 5-2 og § 5-3.",
+      "Ved transitt av forsendelse skal det, i stedet for gebyr etter reglene i § 5-2 og § 5-3, betales\na. kr 1 135 per forsendelse og\nb. kr 297 for hvert påbegynte kvarter for hver av Mattilsynets medarbeidere som deltar ved kontroll av forsendelsen.",
+      "Ved omlasting av forsendelse skal det betales\na. kr 297 for hvert påbegynte kvarter, og\nb. dersom Mattilsynet må foreta dokumentkontroll, kr 1 135 eller\nc. dersom Mattilsynet må underkaste forsendelsen endelig veterinærkontroll, gebyr etter reglene i § 5-2 og § 5-3.",
       "Ved gjeninnførsel av produkter og levende dyr som er avvist av tredjeland, skal importøren eller dennes representant betale gebyr etter reglene i § 5-2 og § 5-3."
+     ],
+     "endringer": [
+      "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -391,7 +434,10 @@
      "nummer": "§ 5-6",
      "tittel": "Overtidsgebyr",
      "ledd": [
-      "Må kontrollen gjennomføres utenfor tidsrommet kl. 08.00 og 15.30 og dette ikke skyldes forhold ved Mattilsynet, skal det i tillegg til gebyrene fastsatt i § 5-2 til og med § 5-4 betales\na. kr 420 for hver påbegynt time på hverdager mellom kl. 06.00 og 08.00 og mellom 15.30 og 21.00 eller\nb. kr 840 for hver påbegynt time på hverdager mellom kl. 21.00 og 06.00, og på lørdager, søndager og offentlige helge- og høytidsdager."
+      "Må kontrollen gjennomføres utenfor tidsrommet kl. 08.00 og 15.30 og dette ikke skyldes forhold ved Mattilsynet, skal det i tillegg til gebyrene fastsatt i § 5-2 til og med § 5-4 betales\na. kr 432,50 for hver påbegynt time på hverdager mellom kl. 06.00 og 08.00 og mellom 15.30 og 21.00 eller\nb. kr 865,00 for hver påbegynt time på hverdager mellom kl. 21.00 og 06.00, og på lørdager, søndager og offentlige helge- og høytidsdager."
+     ],
+     "endringer": [
+      "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -400,7 +446,10 @@
      "nummer": "§ 5-7",
      "tittel": "Ventegebyr",
      "ledd": [
-      "Kan kontrollen ikke gjennomføres på det tidspunktet som er forhåndsmeldt og dette medfører ventetid for Mattilsynets personell, og dette verken skyldes omstendigheter ved Mattilsynet eller force majeure på importørens side, skal det betales\na. kr 1 100 for hver påbegynt time med forsinkelse på hverdager mellom kl. 08.00 og 15.30 eller\nb. kr 1 470 for hver påbegynt time med forsinkelse på hverdager mellom kl. 06.00 og 08.00 og mellom kl. 15.30 og 21.00 eller\nc. kr 1 885 for hver påbegynt time med forsinkelse på hverdager mellom kl. 21.00 og 06.00, og på lørdager, søndager og offentlige helge- og høytidsdager."
+      "Kan kontrollen ikke gjennomføres på det tidspunktet som er forhåndsmeldt og dette medfører ventetid for Mattilsynets personell, og dette verken skyldes omstendigheter ved Mattilsynet eller force majeure på importørens side, skal det betales\na. kr 1 135 for hver påbegynt time med forsinkelse på hverdager mellom kl. 08.00 og 15.30 eller\nb. kr 1 515 for hver påbegynt time med forsinkelse på hverdager mellom kl. 06.00 og 08.00 og mellom kl. 15.30 og 21.00 eller\nc. kr 1 940 for hver påbegynt time med forsinkelse på hverdager mellom kl. 21.00 og 06.00, og på lørdager, søndager og offentlige helge- og høytidsdager."
+     ],
+     "endringer": [
+      "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -448,8 +497,11 @@
      "nummer": "§ 6-3",
      "tittel": "Gebyr for inspeksjon av akvakulturanlegg",
      "ledd": [
-      "Gebyrpliktig etter § 6-2 skal betale et gebyr på kr 27 750 til dekning av utgifter Mattilsynet har ved inspeksjon av akvakulturanlegg. Inspeksjon inkluderer forarbeider, reise, inspeksjon og etterarbeid med rapportskriving.",
-      "Når inspeksjonen omfatter anlegg som har tillatelse til å produsere både settefisk og matfisk, skal det betales et gebyr på kr 37 000."
+      "Gebyrpliktig etter § 6-2 skal betale et gebyr på kr 28 650 til dekning av utgifter Mattilsynet har ved inspeksjon av akvakulturanlegg. Inspeksjon inkluderer forarbeider, reise, inspeksjon og etterarbeid med rapportskriving.",
+      "Når inspeksjonen omfatter anlegg som har tillatelse til å produsere både settefisk og matfisk, skal det betales et gebyr på kr 38 200."
+     ],
+     "endringer": [
+      "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -459,9 +511,12 @@
      "tittel": "Gebyr for revisjon av akvakulturanlegg",
      "ledd": [
       "Gebyrpliktig etter § 6-2 skal betale gebyr til dekning av utgifter Mattilsynet har ved revisjoner knyttet til forskrift 19. mars 2004 nr. 537 om internkontroll for å oppfylle akvakulturlovgivningen. Revisjon inkluderer forarbeider, reise, revisjon og etterarbeid med rapportskriving.",
-      "For revisjon av foretak med samlet tillatt biomasse på opptil 5 000 tonn, skal det betales et gebyr på kr 185 000.",
-      "For revisjon av foretak med samlet tillatt biomasse fra 5 000 opptil 30 000 tonn, skal det betales et gebyr på kr 323 750.",
-      "For revisjon av foretak med samlet tillatt biomasse på 30 000 tonn eller mer, skal det betales et gebyr på kr 416 250."
+      "For revisjon av foretak med samlet tillatt biomasse på opptil 5 000 tonn, skal det betales et gebyr på kr 191 000.",
+      "For revisjon av foretak med samlet tillatt biomasse fra 5 000 opptil 30 000 tonn, skal det betales et gebyr på kr 334 250.",
+      "For revisjon av foretak med samlet tillatt biomasse på 30 000 tonn eller mer, skal det betales et gebyr på kr 429 750."
+     ],
+     "endringer": [
+      "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -471,8 +526,11 @@
      "tittel": "Gebyr for dokumentkontroll",
      "ledd": [
       "Gebyrpliktig etter § 6-2 skal betale et gebyr til dekning av utgifter Mattilsynet har ved dokumentkontroll av lakselusdata og andre driftsdata som er pålagt innrapportert for tilsyn og kontroll med etterlevelse av regelverk om fiskehelse og fiskevelferd. Med dokumentkontroll menes gjennomgang av innrapporterte data med skriftlig oppfølging ved at Mattilsynet for eksempel etterspør informasjon om tiltak, rapporter og eventuelt fatter vedtak.",
-      "Når Mattilsynet følger opp innrapporterte data, skal det betales et gebyr på kr 4 625.",
-      "Når Mattilsynet i tillegg til innrapporterte data, innhenter dokumentasjon fra anlegget, skal det betales et gebyr på kr 9 250."
+      "Når Mattilsynet følger opp innrapporterte data, skal det betales et gebyr på kr 4 775.",
+      "Når Mattilsynet i tillegg til innrapporterte data, innhenter dokumentasjon fra anlegget, skal det betales et gebyr på kr 9 550."
+     ],
+     "endringer": [
+      "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -481,7 +539,10 @@
      "nummer": "§ 6-6",
      "tittel": "Gebyr for saksbehandling av driftsplaner",
      "ledd": [
-      "Gebyrpliktig etter § 6-2 skal betale et gebyr per søknad på kr 5 550 til dekning av utgifter Mattilsynet har ved saksbehandling av driftsplaner etter akvakulturdriftsforskriften § 40."
+      "Gebyrpliktig etter § 6-2 skal betale et gebyr per søknad på kr 5 730 til dekning av utgifter Mattilsynet har ved saksbehandling av driftsplaner etter akvakulturdriftsforskriften § 40."
+     ],
+     "endringer": [
+      "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -490,7 +551,10 @@
      "nummer": "§ 6-7",
      "tittel": "Gebyr for saksbehandling av dispensasjonssøknader",
      "ledd": [
-      "Gebyrpliktig etter § 6-2 skal betale et gebyr per søknad på kr 9 250 til dekning av utgifter Mattilsynet har ved saksbehandling av dispensasjonssøknader fra regelverk om fiskehelse og fiskevelferd."
+      "Gebyrpliktig etter § 6-2 skal betale et gebyr per søknad på kr 9 550 til dekning av utgifter Mattilsynet har ved saksbehandling av dispensasjonssøknader fra regelverk om fiskehelse og fiskevelferd."
+     ],
+     "endringer": [
+      "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
      ]
     }
    ]
@@ -509,7 +573,10 @@
      "ledd": [
       "Enhver skal betale gebyr til Mattilsynet for utgifter som følger av oppfølgende kontroll.",
       "Med oppfølgende kontroll menes tilsyn og kontroll som opprinnelig ikke var planlagt og som har vært nødvendig for å vurdere omfang og konsekvens av at regelverket for mat, fôr, plantevernmidler, dyrehelse og dyrevelferd, ikke er blitt fulgt, eller for å verifisere at tidligere brudd på regelverket er rettet opp, jf. kontrollforordningen (EU) 2017/625 art. 79 nr. 2 c.",
-      "Gebyret skal være\na. kr 2 775 dersom oppfølgende kontroll er gjennomført ved fysisk tilsyn\nb. kr 1 388 dersom oppfølgende kontroll er gjennomført på annen måte"
+      "Gebyret skal være\na. kr 2 865,00 dersom oppfølgende kontroll er gjennomført ved fysisk tilsyn\nb. kr 1 432,50 dersom oppfølgende kontroll er gjennomført på annen måte."
+     ],
+     "endringer": [
+      "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
      ]
     }
    ]
@@ -590,7 +657,11 @@
      "innhold": [
       {
        "type": "tekst",
-       "tekst": "| Behandling av søknad om tillatelse, godkjenning mv. av transportenheter, fartøy, anlegg, virksomheter og områder: | Gebyr\n| Godkjenning av virksomhet som produserer treemballasje eller leverer trevirke til slik produksjon for bruk av ISPM 15-merket | 1 850\n| Godkjenning av virksomhet som varmebehandler treemballasje eller trevirke for bruk av ISPM 15-merket | 7 400\n| Godkjenning av virksomhet som varmebehandler trevirke med ovnstørking for bruk av Mattilsynets KD 56/30-merke | 14 800\n| Utpeking av grensekontrollstasjon | 462 500\n| Endring av grensekontrollstasjon | 111 000\n| Utpeking av kontrollsenter | 111 000\n| Endring av kontrollsenter | 55 500\n| Utpeking av kontrollsted for ikke-animalske produkter | 14 800\n| Endring av kontrollsted for ikke-animalske produkter | 7 400\n| Utpeking av anlegg for videretransport av forsendelser | 4 625\n| Tillatelse til import av prøver til forskning og diagnostikk, og vareprøver og utstillingsgjenstander – enkeltsøknad | 1 850\n| Tillatelse til import av prøver til forskning og diagnostikk, og vareprøver og utstillingsgjenstander – flerårig avtale | 3 700\n| Godkjenning av produksjon av fôr | 7 400\n| Godkjenning av omsetning av fôr | 3 700\n| Godkjenning av produksjon av medisinfôr og mellomprodukt | 7 400\n| Godkjenning av omsetning, lagring og transport av medisinfôr og mellomprodukt | 3 700\n| Godkjenning av anlegg som håndterer animalske biprodukter | 7 400\n| Godkjenning av transportenhet – levende akvakulturdyr | 4 625\n| Godkjenning av fartøy som skal fiske og føre fangsten levende | 4 625\n| Godkjenning av slakteri/tilvirkningsanlegg for akvatiske dyr fra akvakulturanlegg | 7 400\n| Godkjenning av fangstfartøy – sjøpattedyr | 4 625\n| Godkjenning av virksomhet som mottar og/eller produserer næringsmidler fra sjøpattedyr | 4 625\n| Godkjenning av karanteneanlegg, isolasjonssted mv. | 1 850\n| Godkjenning av gjenutleggingsområder for levende muslinger (klassifisering) | 4 625\n| Godkjenning av produksjonsområder for levende muslinger (klassifisering) | 4 625\n| Godkjenning av anlegg for avlsmateriale | 7 400\n| Anerkjenning av avlslag og avlsvirksomheter | 7 400\n| Tillatelse til hestesenter, omsetning av hester, treningsstall og hestepensjonat | 3 700\n| Tillatelse til å innføre/importere levende dyr | 925\n| Godkjenning og sertifisering av rugerier og anlegg som holder landdyr | 7 400\n| Godkjenning av dyreforsøk | 7 400\n| Godkjenning av endring av dyreforsøk | 1 850\n| Godkjenning av pilotforsøk (dyreforsøk) | 4 625\n| Godkjenning av oppdrettere, formidlere, brukere, lokaler i forbindelse med dyreforsøk | 7 400\n| Godkjenning av virksomheter og fartøy som håndterer animalske næringsmidler | 4 625\n| Betinget godkjenning av virksomheter og fartøy som håndterer animalske næringsmidler | 7 400\n| Godkjenning av ATP-materiell | 1 850\n| Godkjenning av naturlig mineralvann og kildevann utvunnet i Norge | 14 800\n| Plangodkjenning av vannforsyningssystem, til og med 10 000 m3 | 9 250\n| Plangodkjenning av vannforsyningssystem, fra 10 001 m3 til og med 50 000 m3 | 18 500\n| Plangodkjenning av vannforsyningssystem, fra 50 001 m3 til og med 500 000 m3 | 27 750\n| Plangodkjenning av vannforsyningssystem, fra 500 001 m3 | 37 000"
+       "tekst": "| Behandling av søknad om tillatelse, godkjenning mv. av transportenheter, fartøy, anlegg, virksomheter og områder: | Gebyr\n| Godkjenning av virksomhet som produserer treemballasje eller leverer trevirke til slik produksjon for bruk av ISPM 15-merket | 1 910\n| Godkjenning av virksomhet som varmebehandler treemballasje eller trevirke for bruk av ISPM 15-merket | 7 640\n| Godkjenning av virksomhet som varmebehandler trevirke med ovnstørking for bruk av Mattilsynets KD 56/30-merke | 15 280\n| Utpeking av grensekontrollstasjon | 477 500\n| Endring av grensekontrollstasjon | 114 600\n| Utpeking av kontrollsenter | 114 600\n| Endring av kontrollsenter | 57 300\n| Utpeking av kontrollsted for ikke-animalske produkter | 15 280\n| Endring av kontrollsted for ikke-animalske produkter | 7 640\n| Utpeking av anlegg for videretransport av forsendelser | 4 775\n| Tillatelse til import av prøver til forskning og diagnostikk, og vareprøver og utstillingsgjenstander – enkeltsøknad | 1 910\n| Tillatelse til import av prøver til forskning og diagnostikk, og vareprøver og utstillingsgjenstander – flerårig avtale | 3 820\n| Godkjenning av produksjon av fôr | 7 640\n| Godkjenning av omsetning av fôr | 3 820\n| Godkjenning av produksjon av medisinfôr og mellomprodukt | 7 640\n| Godkjenning av omsetning, lagring og transport av medisinfôr og mellomprodukt | 3 820\n| Godkjenning av anlegg som håndterer animalske biprodukter | 7 640\n| Godkjenning av transportenhet – levende akvakulturdyr | 4 775\n| Godkjenning av fartøy som skal fiske og føre fangsten levende | 4 775\n| Godkjenning av slakteri/tilvirkingsanlegg for akvatiske dyr fra akvakulturanlegg | 7 640\n| Godkjenning av fangstfartøy – sjøpattedyr | 4 775\n| Godkjenning av virksomhet som mottar og/eller produserer næringsmidler fra sjøpattedyr | 4 775\n| Godkjenning av karanteneanlegg, isolasjonssted mv. | 1 910\n| Godkjenning av gjenutleggingsområder for levende muslinger (klassifisering) | 4 775\n| Godkjenning av produksjonsområder for levende muslinger (klassifisering) | 4 775\n| Godkjenning av anlegg for avlsmateriale | 7 640\n| Anerkjenning av avlslag og avlsvirksomheter | 7 640\n| Tillatelse til hestesenter, omsetning av hester, treningsstall og hestepensjonat | 3 820\n| Tillatelse til å innføre/importere levende dyr | 955\n| Godkjenning og sertifisering av rugerier og anlegg som holder landdyr | 7 640\n| Godkjenning av dyreforsøk | 7 640\n| Godkjenning av endring av dyreforsøk | 1 910\n| Godkjenning av pilotforsøk (dyreforsøk) | 4 775\n| Godkjenning av oppdrettere, formidlere, brukere, lokaler i forbindelse med dyreforsøk | 7 640\n| Godkjenning av virksomheter og fartøy som håndterer animalske næringsmidler | 4 775\n| Betinget godkjenning av virksomheter og fartøy som håndterer animalske næringsmidler | 7 640\n| Godkjenning av ATP-materiell | 1 910\n| Godkjenning av naturlig mineralvann og kildevann utvunnet i Norge | 15 280\n| Plangodkjenning av vannforsyningssystem, til og med 10 000 m3 | 9 550\n| Plangodkjenning av vannforsyningssystem, fra 10 001 m3 til og med 50 000 m3 | 19 100\n| Plangodkjenning av vannforsyningssystem, fra 50 001 m3 til og med 500 000 m3 | 28 650\n| Plangodkjenning av vannforsyningssystem, fra 500 001 m3 | 38 200"
+      },
+      {
+       "type": "endring",
+       "tekst": "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
       }
      ]
     },
@@ -602,7 +673,11 @@
      "innhold": [
       {
        "type": "tekst",
-       "tekst": "| Behandling av melding, søknad om godkjenning mv. av produkter | Gebyr\n| Godkjenning av vannbehandlingsprodukt | 7 400\n| Behandling av melding om tilsetning av vitaminer og mineraler til næringsmidler, unntatt kosttilskudd | 14 800\n| Behandling av melding og søknad om tillatelse til tilsetning av «andre stoffer» til næringsmidler, herunder kosttilskudd | 14 800\n| Godkjenning av avledet, genmodifisert mat og fôr som ikke er godkjenningspliktig etter genteknologiloven | 222 000\n| Godkjenning av plantesorter uten verdiprøving | 1 850\n| Prøving og godkjenning av plantesorter, per år | 17 575\n| Tillatelse til bruk av råvare etter gjødselvareforskriften | 14 800\n| Godkjenning for bruk av varebetegnelser for gjødselvarer etter gjødselvareforskriften | 4 625"
+       "tekst": "| Behandling av melding, søknad om godkjenning mv. av produkter: | Gebyr\n| Godkjenning av vannbehandlingsprodukt | 7 640\n| Behandling av melding om tilsetning av vitaminer og mineraler til næringsmidler, unntatt kosttilskudd | 15 280\n| Behandling av melding og søknad om tillatelse til tilsetning av «andre stoffer» til næringsmidler, herunder kosttilskudd | 15 280\n| Godkjenning av avledet, genmodifisert mat og fôr som ikke er godkjenningspliktig etter genteknologiloven | 229 200\n| Godkjenning av plantesorter uten verdiprøving | 1 910\n| Prøving og godkjenning av plantesorter, per år | 18 145\n| Tillatelse til bruk av råvare etter gjødselvareforskriften | 15 280\n| Godkjenning for bruk av varebetegnelser for gjødselvarer etter gjødselvareforskriften | 4 775"
+      },
+      {
+       "type": "endring",
+       "tekst": "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
       }
      ]
     },
@@ -614,7 +689,11 @@
      "innhold": [
       {
        "type": "tekst",
-       "tekst": "| Behandling av sertifikater/attester/erklæringer mv: | Gebyr\n| Utstedelse av helsesertifikat | 420\n| Utstedelse av erklæringer ved eksport | 530\n| Utstedelse av erstatningssertifikat | 790\n| Utstedelse av bekreftet kopi av sertifikater og erklæringer | 330\n| Tilleggsgebyr for sertifikater og erklæringer som utstedes utenfor ordinær åpningstid | 420\n| Tilleggsgebyr for sertifikater og erklæringer som krever inspeksjon | 925\n| Utstedelse av bransjestandardattest/inspeksjonsattest | 1 850\n| Attestert kopi av felles veterinærdokument til bruk ved import (CHED[1]) | 520\n| Sertifisering av settepoteter | 1 850\n| Sertifisering av såvarer | 925\n| Undersøkelse utført i forbindelse med flytting av honningbier i Norge | 925\n| Utstedelse av verifikasjon for beskyttede betegnelser | 1 850\n| Erklæring om sykdomsfri status – akvakultur | 74 000"
+       "tekst": "| Behandling av sertifikater/attester/erklæringer mv: | Gebyr\n| Utstedelse av helsesertifikat | 433\n| Utstedelse av erklæringer ved eksport | 545\n| Utstedelse av erstatningssertifikat | 815\n| Utstedelse av bekreftet kopi av sertifikater og erklæringer | 340\n| Tilleggsgebyr for sertifikater og erklæringer som utstedes utenfor ordinær åpningstid | 433\n| Tilleggsgebyr for sertifikater og erklæringer som krever inspeksjon | 955\n| Utstedelse av bransjestandardattest/inspeksjonsattest | 1 910\n| Attestert kopi av felles veterinærdokument til bruk ved import (CHED[1]) | 535\n| Sertifisering av settepoteter | 1 910\n| Sertifisering av såvarer | 955\n| Undersøkelse utført i forbindelse med flytting av honningbier i Norge | 955\n| Utstedelse av verifikasjon for beskyttede betegnelser | 1 910\n| Erklæring om sykdomsfri status – akvakultur | 76 400"
+      },
+      {
+       "type": "endring",
+       "tekst": "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
       }
      ]
     },
@@ -626,7 +705,11 @@
      "innhold": [
       {
        "type": "tekst",
-       "tekst": "| Andre særskilte ytelser: | Gebyr\n| Innmelding i kontrollordningen og utstedelse av økologisertifikat for økologisk produksjon, foredling, omsetning eller import[2] | 1 850\n| Avvikling av eksamen/utstedelse av autorisasjonsbevis for kjøp og bruk av plantevernmidler[3]\nKurs i regi av statsforvalteren/kommune | 252\n| Avvikling av eksamen/utstedelse av tilleggsautorisasjon for kjøp og bruk av gnagermidler[3]\nKurs i regi av statsforvalteren/kommune | 252\n| Utstedelse av autorisasjon for gassingsprodukter | 925\n| Gjennomføring av nettbasert autorisasjonskurs, nettbasert eksamen og utstedelse av autorisasjonsbevis for kjøp og bruk av plantevernmidler | 925\n| Brukstillatelse for vaksiner | 1 850\n| DUS-test gjennomført i utlandet | 925\n| Kopi av DUS-test bestilt fra utenlandsk prøveinstitusjon[4] | 3 800\n| Behandling av søknad om grenseverdier for restmengder av plantevernmidler i næringsmidler og fôrvarer | 3 700"
+       "tekst": "| Andre særskilte ytelser: | Gebyr\n| Innmelding i kontrollordningen og utstedelse av økologisertifikat for økologisk produksjon, foredling, omsetning eller import[2] | 1 910\n| Avvikling av eksamen/utstedelse av autorisasjonsbevis for kjøp og bruk av plantevernmidler[3] – Kurs i regi av statsforvalteren/kommune | 260\n| Avvikling av eksamen/utstedelse av tilleggsautorisasjon for kjøp og bruk av gnagermidler[3] – Kurs i regi av statsforvalteren/kommune | 260\n| Utstedelse av autorisasjon for gassingsprodukter | 955\n| Gjennomføring av nettbasert autorisasjonskurs, nettbasert eksamen og utstedelse av autorisasjonsbevis for kjøp og bruk av plantevernmidler | 955\n| Brukstillatelse for vaksiner | 1 910\n| DUS-test gjennomført i utlandet | 955\n| Kopi av DUS-test bestilt fra utenlandsk prøveinstitusjon[4] | 3 915\n| Behandling av søknad om grenseverdier for restmengder av plantevernmidler i næringsmidler og fôrvarer | 3 820"
+      },
+      {
+       "type": "endring",
+       "tekst": "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
       }
      ]
     }
@@ -646,7 +729,11 @@
      "innhold": [
       {
        "type": "tekst",
-       "tekst": "| Tjeneste | Beskrivelse | Gebyr\n| Godkjenning av aktivt stoff, beskyttende middel eller synergist | Søknad er sendt inn av flere søkere som samarbeider om nødvendig dokumentasjon | 8 625 400\n| Søknad er sendt inn av én søker | 5 750 270\n| Søknad om endring i godkjenning | 255 570\n| Medrapportør aktivt stoff, beskyttende middel eller synergist\n(Maksimale satser, må avregnes ift. arbeidsfordeling mellom rapportør og medrapportør) | Søknad er sendt inn av flere søkere som samarbeider om nødvendig dokumentasjon | 4 312 695\n| Søknad er sendt inn av én søker | 2 875 135\n| Medrapportering som påbegynnes etter at rapporterende lands vurdering er oversendt EFSA | 4 422 245"
+       "tekst": "| Tjeneste | Beskrivelse | Gebyr\n| Godkjenning av aktivt stoff, beskyttende middel eller synergist | Søknad er sendt inn av flere søkere som samarbeider om nødvendig dokumentasjon | 8 884 160\n| Søknad er sendt inn av én søker | 5 922 780\n| Søknad om endring i godkjenning | 263 235\n| Medrapportør aktivt stoff, beskyttende middel eller synergist\n(Maksimale satser, må avregnes ift. arbeidsfordeling mellom rapportør og medrapportør) | Søknad er sendt inn av flere søkere som samarbeider om nødvendig dokumentasjon | 4 442 075\n| Søknad er sendt inn av én søker | 2 961 390\n| Medrapportering som påbegynnes etter at rapporterende lands vurdering er oversendt EFSA | 4 554 910"
+      },
+      {
+       "type": "endring",
+       "tekst": "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
       }
      ]
     },
@@ -658,7 +745,11 @@
      "innhold": [
       {
        "type": "tekst",
-       "tekst": "| Tjeneste | Beskrivelse | Gebyr | Redusert gebyr § 2-2 bokstav\n| a. | b.\n| Godkjenning av preparater\n(Førstegangs­vurderinger og revurderinger) | Norge er saksbehandlende land i sonen | 498 345 | |\n| Tillegg for flere aktive stoffer | 63 895 | |\n| Tillegg for ekvivalensbedømming | 15 335 | |\n| Tillegg for preparat som inneholder GM-mikroorganismer | 76 675 | |\n| | Norge er berørt land i sonen – saken behandles av annet land\n(Nasjonal godkjenning) | 230 005 | |\n| Tillegg for preparat som inneholder GM-mikroorganismer | 76 675 | |\n| | Norge er saksbehandlende land for preparat som vurderes for hele EØS-området (preparater for bruk i veksthus, beisemiddel m.m.) | 562 250 | |\n| Tillegg for flere aktive stoffer | 63 895 | |\n| Tillegg for ekvivalensbedømming | 15 335 | |\n| | Norge er saksbehandlende land for lavrisikopreparat | 74 110 | |\n| Tillegg for flere aktive stoffer | 63 895 | |\n| Tillegg for ekvivalensbedømming | 15 335 | |\n| | Nasjonal godkjenning av hjelpestoff (adjuvant) | 74 110 | |\n| | Nasjonal godkjenning av lavrisikopreparat (Norge er berørt land) | 10 855 | |\n| | Norge er saksbehandlende land når dyrkingsareal er under 30 000 dekar i sonen | 74 110 | |\n| | Nasjonal godkjenning når dyrkingsareal er under 30 000 dekar i sonen (Norge er berørt land) | 10 855 | |\n| | Gjensidig godkjenning – preparatet er godkjent i samme sone og aktivt stoff er tidligere godkjent i Norge | 230 005 | 46 000 | 10 215\n| | Gjensidig godkjenning – preparatet er godkjent i annen sone og aktivt stoff er tidligere godkjent i Norge | 255 570 | 51 115 | 10 215\n| | Gjensidig godkjenning – preparatet er kun vurdert etter direktiv 91/414/EØF og aktivt stoff er tidligere godkjent i Norge | 255 570 | 51 115 | 10 215\n| | Gjensidig godkjenning – tilleggsgebyr når aktivt stoff ikke tidligere er godkjent i Norge | 63 895 | |\n| | Gjensidig godkjenning – lavrisikopreparat | 10 855 | |\n| | Gjensidig godkjenning – preparat til små arealer (mindre enn 10 000 dekar dyrkingsareal i Norge) | 10 855 | |\n| Endring av preparatgodkjenning | Norge er saksbehandlende land – endringen dekkes ikke av tidligere risikovurdering | 217 230 | 43 445 | 10 215\n| | Nasjonal godkjenning (Norge er berørt land i sonen – endringen gjøres etter saksbehandlende lands konklusjon) – endringen dekkes ikke av tidligere risikovurdering | 140 565 | 28 115 | 10 215\n| | Endringen dekkes av tidligere risikovurdering og medfører merarbeid for Norge | 115 005 | 23 000 | 10 215\n| | Endringer for lavrisikopreparat som medfører merarbeid for Norge | 10 855 | |\n| | Endringer for preparat til dyrkingsareal under 30 000 dekar i sonen som medfører merarbeid for Norge | 10 855 | |\n| | Endring av tilvirkningsprosess eller plass o.l. (ekvivalensbedømming) som medfører merarbeid for Norge. | 25 560 | |\n| | Endring av preparatsammensetning som medfører merarbeid for Norge | 25 560 | |\n| | Andre endringer av administrativ art (f.eks. produktnavn) som medfører merarbeid for Norge | 10 215 | |\n| Dispensasjoner | Nødssituasjon som gjelder plantehelse | 2 550 | |\n| Forskning og utvikling | 2 550 | |\n| Godkjenning av parallellhandel | Preparatet er godkjent i et annet land i EØS-området og er identisk med et som alt er på markedet i Norge | 25 560 | |\n| Utvidet preparatgodkjenning | Utvidelse av allerede godkjent preparat til bruk på vekst som dyrkes på lite areal eller til bruk ved et eksepsjonelt behov i vekst som dyrkes i større omfang. | 10 855 | |\n| Endring av pågående søknad | Tillegg for endring av en pågående søknad, når endringen krever ny vurdering av de ensartede prinsippene (f.eks. bruksutvidelse, endret dose eller påføringsmetode). | 63 895 | |\n| Godkjenning av makroorganisme | Nasjonal godkjenning etter nasjonale regler | 7 100 | |"
+       "tekst": "| Tjeneste | Beskrivelse | Gebyr | Redusert gebyr § 2-2 bokstav\n| a. | b.\n| Godkjenning av preparater (Førstegangsvurderinger og revurderinger) | Norge er saksbehandlende land i sonen | 513 295 | |\n| Tillegg for flere aktive stoffer | 65 810 | |\n| Tillegg for ekvivalensbedømming | 15 795 | |\n| Tillegg for preparat som inneholder GM-mikroorganismer | 78 975 | |\n|\n| Norge er berørt land i sonen – saken behandles av annet land (Nasjonal godkjenning) | 236 905 | |\n| Tillegg for preparat som inneholder GM-mikroorganismer | 78 975 | |\n|\n| Norge er saksbehandlende land for preparat som vurderes for hele EØS-området (preparater for bruk i veksthus, beisemiddel m.m.) | 579 120 | |\n| Tillegg for flere aktive stoffer | 65 810 | |\n| Tillegg for ekvivalensbedømming | 15 795 | |\n|\n| Norge er saksbehandlende land for lavrisikopreparat | 76 335 | |\n| Tillegg for flere aktive stoffer | 65 810 | |\n| Tillegg for ekvivalensbedømming | 15 795 | |\n| | Nasjonal godkjenning av hjelpestoff (adjuvant) | 76 335 | |\n| | Nasjonal godkjenning av lavrisikopreparat (Norge er berørt land) | 11 180 | |\n| | Norge er saksbehandlende land når dyrkingsareal er under 30 000 dekar i sonen | 76 335 | |\n| | Nasjonal godkjenning når dyrkingsareal er under 30 000 dekar i sonen (Norge er berørt land) | 11 180 | |\n| | gjensidig godkjenning – preparatet er godkjent i samme sone og aktivt stoff er tidligere godkjent i Norge | 236 905 | 47 380 | 10 520\n| | Gjensidig godkjenning – preparatet er godkjent i annen sone og aktivt stoff er tidligere godkjent i Norge | 263 240 | 52 650 | 10 520\n| | Gjensidig godkjenning – preparatet er kun vurdert etter direktiv 91/414/EØF og aktivt stoff er tidligere godkjent i Norge | 263 240 | 52 650 | 10 520\n| | Gjensidig godkjenning – tilleggsgebyr når aktivt stoff ikke tidligere er godkjent i Norge | 65 810 | |\n| | Gjensidig godkjenning – lavrisikopreparat | 11 180 | |\n| | Gjensidig godkjenning – preparat til små arealer (mindre enn 10 000 dekar dyrkingsareal i Norge) | 11 180 | |\n| Endring av preparatgodkjenning | Norge er saksbehandlende land – endringen dekkes ikke av tidligere risikovurdering | 223 745 | 44 750 | 10 520\n| | Nasjonal godkjenning (Norge er berørt land i sonen – endringen gjøres etter saksbehandlende lands konklusjon) – endringen dekkes ikke av tidligere risikovurdering | 144 780 | 28 960 | 10 520\n| | Endringen dekkes av tidligere risikovurdering og medfører merarbeid for Norge | 118 455 | 23 690 | 10 520\n| | Endringer for lavrisikopreparat som medfører merarbeid for Norge | 11 180 | |\n| | Endringer for preparat til dyrkingsareal under 30 000 dekar i sonen som medfører merarbeid for Norge | 11 180 | |\n| | Endring av tilvirkningsprosess eller plass o.l. (ekvivalensbedømming) som medfører merarbeid for Norge. | 26 325 | |\n| | Endring av preparatsammensetning som medfører merarbeid for Norge | 26 325 | |\n| | Andre endringer av administrativ art (f.eks. produktnavn) som medfører merarbeid for Norge | 10 520 | |\n| Dispensasjoner | Nødssituasjon som gjelder plantehelse | 2 625 | |\n| Forskning og utvikling | 2 625 | |\n| Godkjenning av parallellhandel | Preparatet er godkjent i et annet land i EØS-området og er identisk med et som alt er på markedet i Norge | 26 325 | |\n| Utvidet preparatgodkjenning | Utvidelse av allerede godkjent preparat til bruk på vekst som dyrkes på lite areal eller til bruk ved et eksepsjonelt behov i vekst som dyrkes i større omfang. | 11 180 | |\n| Endring av pågående søknad | Tillegg for endring av en pågående søknad, når endringen krever ny vurdering av de ensartede prinsippene (f.eks. bruksutvidelse, endret dose eller påføringsmetode). | 65 810 | |\n| Godkjenning av makroorganisme | Nasjonal godkjenning etter nasjonale regler | 7 315 | |"
+      },
+      {
+       "type": "endring",
+       "tekst": "Endret ved forskrift 17 des 2026 nr. 3161 (i kraft 1 jan 2027)."
       }
      ]
     }
@@ -680,7 +771,7 @@
   },
   {
    "nr": "4",
-   "tekst": "Gebyret er fastsatt iht. internasjonale avtaler."
+   "tekst": "Gebyret er fastsatt iht. internasjonale avtaler"
   }
  ]
 }

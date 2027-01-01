@@ -10,11 +10,11 @@
   "Bolig- og bygningsavdelingen"
  ],
  "ikraft": "2020-01-01",
- "siste_endring_ikraft": "2025-02-17",
+ "siste_endring_ikraft": "2027-01-01",
  "sist_endret_ved": [
   {
-   "ref": "forskrift/2025-02-17-233",
-   "tekst": "forskrift/2025-02-17-233"
+   "ref": "forskrift/2026-12-18-3016",
+   "tekst": "forskrift/2026-12-18-3016 fra 2027-01-01"
   }
  ],
  "endrer": "forskrift/1995-12-20-1135\nforskrift/2004-12-22-1758\nforskrift/2014-03-12-273\nforskrift/2015-12-21-1851",
@@ -35,9 +35,8 @@
  ],
  "kunngjort": "2019-11-22 14:45",
  "siste_rettelse": "2023-08-10 (matematisk formel tilpasset universell utforming)",
- "korttittel": "Forskrift om lån fra Husbanken",
  "tittel": "Forskrift om lån fra Husbanken",
- "annet": "Hjemmel: Fastsatt av Kommunal- og moderniseringsdepartementet 18. november 2019 med hjemmel i lov 29. mai 2009 nr. 30 om Husbanken § 1, § 8 og § 10 til oppfølging av Stortingets budsjettvedtak.\nEndret ved forskrifter 1 des 2019 nr. 1639, 14 april 2020 nr. 795, 25 juni 2024 nr. 1318 (i kraft 1 juli 2024), 17 feb 2025 nr. 233.\nEndres ved forskrifter 15 des 2026 nr. 2878 (i kraft 1 jan 2027), 18 des 2026 nr. 3016 (i kraft 1 jan 2027).\nRettet 10.08.2023 (matematisk formel tilpasset universell utforming).",
+ "annet": "Hjemmel: Fastsatt av Kommunal- og moderniseringsdepartementet 18. november 2019 med hjemmel i lov 29. mai 2009 nr. 30 om Husbanken § 1, § 8 og § 10 til oppfølging av Stortingets budsjettvedtak.\nEndret ved forskrifter 1 des 2019 nr. 1639, 14 april 2020 nr. 795, 25 juni 2024 nr. 1318 (i kraft 1 juli 2024), 17 feb 2025 nr. 233, 15 des 2026 nr. 2878 (i kraft 1 jan 2027), 18 des 2026 nr. 3016 (i kraft 1 jan 2027).\nRettet 10.08.2023 (matematisk formel tilpasset universell utforming).",
  "refid": "forskrift/2019-11-18-1546",
  "eli": "/eli/forskrift/2019/11/18/1546",
  "url": "https://lovdata.no/dokument/SF/forskrift/2019-11-18-1546",
@@ -106,24 +105,24 @@
      "tittel": "Hvem som kan få lån",
      "ledd": [
       "Husbanken kan gi lån til boligkvalitet til enkeltpersoner, foretak, kommuner og fylkeskommuner.",
-      "Ved oppføring av bolig for salg kan utbyggeren søke om tilsagn om lånefinansiering. Kjøperen av boligen kan søke Husbanken om å få overta lånetilsagnet."
+      "Ved oppføring av boliger for salg og ved transformasjon av bygg til boliger for salg kan utbyggeren søke om tilsagn om lånefinansiering. Kjøperen av boligen kan søke Husbanken om å få overta lånetilsagnet."
      ],
      "endringer": [
-      "Endres ved forskrift 15 des 2026 nr. 2878 (i kraft 1 jan 2027)."
+      "Endret ved forskrift 15 des 2026 nr. 2878 (i kraft 1 jan 2027)."
      ]
     },
     {
      "type": "paragraf",
      "id": "kapittel-2-paragraf-3",
      "nummer": "§ 2-3",
-     "tittel": "Lån til oppføring av miljøvennlige boliger",
+     "tittel": "Lån til oppføring av klimavennlige boliger",
      "ledd": [
-      "Husbanken kan gi lån til oppføring av boliger med godt inneklima og miljøvennlige materialer og byggemetoder.",
-      "Minst tre av følgende forhold ved boligen og prosjektet må være oppfylt\na. Produkter som benyttes, kan maksimalt inneholde 0,1 vektprosent av spesifiserte helse- og miljøfarlige stoffer slik det fremgår av veilederen.\nb. Minimum 70 vektprosent av avfallet som oppstår dersom tiltaket overskrider 100 m2, og minimum 80 vektprosent av avfallet som oppstår dersom tiltaket overskrider 300 m2, skal sorteres i ulike avfallstyper og leveres til godkjent avfallsmottak eller direkte til gjenvinning.\nc. Boligen skal kunne endres uten store bygningsmessige inngrep. Rom før og etter endringen må tilfredsstille forskriftsmessige krav for rom til varig opphold. I tillegg må ett av følgende krav oppfylles\n1. minst ett rom skal utformes slik at det kan deles i to eller\n2. to rom kan slås sammen eller\n3. det er mulig å etablere en hybel der det er lagt til rette for eget bad og kjøkkenløsning.\nd. Minimum 25 areal-, volum- eller vektprosent av produkter innenfor utvalgte bygningsdeler skal ha miljødokumentasjon, slik det fremgår av veiledningen.\ne. Fossilt brensel kan ikke brukes til oppvarming og tørking av bygninger under oppføring.",
-      "Husbanken kan også gi lån til bygg som ikke oppfyller vilkårene i annet ledd, men som har Svanemerke-sertifikat eller BREEAM-NOR-sertifikat «Very good», «Excellent» eller «Outstanding»."
+      "Husbanken kan gi lån til oppføring av klimavennlige boliger. Det må foreligge klimagassregnskap utarbeidet etter byggteknisk forskrift § 17-1. Det må også foreligge dokumentasjon som viser at klimagassutslipp ikke overstiger grenseverdiene i tabellen under. Ved vurderingen av om grenseverdiene i tabellen er oppfylt, skal beregningsomfanget etter byggteknisk forskrift § 17-2 legges til grunn.\nTabell: Husbankens grenseverdier\n| Bygningskategori | Grenseverdier\n[kg CO2-ekv./m2 BTA]\n| Boligblokk | 266\n| Oppvarmet kjeller | 222\n| Uoppvarmet kjeller | 181\n| Småhusprosjekter på minimum 1000 m2 BTA | 176\n| Oppvarmet kjeller | 237\n| Uoppvarmet kjeller | 193\n| Småhusprosjekter under 1000 m2 BTA | 198\n| Oppvarmet kjeller | 266\n| Uoppvarmet kjeller | 217",
+      "For bygninger som består av flere bygningskategorier, skal det i samsvar med byggteknisk forskrift § 17-2 (3), beregnes en egen grenseverdi for klimagassutslipp som omfatter hele bygningen. Grenseverdien beregnes basert på arealvekting av grenseverdiene som gjelder for hver av bygningskategoriene.",
+      "Klimagassregnskap skal rapporteres gjennom regelverksplattformen Fellestjenester plan og bygg eller gjennom en annen egnet kanal, etter bestemmelse fra Husbanken – Bolig- og bygningsdirektoratet."
      ],
      "endringer": [
-      "Endret ved forskrift 1 des 2019 nr. 1639. Endres ved forskrift 15 des 2026 nr. 2878 (i kraft 1 jan 2027)."
+      "Endret ved forskrifter 1 des 2019 nr. 1639, 15 des 2026 nr. 2878 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -142,15 +141,14 @@
      "type": "paragraf",
      "id": "kapittel-2-paragraf-5",
      "nummer": "§ 2-5",
-     "tittel": "Lån til oppgradering av eksisterende bolig",
+     "tittel": "Lån til oppgradering av eksisterende boliger",
      "ledd": [
-      "Husbanken kan gi lån til oppgraderingsprosjekter som bidrar vesentlig til en mer energieffektiv og tilgjengelig boligmasse.",
-      "Husbanken skal som hovedregel kreve at oppgraderingsarbeidene har tiltak både innen energieffektivisering og tilgjengelighet. Husbanken kan gi lån til oppgradering av yttertak og lån til oppgradering av yttervegg inkludert vindu og dører. I tillegg til oppgradering av yttertak eller yttervegg må prosjektet inkludere oppgradering av felles trapperom eller to av følgende tiltak:\na. trinnfri atkomstvei\nb. oppgradering av inngangsdør eller inngangsparti\nc. overbygd inngangsparti med plass til vogn\nd. endret inngangsplan\ne. terskelfrie døråpninger\nf. tilgjengelig bad.",
-      "Husbanken kan også gi lån til omfattende og gode tiltak på ett av disse områdene. Dette gjelder\na. etterinstallering eller oppgradering av heis\nb. tilgjengelig og synlig inngangsparti\nc. tiltak som gjør at alle nødvendige boligfunksjoner er på inngangsplanet\nd. utbedring av baderom\ne. Enovas krav for oppgradering av bolig.",
-      "Før Husbanken kan gi lån til oppgradering, skal det gjøres en helhetlig vurdering av oppgraderingsbehov. Tiltak skal ikke hindre gjennomføring av andre viktige oppgraderingstiltak i fremtiden."
+      "Husbanken kan gi lån til oppgraderingstiltak som gir vesentlig mer tilgjengelige eller energieffektive boliger.",
+      "Godkjente prosjektkostnader per bolig må være på minimum 2 ganger grunnbeløpet i folketrygden (2 G). Lånet skal i all hovedsak gå til tiltak som gir energieffektivisering eller økt tilgjengelighet, men en begrenset andel av lånet kan likevel gå til andre tiltak som bidrar til en moderne standard.",
+      "Ved lån til energieffektivisering må søker oppfylle kravene i enten punkt a eller b:\na. forbedring av energikarakter: Boliger med energimerke C, D og E må oppnå minimum én karakter forbedring. Boliger med energikarakterene F og G må oppnå minimum to karakterer forbedring. Det gis bare lån til oppgradering av boliger som før oppgradering har energikarakter C eller dårligere.\nb. prosentvis energieffektivisering: Energieffektiviteten i boligene må forbedres med minimum 30 prosent. Beregningen skal baseres på levert energi grensesnitt etter NS 3031:2025 (kWh/m2/oppvarmet BRA per år)."
      ],
      "endringer": [
-      "Endres ved forskrift 15 des 2026 nr. 2878 (i kraft 1 jan 2027)."
+      "Endret ved forskrift 15 des 2026 nr. 2878 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -158,9 +156,14 @@
      "id": "kapittel-2-paragraf-6",
      "nummer": "§ 2-6",
      "tittel": "Lån til transformasjon av bygg til boliger",
-     "ledd": [],
+     "ledd": [
+      "Husbanken kan gi lån til transformasjon av bygg til boliger, med formål om å bidra til bedre utnyttelse av eksisterende bebyggelse og en sirkulær økonomi.",
+      "Husbanken krever at lånsøker:\na. fremlegger en mulighetsstudie og rapport fra forprosjekt, inkludert en sirkularitetsindeks og en byggteknisk analyse\nb. sannsynliggjør gjennom dokumentasjonen i bokstav a at prosjektet gir flere sentrumsnære boliger i et område med mangel på slike boliger\nc. sannsynliggjør gjennom dokumentasjonen i bokstav a at prosjektet gir en mer bærekraftig ressursutnyttelse sammenliknet med å rive bygget og bygge nytt.",
+      "Husbanken legger til grunn kommunens vurdering av om det kan gis unntak fra plan- og bygningsloven § 31-4.",
+      "Husbanken vurderer søknadene etter en skjønnsmessig helhetsvurdering. Ved vurderingen skal det særlig legges vekt på behovet for flere boliger i kommunen, fordelene ved tiltaket, økonomien i prosjektet og gjennomføringsevne."
+     ],
      "endringer": [
-      "Tilføyes ved forskrift 15 des 2026 nr. 2878 (i kraft 1 jan 2027)."
+      "Tilføyd ved forskrift 15 des 2026 nr. 2878 (i kraft 1 jan 2027)."
      ]
     }
    ]
@@ -265,10 +268,10 @@
      "nummer": "§ 5-1",
      "tittel": "Formålet med lånet",
      "ledd": [
-      "Startlån skal bidra til at personer med langvarige boligfinansieringsproblemer kan skaffe seg en egnet bolig og beholde den."
+      "Startlån har som hovedformål å bidra til at personer med langvarige boligfinansieringsproblemer kan skaffe seg en egnet bolig og beholde den. Startlån skal være et supplement til boligfinansiering gjennom ordinære kredittinstitusjoner."
      ],
      "endringer": [
-      "Endres ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
+      "Endret ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -277,12 +280,14 @@
      "nummer": "§ 5-2",
      "tittel": "Hvem kan få startlån",
      "ledd": [
-      "Husbanken gir lån til kommuner for videre utlån av startlån til enkeltpersoner.",
-      "Kommunen kan gi startlån til personer som ikke får lån eller tilstrekkelig lånebeløp i ordinære kredittinstitusjoner. Bestemmelsene i kapittel 7 og 8 gjelder tilsvarende for kommunen med mindre annet er fastsatt.",
-      "Søkeren må ha evne til å betjene lånet over tid og fortsatt ha nødvendige midler igjen til livsopphold."
+      "Husbanken gir lån til kommuner for videre utlån av startlån til enkeltpersoner. Det kan ikke settes absolutte aldersgrenser for mottakere av startlån.",
+      "Kommunen kan etter en behovsprøving gi startlån til personer som ikke får lån eller tilstrekkelig lånebeløp i ordinære kredittinstitusjoner. I tillegg må søkeren forventes å ha langvarige problemer med å finansiere eid bolig. I denne vurderingen skal kommunen legge vekt på om søkeren har benyttet muligheten til sparing innenfor de økonomiske mulighetene søkerens inntekter og utgifter til nødvendig livsopphold gir.",
+      "Søkeren må ha evne til å betjene lånet over tid og fortsatt ha nødvendige midler igjen til livsopphold. Utenom boligfinansieringen kan kommunen sette av en hensiktsmessig størrelse til egenkapital. Startlån skal tildeles etter en behovsprøving, hvor søkere med størst behov blir prioritert. Kommunen må overholde kredittvurderingsplikten i finansavtaleloven § 5-2.",
+      "Selv om vilkårene i andre ledd ikke er oppfylt, kan kommunen gi startlån i alle disse situasjonene\na. husstanden har barn eller særlige sosiale eller helsemessige utfordringer, og hensynet til å sikre en trygg, god og stabil bosituasjon innen kort tid taler for det\nb. husstanden har problemer med å dekke boutgiftene i eid bolig, og refinansiering med startlån kan bidra til at husstanden kan bli boende i boligen sin\nc. søkers boligsituasjon og/eller det lokale boligmarkedet hindrer mulighetene til å rekruttere eller beholde arbeidskraft\nd. lånet bidrar til bedre utnyttelse av kommunalt disponerte boliger.",
+      "Kommunen må åpne for unntak. Aktuelle unntakstilfeller kan være at husstanden er i en akutt bosituasjon, at husstanden gjennom jobb eller familie har tilknytning til kommunen eller at noen av unntakene i § 5-2 fjerde ledd kommer til anvendelse. Det skal gjøres en individuell vurdering i hver sak."
      ],
      "endringer": [
-      "Endres ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
+      "Endret ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -291,26 +296,25 @@
      "nummer": "§ 5-3",
      "tittel": "Hva det kan gis lån til",
      "ledd": [
-      "Kommunen kan gi lån til\na. kjøp av bolig\nb. utbedring og tilpasning av bolig\nc. oppføring av ny bolig\nd. refinansiering av dyre lån dersom det bidrar til at husstanden kan bli boende i boligen.",
-      "Boligen skal være egnet for husstanden, nøktern og rimelig sammenliknet med prisnivået på stedet.",
-      "Kommunen kan bruke startlånet til å fullfinansiere boligen eller som topplån der private eller Husbanken gir grunnfinansiering. Kommunen skal vurdere om samfinansiering kan oppnås."
+      "Kommunen kan gi lån til\na. kjøp av bolig, inkludert nødvendige etableringskostnader\nb. utbedring og tilpasning av bolig\nc. oppføring av ny bolig\nd. refinansiering av dyre lån dersom det bidrar til at husstanden kan bli boende i boligen.",
+      "Startlån kan ikke gis som byggelån.",
+      "Kommunen kan bruke startlånet til å fullfinansiere boligen eller som topplån der private eller Husbanken gir grunnfinansiering. Kommunen skal vurdere om samfinansiering kan oppnås.",
+      "Boligen skal være egnet for husstanden, nøktern og rimelig sammenliknet med prisnivået på stedet."
      ],
      "endringer": [
-      "Endres ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
+      "Endret ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
      ]
     },
     {
      "type": "paragraf",
      "id": "kapittel-5-paragraf-4",
      "nummer": "§ 5-4",
-     "tittel": "Tildeling av startlån",
+     "tittel": "Prioriteringer",
      "ledd": [
-      "Startlån skal tildeles etter en behovsprøving. I vurderingen skal kommunen legge vekt på om søkeren\na. forventes å ha langvarige problemer med å finansiere eid bolig og\nb. har benyttet muligheten til sparing innenfor de økonomiske mulighetene søkerens inntekter og nødvendige utgifter til livsopphold gir.",
-      "Selv om vilkårene i første ledd ikke er oppfylt kan kommunen gi startlån i alle disse situasjonene\na. husstanden har barn eller særlige sosiale eller helsemessige utfordringer, og hensynet til å sikre en trygg, god og stabil bosituasjon innen kort tid taler for det\nb. husstanden har problemer med å dekke boutgiftene, og refinansiering med startlån kan bidra til at husstanden kan bli boende i boligen sin\nc. boligsituasjonen hindrer mulighetene til å opprettholde et arbeidsforhold, eller hindrer utvikling av det lokale næringslivet\nd. lånet bidrar til bedre utnyttelse av kommunalt disponerte boliger.",
       "Departementet kan gi ytterligere føringer for tildeling av startlånet."
      ],
      "endringer": [
-      "Endres ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
+      "Endret ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -318,9 +322,15 @@
      "id": "kapittel-5-paragraf-5",
      "nummer": "§ 5-5",
      "tittel": "Nedbetalingsvilkår",
-     "ledd": [],
+     "ledd": [
+      "Lån til kommuner som skal lånes ut videre som startlån, kan gis med inntil 50 års løpetid, jf. § 8-5.",
+      "Kommunen fastsetter nedbetalingsvilkårene i den enkelte sak. Kommunen skal vurdere hele handlingsrommet innenfor disse rammene:\na. Lån kan avdras som annuitets- eller serielån\nb. Renten beregnes og forfaller til betaling etterskuddsvis.\nc. Renter og avdrag skal betales i månedlige eller kvartalsvise terminer.\nd. Utgangspunktet for videreutlån er inntil 30 års løpetid. Kommunen kan i særlige tilfeller videreutlåne startlån med inntil 50 års løpetid.\ne. Lån kan gis med inntil åtte års avdragsfrihet.",
+      "Lån med inntil 50 års løpetid etter annet ledd bokstav d kan bare gis dersom:\na. det dokumenteres at låntaker har varig lav inntekt,\nb. det sannsynliggjøres at boligen tilfredsstiller husstandens behov over lang tid,\nc. det sannsynliggjøres at tilgjengelige private leieboliger i området er uegnede og/eller innebærer en betydelig høyere utgift på lang sikt enn det aktuelle startlånet og\nd. det dokumenteres at kommunen ikke anser det som økonomisk forsvarlig å gi et lån med kortere nedbetalingstid.",
+      "Vilkåret i bokstav a kan fravikes dersom husstanden har barn eller står i fare for å miste boligen, og husstanden kan dokumentere lav, forutsigbar inntekt. Vilkårene i bokstavene b og c kan også fravikes dersom husstanden står i fare for å miste boligen.",
+      "For startlån står kommunen fritt til å tilby gunstigere nedbetalingsvilkår i sine videreutlån enn lånevilkårene kommunen har for sine innlån fra Husbanken, så lenge kommunens nedbetalingsvilkår er i tråd med forskriften. Slike avtaler endrer ikke lånevilkårene som gjelder mellom kommunen og Husbanken."
+     ],
      "endringer": [
-      "Tilføyes ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
+      "Tilføyd ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -328,9 +338,12 @@
      "id": "kapittel-5-paragraf-6",
      "nummer": "§ 5-6",
      "tittel": "Virkemidler ved betalingsproblemer",
-     "ledd": [],
+     "ledd": [
+      "Kommunen kan fravike rente- og avdragsvilkårene på utbetalte lån i individuelle tilfeller. Ved midlertidige betalingsvansker kan Husbanken innvilge utsettelse med betaling av renter og avdrag. Avdrag kan legges til lånet.",
+      "For lånekunder med midlertidige betalingsvansker, kan kommuner gjøre om renter for inntil 2,5 år til tilleggslån. Rente- og avdragsvilkårene for tilleggslånet er de samme som for hovedlånet. Ved utsettelse av rente- og avdragsinnbetalinger skal lånet inklusive eventuelle tilleggslån være tilstrekkelig sikret. I særlige tilfeller kan kravet om tilstrekkelig pantesikkerhet fravikes."
+     ],
      "endringer": [
-      "Tilføyes ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
+      "Tilføyd ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -338,9 +351,13 @@
      "id": "kapittel-5-paragraf-7",
      "nummer": "§ 5-7",
      "tittel": "Sikkerhet for lånet og dekning av tap",
-     "ledd": [],
+     "ledd": [
+      "Startlån fra kommunen skal sikres med pant i boligen eller adkomstdokumenter til boligen. Lånet skal som hovedregel være sikret ved første prioritets pant i den bebygde eiendommen. Ved samfinansiering kan kommunen godta annen prioritets pant.",
+      "Ved startlån til oppføring av en bolig i et område av landet der private kredittinstitusjoner i liten grad finansierer nybygging, fordi markedsverdien av nybygde boliger gjennomgående er lavere enn byggekostnadene, kan kommunen gi fullfinansiering selv om eiendommen blir pantsatt utover eiendomsverdien.",
+      "Kommunene har tapsrisikoen for de første 25 prosent av gjenstående hovedstol samt forfalte renter og omkostninger før realisering av pant. Staten har tapsrisikoen for et eventuelt restbeløp etter realisering av pantet."
+     ],
      "endringer": [
-      "Tilføyes ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
+      "Tilføyd ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -348,9 +365,13 @@
      "id": "kapittel-5-paragraf-8",
      "nummer": "§ 5-8",
      "tittel": "Beregning av renter og gebyrer",
-     "ledd": [],
+     "ledd": [
+      "Renten på kommunens videreutlån av startlån kan maksimalt utgjøre husbankrenten beregnet etter § 8-2 tillagt inntil 0,25 prosentpoeng til dekning av faktiske administrative kostnader. Dersom det dokumenteres at de faktiske utgiftene til administrasjon og forvaltning av låneordningen overstiger 0,25 prosentpoeng, kan kommunene i tillegg kreve gebyr for inndekning av det overskytende beløpet. Kommunene står fritt til å tilby gunstigere rentevilkår for startlån. Slike avtaler endrer ikke lånevilkårene som gjelder mellom kommunen og Husbanken.",
+      "Kommunen kan sette begrensninger på hvor ofte og hvor mange ganger en kunde kan gå fra fast til flytende rente.",
+      "Ved betalingsmislighold gjelder lov 17. desember 1976 nr. 100 om renter ved forsinket betaling m.m. Kommunen kan begrense krav om forsinkelsesrenter på løpende og oppsagte lån."
+     ],
      "endringer": [
-      "Tilføyes ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
+      "Tilføyd ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -358,9 +379,15 @@
      "id": "kapittel-5-paragraf-9",
      "nummer": "§ 5-9",
      "tittel": "Over- og underkurs",
-     "ledd": [],
+     "ledd": [
+      "Ved førtidig tilbakebetaling av lån med fast rente og ved overgang fra fast til flytende rente i bindingsperioden, skal det beregnes over- eller underkurs etter finansavtaleloven § 2-10 (1), jf. finansavtaleforskriften § 2-1. Dette gjelder hvis ikke retten til over- og underkurs er fraveket i låneavtalen, jf. finansavtaleloven § 2-10 (2).",
+      "Det tas utgangspunkt i årlige effektive renter avrundet til én desimal før gebyrer, som er beregnet av Finansdepartementet og publisert på Husbankens nettsider. Den årlige effektive renten før gebyrer vil fremgå av kundens låneavtale.",
+      "Renten for en periode som er lik den gjenstående bindingstid, beregnes ved å ta det veide gjennomsnittet av renten for to tilsvarende lån med en kortere og lengre rentebindingstid som ligger nærmest gjenværende bindingstid på lånet som innfris. Ved kortere gjenstående bindingstid enn tre år benyttes den flytende renten og den faste treårsrenten.",
+      "Ved førtidig tilbakebetaling av et lån skal det tas utgangspunkt i de tilbud for årlige effektive renter for flytende og fast rente før gebyrer, som gjelder på innfrielsesdatoen. Skulle det ikke foreligge noe tilbud om rentebinding på innfrielsesdatoen, brukes siste tilbud om fastrente.",
+      "Ved overgang fra fast til flytende rente på et lån skal det tas utgangspunkt i de tilbud for årlige effektive renter for flytende og fast rente før gebyr, som på avtaletidspunktet vil være gjeldende renter fra første dag i neste måned."
+     ],
      "endringer": [
-      "Tilføyes ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
+      "Tilføyd ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -368,9 +395,12 @@
      "id": "kapittel-5-paragraf-10",
      "nummer": "§ 5-10",
      "tittel": "Søknadsløsning og dokumentasjon",
-     "ledd": [],
+     "ledd": [
+      "Ved søknad om startlån skal Husbankens søknadsløsning benyttes. Søkere som av ulike årsaker sender inn en søknad på papir, skal bli hjulpet videre med søknaden av kommunen. Søkeren kan la seg bistå av en medhjelper eller verge.",
+      "Lånsøker dokumenterer at vilkårene for tildeling av startlån er oppfylt ved å vedlegge den dokumentasjonen som følger av søknadsløsningen."
+     ],
      "endringer": [
-      "Tilføyes ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
+      "Tilføyd ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -378,9 +408,11 @@
      "id": "kapittel-5-paragraf-11",
      "nummer": "§ 5-11",
      "tittel": "Forsøk",
-     "ledd": [],
+     "ledd": [
+      "Husbanken og kommunen kan i forsøk godkjent etter § 1-3 gjøre avvik fra bestemmelser i denne forskriften. For aktuelle forsøkskommuner skal Husbanken spesifisere hvilke avvik som kan gjøres i hvert enkelt forsøk."
+     ],
      "endringer": [
-      "Tilføyes ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
+      "Tilføyd ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -388,9 +420,12 @@
      "id": "kapittel-5-paragraf-12",
      "nummer": "§ 5-12",
      "tittel": "Klageadgang",
-     "ledd": [],
+     "ledd": [
+      "Det er klageadgang etter forvaltningslovens regler på kommunens vedtak om tildeling og utmåling av startlån og på avvisning og avslag på søknader om startlån.",
+      "Det er ikke klageadgang på Husbankens avgjørelse om startlån til kommuner."
+     ],
      "endringer": [
-      "Tilføyes ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
+      "Tilføyd ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -398,9 +433,13 @@
      "id": "kapittel-5-paragraf-13",
      "nummer": "§ 5-13",
      "tittel": "Oppfølging, kontroll og rapportering",
-     "ledd": [],
+     "ledd": [
+      "Kommunene skal innhente og kontrollere opplysninger som er nødvendige for å behandle søknader om startlån og ved utbetaling av startlån.",
+      "Kommunen kan be om ytterligere opplysninger som er nødvendig for å behandle søknaden og innhente opplysninger fra andre myndigheter.",
+      "Kommunene skal rapportere til Husbanken om bruken av midlene til startlån, i samsvar med bestemmelser fastsatt av Husbanken."
+     ],
      "endringer": [
-      "Tilføyes ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
+      "Tilføyd ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -408,9 +447,12 @@
      "id": "kapittel-5-paragraf-14",
      "nummer": "§ 5-14",
      "tittel": "Veileder",
-     "ledd": [],
+     "ledd": [
+      "Husbanken kan fastsette nærmere veileder om beregning av tap som staten skal dekke, og om saksbehandling og administrering av startlån.",
+      "Kommunene kan fastsette egne retningslinjer i samsvar med forskriften. Det må åpnes opp for unntak fra de kommunale retningslinjene for å sikre at det kan gjøres individuelle vurderinger i hver sak. Kommunale retningslinjer skal sendes Husbanken til orientering."
+     ],
      "endringer": [
-      "Tilføyes ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
+      "Tilføyd ved forskrift 18 des 2026 nr. 3016 (i kraft 1 jan 2027)."
      ]
     }
    ]

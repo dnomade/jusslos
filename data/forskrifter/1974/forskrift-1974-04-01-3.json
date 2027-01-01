@@ -11,11 +11,11 @@
  ],
  "kunngjort_i": "I 1974 300",
  "ikraft": "1974-05-15",
- "siste_endring_ikraft": "2022-09-28",
+ "siste_endring_ikraft": "2027-01-01",
  "sist_endret_ved": [
   {
-   "ref": "forskrift/2022-09-28-1672",
-   "tekst": "forskrift/2022-09-28-1672"
+   "ref": "forskrift/2026-12-02-2751",
+   "tekst": "forskrift/2026-12-02-2751 fra 2027-01-01"
   }
  ],
  "gjelder_for": "Norge",
@@ -39,7 +39,7 @@
  ],
  "korttittel": "Forskrift om trafikktrygd",
  "tittel": "Forskrift om trafikktrygd m.v.",
- "annet": "Hjemmel: Fastsatt av Samferdselsdepartementet 1 april 1974 med hjemmel i bilansvarsloven § 17, § 19 og § 21.\nEØS-henvisninger: Jf EØS-avtalen vedlegg IX kap. I nr. 2 (direktiv 90/618/EØF), nr. 8 – 10 (direktiv 72/166/EØF, direktiv 84/5/EØF og direktiv 90/232/EØF), nr. 10a (direktiv 2000/26/EF), nr. 8a (vedtak 2003/564/EF), nr. 7-10 og 10a (direktiv 2005/14/EF).\nEndret ved forskrifter 12 sep 1974, 3 okt 1974, 22 feb 1979 nr. 6, 24 juli 1981, 26 april 1990 nr. 345, 12 mai 1993 nr. 342, 29 nov 1993 nr. 1072, 16 juni 1995 nr. 562, 24 juni 2002 nr. 711, 29 nov 2002 nr. 1337, 6 mai 2004 nr. 710, 22 juni 2007 nr. 700, 18 des 2009 nr. 1726, 23 feb 2018 nr. 269, 10 april 2018 nr. 550, 19 des 2019 nr. 2053 (i kraft 1 jan 2020), 30 okt 2020 nr. 2184, 18 mars 2022 nr. 415 (i kraft 12 sep 2022), 28 sep 2022 nr. 1672.\nEndres ved forskrift 2 des 2026 nr. 2751 (i kraft 1 jan 2027).",
+ "annet": "Hjemmel: Fastsatt av Samferdselsdepartementet 1 april 1974 med hjemmel i lov 3. februar 1961 om ansvar for skade som motorvogner gjer (bilansvarslova) § 17, § 19 og § 21.\nEØS-henvisninger: EØS-avtalens vedlegg IX kap. I nr. 2 (direktiv 90/618/EØF), nr. 8 (direktiv 2009/103/EF) og (EU) 2021/2118), nr. 8a (vedtak 2003/564/EF), nr. 8h (gjennomføringsforordning (EU) 2024/1855).\nEndret ved forskrifter 12 sep 1974, 3 okt 1974, 22 feb 1979 nr. 6, 24 juli 1981, 26 april 1990 nr. 345, 12 mai 1993 nr. 342, 29 nov 1993 nr. 1072, 16 juni 1995 nr. 562, 24 juni 2002 nr. 711, 29 nov 2002 nr. 1337, 6 mai 2004 nr. 710, 22 juni 2007 nr. 700, 18 des 2009 nr. 1726, 23 feb 2018 nr. 269, 10 april 2018 nr. 550, 19 des 2019 nr. 2053 (i kraft 1 jan 2020), 30 okt 2020 nr. 2184, 18 mars 2022 nr. 415 (i kraft 12 sep 2022), 28 sep 2022 nr. 1672, 2 des 2026 nr. 2751 (i kraft 1 jan 2027).",
  "refid": "forskrift/1974-04-01-3",
  "eli": "/eli/forskrift/1974/04/01/03",
  "url": "https://lovdata.no/dokument/SF/forskrift/1974-04-01-3",
@@ -109,17 +109,18 @@
    "nummer": "§ 1d",
    "tittel": null,
    "ledd": [
-    "Trafikkforsikringsforeningen anerkjennes som informasjonssenter i henhold til direktiv 2000/26/EF art. 5 og sentralorgan i henhold til direktiv 2005/14/EF art. 5.",
-    "Informasjonssenteret skal føre et register over, eller koordinere innsamling og formidling av, samt bistå berettigede personer med å få følgende opplysninger:\na. registreringsnummer på de motorvogner som er hjemmehørende i landet,\nb. polisenummeret på motorvognens trafikktrygd etter bilansvarslova § 15,\nc. dersom gyldigheten av trygden som nevnt i bokstav b er utløpt, datoen for trygdens opphør,\nd. – – –\ne. de motorvogner som er unntatt fra plikten til å ha ansvarsforsikring, jf. direktiv 72/166/EØF art. 4 bokstav a og bokstav b, og\nf. en oversikt over hvilke trygdelag som nevnt i § 1a som finnes og hvilke skaderepresentanter disse har utpekt etter § 1c.",
+    "Trafikkforsikringsforeningen anerkjennes som informasjonssenter og sentralorgan i henhold til direktiv 2009/103/EF artikkel 23.",
+    "Informasjonssenteret skal føre et register over, eller koordinere innsamling og formidling av, samt bistå berettigede personer med å få følgende opplysninger:\na. registreringsnummer på de motorvogner som er hjemmehørende i landet,\nb. polisenummeret på motorvognens trafikktrygd etter bilansvarslova § 15,\nc. dersom gyldigheten av trygden som nevnt i bokstav b er utløpt, datoen for trygdens opphør,\nd. de motorvogner som er unntatt fra plikten til å ha ansvarsforsikring, jf. direktiv 2009/103/EF artikkel 5,\ne. en oversikt over hvilke trygdelag som nevnt i § 1a som finnes og hvilke skaderepresentanter disse har utpekt etter § 1c.",
     "Opplysningene oppbevares i sju år etter at motorvognen er slettet fra kjøretøyregisteret eller etter trygdeavtalens opphør.",
     "I en periode på sju år etter uhellet har skadelidte rett til å få følgende opplysninger fra informasjonssenteret i den EØS-stat hvor skadelidte er bosatt, den EØS-stat hvor kjøretøyet er hjemmehørende eller den EØS-stat hvor uhellet fant sted:\na. trygdelagets navn og adresse,\nb. polisenummeret på trygden, og\nc. navn og adresse på trygdelagets skadebehandlingsrepresentant i den EØS-stat skadelidte er bosatt.",
     "Informasjonssenteret opplyser skadelidte om eierens, den sedvanlige førers eller den registrerte innehavers navn og adresse, dersom skadelidte har en berettiget interesse i å få disse opplysninger. Informasjonssenteret kan henvende seg til trygdelaget eller kjøretøyregisteret for å få disse opplysningene.",
     "Informasjonssenteret skal samarbeide med informasjonssentrene i de øvrige EØS-stater.",
-    "Forsikringstakeren har rett til når som helst å anmode om en erklæring om tredjemanns erstatningskrav i forbindelse med det eller de kjøretøyer som har vært dekket av forsikringsavtalen i det minste i løpet av de siste fem årene av avtaleforholdet, eller om fravær av slike krav. Trygdelaget eller informasjonsorganet skal stille denne erklæringen til rådighet for forsikringstakeren innen 15 dager fra anmodningen.",
-    "Sentralorganet skal treffe alle egnede tiltak for å lette de skadelidtes, deres forsikringsforetaks eller deres juridiske representanters tilgang til de grunnleggende opplysninger som er nødvendige for å behandle erstatningskrav. Disse grunnleggende opplysningene skal ved behov gjøres tilgjengelige i elektronisk form i et sentralt register og gjøres tilgjengelige for de berørte parter når de uttrykkelig anmoder om det."
+    "Forsikringstakeren har rett til når som helst å anmode om en erklæring om tredjemanns erstatningskrav i forbindelse med det eller de kjøretøyer som har vært dekket av forsikringsavtalen i det minste i løpet av de siste fem årene av avtaleforholdet, eller om fravær av erklæring om erstatningshistorikk. Trygdelaget eller informasjonsorganet skal stille denne erklæringen til rådighet for forsikringstakeren innen 15 dager fra anmodningen.",
+    "Sentralorganet skal treffe alle egnede tiltak for å lette de skadelidtes, deres forsikringsforetaks eller deres juridiske representanters tilgang til de grunnleggende opplysninger som er nødvendige for å behandle erstatningskrav. Disse grunnleggende opplysningene skal ved behov gjøres tilgjengelige i elektronisk form i et sentralt register og gjøres tilgjengelige for de berørte parter når de uttrykkelig anmoder om det.",
+    "EØS-avtalen vedlegg IX nr. 8h (gjennomføringsforordning (EU) 2024/1855 om fastsettelse av regler for anvendelsen av direktiv 2009/103/EF med hensyn til malen for erklæringen om erstatningshistorikk) gjelder som forskrift med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig."
    ],
    "endringer": [
-    "Tilføyd ved forskrift 24 juni 2002 nr. 711 (i kraft 1 jan 2003), endret ved forskrifter 22 juni 2007 nr. 700, 18 mars 2022 nr. 415 (i kraft 12 sep 2022). Endres ved forskrift 2 des 2026 nr. 2751 (i kraft 1 jan 2027)."
+    "Tilføyd ved forskrift 24 juni 2002 nr. 711 (i kraft 1 jan 2003), endret ved forskrifter 22 juni 2007 nr. 700, 18 mars 2022 nr. 415 (i kraft 12 sep 2022), 2 des 2026 nr. 2751 (i kraft 1 jan 2027)."
    ]
   },
   {
@@ -128,7 +129,7 @@
    "nummer": "§ 1e",
    "tittel": null,
    "ledd": [
-    "Trafikkforsikringsforeningen anerkjennes som erstatningsorgan i henhold til direktiv 2000/26/EF art. 6.",
+    "Trafikkforsikringsforeningen anerkjennes som erstatningsorgan i henhold til direktiv 2009/103/EF artikkel 24.",
     "Skadelidte kan fremme erstatningskrav overfor erstatningsorganet i de skadetilfeller som omfattes av § 1b dersom:\na. trygdelaget eller skadebehandlingsrepresentanten ikke har oppfylt sin plikt etter § 1c tredje ledd, eller\nb. trygdelaget ikke har utpekt skadebehandlingsrepresentant etter § 1c første ledd. Skadelidte kan i dette tilfellet ikke fremme krav overfor erstatningsorganet dersom de har fremmet erstatningskrav direkte overfor skadevolders trygdelag, og har mottatt et begrunnet svar innen tre måneder etter at kravet ble fremmet.",
     "De skadelidte kan imidlertid ikke fremme krav overfor erstatningsorganet dersom de har tatt rettslige skritt direkte mot forsikringsforetaket.",
     "Erstatningsorganet skal treffe tiltak innen to måneder etter at skadelidte fremsatte sitt erstatningskrav, men skal avslutte tiltakene hvis trygdelaget eller skadebehandlingsrepresentanten gir et begrunnet svar på erstatningskravet. Når denne to-månedersfristen er utløpt, skal erstatningsorganet fortsette å behandle skadelidtes krav uten hensyn til om trygdelaget eller dets skadebehandlingsrepresentant på dette tidspunktet oppfyller sin plikt etter § 1c tredje ledd.",
@@ -136,7 +137,7 @@
     "Dersom erstatningsorganet utbetaler erstatning til skadelidte, kan det kreve refusjon for det utbetalte erstatningsbeløp av erstatningsorganet i den EØS-stat hvor skadevolders trygdelag har sitt etablerte forretningssted. Sistnevnte erstatningsorgan trer da inn i skadelidtes rettigheter overfor skadevolderen eller dennes trygdelag, i den utstrekning erstatningsorganet i den EØS-stat hvor skadelidte er bosatt har utbetalt denne erstatning for skaden."
    ],
    "endringer": [
-    "Tilføyd ved forskrift 24 juni 2002 nr. 711 (i kraft 1 jan 2003). Endres ved forskrift 2 des 2026 nr. 2751 (i kraft 1 jan 2027)."
+    "Tilføyd ved forskrift 24 juni 2002 nr. 711 (i kraft 1 jan 2003), endret ved forskrift 2 des 2026 nr. 2751 (i kraft 1 jan 2027)."
    ]
   },
   {
@@ -171,9 +172,16 @@
    "id": "paragraf-9",
    "nummer": "§ 1h",
    "tittel": null,
-   "ledd": [],
+   "ledd": [
+    "Trafikkforsikringsforeningen har oppgaven som erstatningsorgan i tilfeller av insolvens i forsikringsforetak etter direktiv (EU) 2021/2118 artikkel 10a og artikkel 25a og har myndighet til å forhandle om og inngå slik avtale som nevnt i artikkel 10a nr. 13 og artikkel 25a nr. 13. Tidspunktet da forsikringsforetaket ble gjenstand for konkursbehandling, eller avvikling som definert i artikkel 268 nr. 1 bokstav d) i direktiv 2009/138/EF (Solvens II-direktivet) er avgjørende for når erstatningsorganets ansvar inntrer.",
+    "Skadelidte som fremmer et erstatningskrav etter bilansvarslova § 10a skal innen tre måneder motta et begrunnet erstatningstilbud eller et begrunnet avslag på kravet. Erstatningstilbud skal utbetales til den skadelidte uten unødvendig opphold, senest tre måneder etter at den skadelidte har akseptert det begrunnede erstatningstilbudet.",
+    "Trafikkforsikringsforeningen trer inn i sikredes krav mot forsikringsforetaket i den utstrekning kravene dekkes gjennom Trafikkforsikringsforeningen. Finansiering for ordningen følger av forskrift om gebyr for uforsikret motorvogn § 11 og bilansvarslova § 10a.",
+    "Trafikkforsikringsforeningen kan benytte gebyrinntektene for uforsikret motorvogn og gjøre krav mot forsikringsforetakene etter bilansvarslova § 10a. Trafikkforsikringsforeningen kan, dersom det er nødvendig for å sikre utbetaling til skadelidte, ta opp lån eller etablere kassekreditt. Vilkår og rammer for slik finansiering fastsettes av departementet.",
+    "Trafikkforsikringsforeningen kan basere sine utbetalinger på egen eller utkontraktert skadesaksbehandling eller den fordringsprøvelse som foregår i regi av et administrasjonsstyre oppnevnt av Finanstilsynet.",
+    "Dersom det insolvente forsikringsforetaket hører hjemme i et annet land enn Norge, kan Trafikkforsikringsforeningen kreve regress fra insolvensorganet i forsikringsforetakets hjemland."
+   ],
    "endringer": [
-    "Tilføyes ved forskrift 2 des 2026 nr. 2751 (i kraft 1 jan 2027)."
+    "Tilføyd ved forskrift 2 des 2026 nr. 2751 (i kraft 1 jan 2027)."
    ]
   },
   {

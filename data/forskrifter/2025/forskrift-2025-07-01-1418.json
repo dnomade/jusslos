@@ -10,11 +10,11 @@
   "Skattedirektoratet"
  ],
  "ikraft": "2026-01-01",
- "siste_endring_ikraft": "2026-02-10",
+ "siste_endring_ikraft": "2027-01-01",
  "sist_endret_ved": [
   {
-   "ref": "forskrift/2026-02-10-180",
-   "tekst": "forskrift/2026-02-10-180"
+   "ref": "forskrift/2026-12-21-3103",
+   "tekst": "forskrift/2026-12-21-3103 fra 2027-01-01"
   }
  ],
  "hjemmel": [
@@ -109,7 +109,7 @@
  ],
  "kunngjort": "2025-07-03 14:25",
  "tittel": "Forskrift om overgangsregler for innkrevingsloven og endringer i andre lover",
- "annet": "Hjemmel: Fastsatt av Skattedirektoratet 1. juli 2025 med hjemmel i lov 25. april 2025 nr. 12 om innkreving av statlige krav mv. (innkrevingsloven) § 40 tredje ledd, delegeringsvedtak 10. juni 2025 nr. 968 og delegeringsvedtak 12. juni 2025 nr. 1053.\nEndret ved forskrifter 10 des 2025 nr. 2487 (i kraft 1 jan 2026), 10 feb 2026 nr. 180.",
+ "annet": "Hjemmel: Fastsatt av Skattedirektoratet 1. juli 2025 med hjemmel i lov 25. april 2025 nr. 12 om innkreving av statlige krav mv. (innkrevingsloven) § 40 tredje ledd, delegeringsvedtak 10. juni 2025 nr. 968 og delegeringsvedtak 12. juni 2025 nr. 1053.\nEndret ved forskrifter 10 des 2025 nr. 2487 (i kraft 1 jan 2026), 10 feb 2026 nr. 180, 21 des 2026 nr. 3103 (i kraft 1 jan 2027).",
  "refid": "forskrift/2025-07-01-1418",
  "eli": "/eli/forskrift/2025/07/01/1418",
  "url": "https://lovdata.no/dokument/SF/forskrift/2025-07-01-1418",
@@ -127,12 +127,12 @@
      "tittel": "Skjæringstidspunktet for nytt regelverk om utlegg mv.",
      "ledd": [
       "(1) Nytt regelverk om utlegg mv. skal gjelde for saker der begjæring om utlegg, eller begjæring om fortsettelse etter tvangsfullbyrdelsesloven § 7-7 tredje ledd, er innregistrert av alminnelig namsmann etter at reglene er kommet til anvendelse for skyldneren etter nærmere bestemmelser fastsatt av Skattedirektoratet, jf. innkrevingsloven § 40, jf. kongelig resolusjon 10. juni 2025 nr. 968 og delegeringsvedtak 12. juni 2025 nr. 1053. For Innkrevingsmyndigheten er tilsvarende skjæringstidspunkt utsendelse av varsel om utlegg. Hvis det ikke er sendt et slikt varsel, er det tidspunktet Innkrevingsmyndigheten skal ta beslutning om utleggspant, utleggstrekk eller intet til utlegg som er skjæringstidspunktet.",
-      "(2) For saker hos kommunal namsmyndighet, samt saker om sikringstrekk etter gjeldsordningsloven § 3-3 og inntrekking etter dekningsloven § 2-11, gjelder nytt regelverk om utlegg mv. først fra det tidspunkt alminnelig namsmann eller Innkrevingsmyndigheten har etablert ett utleggstrekk mot skyldner etter nytt regelverk. Nytt regelverk gjelder likevel for alle saker om utlegg hos kommunal namsmyndighet hvor beslutning tas etter 31. desember 2026. Tilsvarende gjelder for avgjørelse om sikringstrekk eller inntrekking som tas etter 31. desember 2026.",
+      "(2) For saker hos kommunal namsmyndighet, samt saker om sikringstrekk etter gjeldsordningsloven § 3-3 og inntrekking etter dekningsloven § 2-11, gjelder nytt regelverk om utlegg mv. først fra det tidspunkt alminnelig namsmann eller Innkrevingsmyndigheten har etablert ett utleggstrekk mot skyldner etter nytt regelverk. Nytt regelverk gjelder likevel for alle saker om utlegg hos kommunal namsmyndighet hvor beslutning tas etter 31. august 2027. Tilsvarende gjelder for avgjørelse om sikringstrekk eller inntrekking som tas etter 31. august 2027.",
       "(3) Hvis det er en utleggssak under behandling hos alminnelig namsmann eller Innkrevingsmyndigheten etter nytt regelverk, skal andre utleggssaker mot samme skyldner som oppstår hos disse myndighetene mens saken er under behandling, også følge nytt regelverk.",
       "(4) Hvis det blir etablert ett utleggstrekk etter nytt regelverk før en annen pågående sak etter tidligere regelverk er avsluttet, skal beslutning om utleggstrekk i sistnevnte sak gjennomføres ved at kravet meldes inn i trekket etter innkrevingsloven § 23 andre ledd andre punktum, tvangsfullbyrdelsesloven §§ 2-17 eller 7-20 første ledd. Krav som meldes inn i trekket etter denne bestemmelsen skal behandles etter nytt regelverk."
      ],
      "endringer": [
-      "Endret ved forskrift 10 des 2025 nr. 2487 (i kraft 1 jan 2026)."
+      "Endret ved forskrifter 10 des 2025 nr. 2487 (i kraft 1 jan 2026), 21 des 2026 nr. 3103 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -354,9 +354,12 @@
      "type": "paragraf",
      "id": "kapittel-3-paragraf-5",
      "nummer": "§ 22",
-     "tittel": "Prioritet for regresskrav etter forskotteringsloven ved utleggstrekk",
+     "tittel": "Prioritet for tilbakekrevd bidrag mv. ved utleggstrekk",
      "ledd": [
-      "Folketrygdens regresskrav etter forskotteringsloven § 10 skal frem til og med 31. desember 2026 fortsatt ha prioritet etter dekningsloven § 2-8 første ledd bokstav a."
+      "Frem til 1. januar 2030 kan den forholdsmessige fordelingen mellom følgende krav med prioritet etter dekningsloven § 2-8 første ledd bokstav e skje basert på gjenstående beløp på fordelingstidspunktet:\n- tilbakekreving av for mye utbetalt bidragsforskudd etter forskotteringslova § 8\n- tilbakekreving av feilutbetalt bidrag etter bidragsinnkrevingsloven § 26\n- gebyr for fastsetting eller endring av bidrag etter forskrift om gebyr for offentlig fastsettelse av barnebidrag § 1."
+     ],
+     "endringer": [
+      "Endret ved forskrift 21 des 2026 nr. 3103 (i kraft 1 jan 2027)."
      ]
     },
     {

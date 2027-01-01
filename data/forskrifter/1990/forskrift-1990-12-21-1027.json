@@ -11,11 +11,11 @@
  ],
  "kunngjort_i": "I 1990 1161",
  "ikraft": "1991-01-01",
- "siste_endring_ikraft": "2022-04-01",
+ "siste_endring_ikraft": "2027-07-01",
  "sist_endret_ved": [
   {
-   "ref": "forskrift/2022-04-01-500",
-   "tekst": "forskrift/2022-04-01-500"
+   "ref": "forskrift/2026-11-27-2507",
+   "tekst": "forskrift/2026-11-27-2507 fra 2027-07-01"
   }
  ],
  "gjelder_for": "Norge",
@@ -28,7 +28,7 @@
  "siste_rettelse": "2022-04-04 (struktur)",
  "korttittel": "Forskrift om standardisert erstatning etter yforsl.",
  "tittel": "Forskrift om standardisert erstatning etter lov om yrkesskadeforsikring",
- "annet": "Hjemmel: Fastsatt ved Kronprinsreg.res. av 21. desember 1990 med hjemmel i lov 16. juni 1989 nr. 65 om yrkesskadeforsikring § 13 annet ledd. Fremmet av Justis- og politidepartementet.\nEndret ved forskrifter 21 des 2000 nr. 1364, 19 feb 2016 nr. 163, 1 april 2022 nr. 500.\nEndres ved forskrift 27 nov 2026 nr. 2507 (i kraft 1 juli 2027).\nRettelser: 04.04.2022 (struktur).",
+ "annet": "Hjemmel: Fastsatt ved Kronprinsreg.res. av 21. desember 1990 med hjemmel i lov 16. juni 1989 nr. 65 om yrkesskadeforsikring § 13 annet ledd. Fremmet av Justis- og politidepartementet.\nEndret ved forskrifter 21 des 2000 nr. 1364, 19 feb 2016 nr. 163, 1 april 2022 nr. 500, 27 nov 2026 nr. 2507 (i kraft 1 juli 2027).\nRettelser: 04.04.2022 (struktur).",
  "refid": "forskrift/1990-12-21-1027",
  "eli": "/eli/forskrift/1990/12/21/1027",
  "url": "https://lovdata.no/dokument/SF/forskrift/1990-12-21-1027",
@@ -97,10 +97,10 @@
      "tittel": "Påførte utgifter",
      "ledd": [
       "Påførte utgifter frem til oppgjørstidspunktet erstattes individuelt, jf skadeserstatningsloven § 3-1.",
-      "Skadelidte har krav på renter etter morarenteloven fra én måned etter at krav om dekning av en bestemt utgift er sendt til forsikringsselskapet."
+      "Skadelidte har krav på renter etter forsinkelsesrenteloven fra én måned etter at krav om dekning av en bestemt utgift er sendt til forsikringsselskapet."
      ],
      "endringer": [
-      "Endres ved forskrift 27 nov 2026 nr. 2507 (i kraft 1 juli 2027)."
+      "Endret ved forskrift 27 nov 2026 nr. 2507 (i kraft 1 juli 2027)."
      ]
     },
     {
@@ -110,10 +110,10 @@
      "tittel": "Framtidige utgifter",
      "ledd": [
       "Framtidige utgifter erstattes individuelt, jf skadeserstatningsloven § 3-1.",
-      "Engangserstatning for gjennomsnittlige framtidige årlige utgifter fastsettes slik:\n| Skadelidtes alder: |\n| under 35 år | – 21 ganger årlige utgifter\n| mellom 35 og 49 år | – 19 ganger årlige utgifter\n| mellom 50 og 59 år | – 16 ganger årlige utgifter\n| mellom 60 og 69 år | – 14 ganger årlige utgifter\n| over 70 år | –  8 ganger årlige utgifter"
+      "Engangserstatning for gjennomsnittlige framtidige årlige utgifter fastsettes slik:\n| Skadelidtes alder: |\n| under 35 år | – 41 ganger årlige utgifter\n| mellom 35 og 49 år | – 32 ganger årlige utgifter\n| mellom 50 og 59 år | – 23 ganger årlige utgifter\n| mellom 60 og 69 år | – 18 ganger årlige utgifter\n| over 70 år | – 9 ganger årlige utgifter"
      ],
      "endringer": [
-      "Endres ved forskrift 27 nov 2026 nr. 2507 (i kraft 1 juli 2027)."
+      "Endret ved forskrift 27 nov 2026 nr. 2507 (i kraft 1 juli 2027)."
      ]
     },
     {
@@ -123,10 +123,10 @@
      "tittel": "Tapt inntekt",
      "ledd": [
       "Tapt inntekt i tiden fram til oppgjørstidspunktet erstattes individuelt, jf skadeserstatningsloven § 3-1.",
-      "Skadelidte har krav på renter etter morarenteloven i tillegg til erstatningsbeløpet. Renten beregnes særskilt for hvert kalenderår. For inntektstap for et helt kalenderår regnes renten med utgangspunkt 1. juli dette året. Rente løper likevel tidligst fra én måned etter at melding om skadetilfellet er sendt til forsikringsselskapet."
+      "Skadelidte har krav på renter etter forsinkelsesrenteloven i tillegg til erstatningsbeløpet. Renten beregnes særskilt for hvert kalenderår. For inntektstap for et helt kalenderår regnes renten med utgangspunkt 1. juli dette året. Rente løper likevel tidligst fra én måned etter at melding om skadetilfellet er sendt til forsikringsselskapet."
      ],
      "endringer": [
-      "Endres ved forskrift 27 nov 2026 nr. 2507 (i kraft 1 juli 2027)."
+      "Endret ved forskrift 27 nov 2026 nr. 2507 (i kraft 1 juli 2027)."
      ]
     }
    ]
@@ -157,11 +157,11 @@
      "nummer": "§ 3-2",
      "tittel": "Grunnerstatning",
      "ledd": [
-      "Grunnerstatningen fastsettes slik:\n| Inntektsgrunnlaget for beregningen: | Grunnerstatning:\n| Til og med 7 G | 22 G\n| Over 7 G til og med 8 G | 24 G\n| Over 8 G til og med 9 G | 26 G\n| Over 9 G til og med 10 G | 28 G\n| Over 10 G | 30 G",
+      "Grunnerstatningen fastsettes slik:\n| Inntektsgrunnlaget for beregningen: | Grunnerstatning:\n| Til og med 7 G | 28 G\n| Over 7 G til og med 8 G | 31 G\n| Over 8 G til og med 9 G | 33 G\n| Over 9 G til og med 10 G | 35,5 G\n| Over 10 G | 38,5 G",
       "Fastsettelsen av inntektsgrunnlaget for beregningen skjer i forhold til G den 1. januar i det inntektsåret inntekten er opptjent."
      ],
      "endringer": [
-      "Endres ved forskrift 27 nov 2026 nr. 2507 (i kraft 1 juli 2027)."
+      "Endret ved forskrift 27 nov 2026 nr. 2507 (i kraft 1 juli 2027)."
      ]
     },
     {
@@ -205,10 +205,10 @@
      "nummer": "§ 4-1",
      "tittel": "Grunnerstatning",
      "ledd": [
-      "Grunnerstatningen fastsettes slik:\n| medisinsk invaliditet: | grunnerstatning:\n| 1. 15 – 24 % | 0,75 | G\n| 2. 25 – 34 % | 1 | G\n| 3. 35 – 44 % | 1,5 | G\n| 4. 45 – 54 % | 2 | G\n| 5. 55 – 64 % | 2,5 | G\n| 6. 65 – 74 % | 3 | G\n| 7. 75 – 84 % | 3,75 | G\n| 8. 85 – 100 % | 4,5 | G\n| 9. Skade som er betydelig større | |\n|  enn skade som gir grunnlag for | |\n|  invaliditetsgrad på 100 % | 5,5 | G"
+      "Grunnerstatningen fastsettes slik:\n| Medisinsk invaliditet | Grunnerstatning:\n| 1. 15 – 24 % | 1,3 G\n| 2. 25 – 34 % | 1,8 G\n| 3. 35 – 44 % | 2,7 G\n| 4. 45 – 54 % | 3,6 G\n| 5. 55 – 64 % | 4,5 G\n| 6. 65 – 74 % | 5,4 G\n| 7. 75 – 84 % | 6,7 G\n| 8. 85 – 100 % | 8,0 G\n| 9. Skade som er betydelig større enn skade som gir grunnlag for invaliditetsgrad på 100 % | 9,8 G"
      ],
      "endringer": [
-      "Endres ved forskrift 27 nov 2026 nr. 2507 (i kraft 1 juli 2027)."
+      "Endret ved forskrift 27 nov 2026 nr. 2507 (i kraft 1 juli 2027)."
      ]
     },
     {
@@ -252,15 +252,15 @@
      "nummer": "§ 6-1",
      "tittel": "Erstatning til ektefelle eller samboer",
      "ledd": [
-      "Erstatning til ektefelle eller samboer ved dødsfall er 15 G.",
+      "Erstatning til ektefelle eller samboer uten barn ved dødsfall er 16,5 G. Erstatning til ektefelle eller samboer med barn ved dødsfall er 21,5 G.",
       "En person anses ikke som ektefelle etter første ledd når det på dødsfallstidspunktet er avsagt dom for, eller gitt bevilling til separasjon eller skilsmisse. Dette gjelder selv om avgjørelsen ikke er rettskraftig eller endelig.",
       "Som samboer etter første ledd regnes\n- person som avdøde har levet sammen med i ekteskapslignende forhold hvis det i Folkeregisteret framgår at de to har hatt samme bolig de siste to årene, eller\n- person som hadde felles barn og felles bolig med avdøde.\nEn person regnes likevel ikke som samboer dersom det på dødsfallstidspunktet forelå forhold som var til hinder for at lovlig ekteskap kunne inngås.",
       "Dersom avdøde tjenestegjorde i en internasjonal operasjon på dødsfallstidspunktet, regnes samboer etter første ledd som person som den avdøde har levd sammen med i et ekteskapslignende forhold, og som ifølge Folkeregisteret har hatt samme bolig som den avdøde de siste ni månedene før utreisetidspunktet. Kravet om ni måneders samboerskap gjelder ikke dersom avdøde har felles barn med samboeren.",
       "For hvert år avdøde var over 46 år, reduseres erstatningen etter første ledd med 5 prosent, likevel ikke med mer enn 80 prosent.",
-      "Den erstatningsberettigede har krav på morarenter etter morarenteloven fra en måned etter at dødsfallet ble meldt til forsikringsselskapet."
+      "Den erstatningsberettigede har krav på renter etter forsinkelsesrenteloven fra en måned etter at dødsfallet ble meldt til forsikringsselskapet."
      ],
      "endringer": [
-      "Endret ved forskrifter 21 des 2000 nr. 1364, 1 april 2022 nr. 500. Endres ved forskrift 27 nov 2026 nr. 2507 (i kraft 1 juli 2027)."
+      "Endret ved forskrifter 21 des 2000 nr. 1364, 1 april 2022 nr. 500, 27 nov 2026 nr. 2507 (i kraft 1 juli 2027)."
      ]
     },
     {
@@ -269,13 +269,13 @@
      "nummer": "§ 6-2",
      "tittel": "Erstatning til barn ved tap av forsørger",
      "ledd": [
-      "Erstatningen fastsettes slik:\n| Barnets alder | Erstatning:\n| da forsørgeren døde: |\n| under 1 år | 6,5 | G\n| 1 år | 6 | G\n| 2 år | 6 | G\n| 3 år | 5,5 | G\n| 4 år | 5 | G\n| 5 år | 5 | G\n| 6 år | 4,5 | G\n| 7 år | 4 | G\n| 8 år | 4 | G\n| 9 år | 3,5 | G\n| 10 år | 3,5 | G\n| 11 år | 3 | G\n| 12 år | 2,5 | G\n| 13 år | 2,5 | G\n| 14 år | 2 | G\n| 15 år | 2 | G\n| 16 år | 1,5 | G\n| 17 år | 1,5 | G\n| 18 år | 1 | G\n| 19 år | 1 | G",
+      "Erstatningen fastsettes slik:\n| Barnets alder da forsørgeren døde: | Erstatning:\n| under 1 år | 8,2 G\n| 1 år | 7,5 G\n| 2 år | 7,5 G\n| 3 år | 6,7 G\n| 4 år | 6,1 G\n| 5 år | 6,1 G\n| 6 år | 5,3 G\n| 7 år | 4,7 G\n| 8 år | 4,7 G\n| 9 år | 4,0 G\n| 10 år | 4,0 G\n| 11 år | 3,4 G\n| 12 år | 2,8 G\n| 13 år | 2,8 G\n| 14 år | 2,2 G\n| 15 år | 2,2 G\n| 16 år | 1,5 G\n| 17 år | 1,5 G\n| 18 år | 1 G\n| 19 år | 1 G",
       "Erstatningen beregnes særskilt for hvert barn.",
       "Var avdøde eneforsørger, får barnet dobbelt så stor erstatning.",
-      "Den erstatningsberettigede har krav på morarenter etter morarenteloven fra én måned etter at dødsfallet ble meldt til forsikringsselskapet."
+      "Den erstatningsberettigede har krav på renter etter forsinkelsesrenteloven fra én måned etter at dødsfallet ble meldt til forsikringsselskapet."
      ],
      "endringer": [
-      "Endres ved forskrift 27 nov 2026 nr. 2507 (i kraft 1 juli 2027)."
+      "Endret ved forskrift 27 nov 2026 nr. 2507 (i kraft 1 juli 2027)."
      ]
     },
     {

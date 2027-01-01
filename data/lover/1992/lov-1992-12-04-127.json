@@ -7,8 +7,12 @@
   "Kultur- og likestillingsdepartementet"
  ],
  "ikraft": "1994-01-01, 1993-11-01",
- "siste_endring_ikraft": "2026-01-01",
+ "siste_endring_ikraft": "2027-01-01",
  "sist_endret_ved": [
+  {
+   "ref": "lov/2025-02-28-2",
+   "tekst": "lov/2025-02-28-2 fra 2027-01-01,"
+  },
   {
    "ref": "lov/2025-04-25-12",
    "tekst": "lov/2025-04-25-12 fra 2026-01-01"
@@ -373,9 +377,15 @@
      "id": "kapittel-2-paragraf-23",
      "nummer": "§ 2-22",
      "tittel": "Plikt til å investere i norskspråklige audiovisuelle verk (investeringsplikt)",
-     "ledd": [],
+     "ledd": [
+      "Tilbydere av audiovisuelle bestillingstjenester plikter å investere direkte i norske audiovisuelle verk et beløp som tilsvarer minst 4 pst. av årlig omsetning. Plikten gjelder også for tilbydere av audiovisuelle bestillingstjenester etablert i andre EØS-land som tilbyr audiovisuelle bestillingstjenester rettet mot et norsk publikum. Med omsetning menes tjenestetilbyderens brutto omsetning i Norge fra den audiovisuelle bestillingstjenesten eksklusiv merverdiavgift, blant annet omsetning fra abonnement, reklame, sponsing og produktplassering.",
+      "Første ledd gjelder ikke for\na. Norsk rikskringkasting AS\nb. tjenestetilbydere som har en årsomsetning på under to millioner euro eller dersom tjenesten har en seerandel på under en prosent av det norske markedet,\nc. tjenestetilbydere som ikke tilbyr spillefilm, dokumentarfilm, dramaserier og dokumentarserier.",
+      "Medietilsynet kan etter søknad fra tjenestetilbyder gi dispensasjon fra investeringsplikten når tjenestens art eller innhold tilsier at en slik forpliktelse vil være uforholdsmessig. Ved vurderingen skal det særlig tas hensyn til om forpliktelsen ikke vil være praktisk gjennomførbar eller rimelig.",
+      "Dersom en tilbyder av audiovisuelle bestillingstjenester investerer mer i et regnskapsår enn forpliktelsen som følger av første ledd, vil den overskytende investeringen kunne regnes inn i ett eller begge av de to påfølgende regnskapsårene.",
+      "Departementet kan gi forskrift om unntak fra investeringsplikten, om beregning av investeringsforpliktelsen og om rapporteringsplikt til Medietilsynet."
+     ],
      "endringer": [
-      "Tilføyes ved lov 28 feb 2025 nr. 2 (i kraft 1 jan 2027 iflg. res. 27 nov 2026 nr. 2510)."
+      "Tilføyd ved lov 28 feb 2025 nr. 2 (i kraft 1 jan 2027 iflg. res. 27 nov 2026 nr. 2510)."
      ]
     },
     {
@@ -383,9 +393,14 @@
      "id": "kapittel-2-paragraf-24",
      "nummer": "§ 2-23",
      "tittel": "Krav til direkte investeringer og norske audiovisuelle verk",
-     "ledd": [],
+     "ledd": [
+      "Direkte investeringer er investeringer i produksjon, kjøp av visningsrettigheter og tilsvarende i norske audiovisuelle verk. Kjøp av visningsrettigheter omfattes bare dersom verket ikke er eldre enn tre år.",
+      "Norske audiovisuelle verk skal oppfylle minst tre av følgende vilkår:\na. Manuskriptet eller et annet litterært grunnlag for verket er originalskrevet på norsk, samiske språk, eller de nasjonale minoritetsspråkene kvensk, romani og romanes.\nb. Hovedtemaet er knyttet til norsk historie, kultur eller samfunnsforhold.\nc. Handlingen utspiller seg i Norge eller i en annen EØS-stat.\nd. Verket har et vesentlig bidrag fra opphavere eller utøvende kunstnere bosatt i Norge eller i en annen EØS-stat.",
+      "Et norsk audiovisuelt verk skal også være produsert av en produsent som oppfyller følgende vilkår:\na. Produsenten er et audiovisuelt produksjonsforetak som er etablert i Norge eller i en annen EØS-stat, har audiovisuell produksjon som sitt hovedformål, ikke har offentlige organer som hovedeier, og ikke har vesentlige forretningsmessige bindinger til den primære visningsplattformen for prosjektet.\nb. Foretaket skal være organisert som aksjeselskap og være registrert i det norske enhets- eller foretaksregisteret.\nc. Nøkkelmedarbeidere i prosjektet skal ha betydelig profesjonell erfaring innenfor sitt fagfelt.",
+      "I vurderingen av hva som utgjør direkte investeringer og norske audiovisuelle verk, kan Medietilsynet innhente en rådgivende uttalelse fra Norsk filminstitutt."
+     ],
      "endringer": [
-      "Tilføyes ved lov 28 feb 2025 nr. 2 (i kraft 1 jan 2027 iflg. res. 27 nov 2026 nr. 2510)."
+      "Tilføyd ved lov 28 feb 2025 nr. 2 (i kraft 1 jan 2027 iflg. res. 27 nov 2026 nr. 2510)."
      ]
     }
    ]

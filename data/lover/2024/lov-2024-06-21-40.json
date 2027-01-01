@@ -7,6 +7,13 @@
   "Finansdepartementet"
  ],
  "ikraft": "2024-10-01",
+ "siste_endring_ikraft": "2027-01-01",
+ "sist_endret_ved": [
+  {
+   "ref": "lov/2026-06-19-40",
+   "tekst": "lov/2026-06-19-40 fra 2027-01-01"
+  }
+ ],
  "rettsomrade": [
   "Bank, finans og regnskapsrett > Børs- og verdipapir",
   "Selskaper, fond og foreninger > Fond",
@@ -105,18 +112,32 @@
    "type": "paragraf",
    "id": "paragraf-8",
    "nummer": "§ 8",
-   "tittel": "Straff",
+   "tittel": "Forbud mot å ha ledelsesfunksjon",
    "ledd": [
-    "Med bøter eller fengsel inntil ett år straffes den som forsettlig eller uaktsomt overtrer bestemmelser som angitt i § 7 første ledd."
+    "Finanstilsynet kan treffe vedtak om at styremedlemmer, andre tillitsvalgte, oppdragstakere eller ansatte i foretak med tillatelse til å drive virksomhet som omfattes av loven, ikke kan ha ledelsesfunksjon i slike foretak dersom vedkommende må anses uskikket til dette på grunn av overtredelse eller medvirkning til overtredelse av bestemmelser gitt i eller i medhold av loven her.",
+    "Et vedtak etter første ledd kan gis med varighet på inntil fem år.",
+    "Departementet kan i forskrift gi regler som utfyller reglene i paragrafen her."
    ],
    "endringer": [
-    "Endres ved lov 19 juni 2026 nr. 40 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2988, blir § 9)."
+    "Tilføyd ved lov 19 juni 2026 nr. 40 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2988)."
    ]
   },
   {
    "type": "paragraf",
    "id": "paragraf-9",
    "nummer": "§ 9",
+   "tittel": "Straff",
+   "ledd": [
+    "Med bøter eller fengsel inntil ett år straffes den som forsettlig eller uaktsomt overtrer bestemmelser som angitt i § 7 første ledd."
+   ],
+   "endringer": [
+    "Endret ved lov 19 juni 2026 nr. 40 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2988, tidligere § 8)."
+   ]
+  },
+  {
+   "type": "paragraf",
+   "id": "paragraf-10",
+   "nummer": "§ 10",
    "tittel": "Taushetsplikt",
    "ledd": [
     "Enhver som utfører arbeid eller tjeneste for Finanstilsynet eller departementet, har taushetsplikt overfor uvedkommende om identiteten til personer som har gitt meldinger, tips eller liknende opplysninger om overtredelser av loven og tilhørende forskrifter, og om andre opplysninger som kan gjøre identiteten kjent, med mindre bruk av opplysningene er nødvendig som ledd i ytterligere undersøkelser av overtredelsen eller etterfølgende rettsforfølgning av saken. Taushetsplikten etter første punktum gjelder også identiteten til den fysiske personen opplysningene gjelder. Taushetsplikten gjelder også overfor sakens parter og deres representanter.",
@@ -124,19 +145,19 @@
     "Departementet kan i forskrift gi regler som utfyller reglene i første og annet ledd."
    ],
    "endringer": [
-    "Endres ved lov 19 juni 2026 nr. 40 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2988, blir § 10)."
+    "Endret ved lov 19 juni 2026 nr. 40 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2988, tidligere § 9)."
    ]
   },
   {
    "type": "paragraf",
-   "id": "paragraf-10",
-   "nummer": "§ 10",
+   "id": "paragraf-11",
+   "nummer": "§ 11",
    "tittel": "Ikrafttredelse og overgangsregler",
    "ledd": [
     "Loven gjelder fra den tid[1] Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelser til forskjellig tid. Departementet kan gi overgangsregler."
    ],
    "endringer": [
-    "Endres ved lov 19 juni 2026 nr. 40 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2988, blir § 11)."
+    "Endret ved lov 19 juni 2026 nr. 40 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2988, tidligere § 10)."
    ],
    "fotnoter": [
     {
@@ -147,14 +168,14 @@
   },
   {
    "type": "paragraf",
-   "id": "paragraf-11",
-   "nummer": "§ 11",
+   "id": "paragraf-12",
+   "nummer": "§ 12",
    "tittel": "Endringer i andre lover",
    "ledd": [
     "Fra den tid Kongen bestemmer gjøres følgende endringer i andre lover: – – –"
    ],
    "endringer": [
-    "Endres ved lov 19 juni 2026 nr. 40 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2988, blir § 12)."
+    "Endret ved lov 19 juni 2026 nr. 40 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2988, tidligere § 11)."
    ]
   }
  ]

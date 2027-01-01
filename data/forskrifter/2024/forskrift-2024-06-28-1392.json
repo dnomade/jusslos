@@ -10,11 +10,11 @@
   "Juridisk avdeling"
  ],
  "ikraft": "2024-08-01",
- "siste_endring_ikraft": "2026-08-01",
+ "siste_endring_ikraft": "2027-01-01",
  "sist_endret_ved": [
   {
-   "ref": "forskrift/2026-06-19-1251",
-   "tekst": "forskrift/2026-06-19-1251 fra 2026-08-01"
+   "ref": "forskrift/2026-12-13-2854",
+   "tekst": "forskrift/2026-12-13-2854 fra 2027-01-01"
   }
  ],
  "endrer": "forskrift/2017-01-06-13\nforskrift/1973-08-24-5\nforskrift/1979-11-01-8852\nforskrift/2005-06-24-676\nforskrift/2005-10-10-1192\nforskrift/2005-12-01-1391\nforskrift/2005-12-15-1506\nforskrift/2006-01-31-102\nforskrift/2006-02-09-129\nforskrift/2006-06-30-859\nforskrift/2007-03-01-270\nforskrift/2016-06-27-820\nforskrift/2017-10-13-1616\nforskrift/2019-12-16-1846\nforskrift/2023-10-27-1714",
@@ -132,7 +132,7 @@
  "siste_rettelse": "2025-12-03 (hjemmelsfelt)",
  "korttittel": "Universitets- og høyskoleforskriften",
  "tittel": "Forskrift til universitets- og høyskoleloven (universitets- og høyskoleforskriften)",
- "annet": "Hjemmel: Fastsatt av Kunnskapsdepartementet 28. juni 2024 med hjemmel i lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) §§ 2-5, 2-3, 2-6, 2-8, 3-2, 3-5, 3-6, 3-7, 3-8, 3-10, 3-11, 6-1, 6-2, 7-2, 7-6, 7-7, 8-5, 9-10, 11-5, 12-2, 12-3, 12-9, 12-11, 14-2, 15-1, 15-2 og 15-3.\nEndret ved forskrifter 9 des 2024 nr. 3006 (i kraft 1 jan 2025), 16 juni 2025 nr. 1021, 4 juli 2025 nr. 1452 (i kraft 1 aug 2025, endringens overgangsregel endret ved forskrift 25 juli 2025 nr. 1557), 12 des 2025 nr. 2609 (i kraft 1 jan 2026), 19 juni 2026 nr. 1251 (i kraft 1 aug 2026).\nEndres ved forskrift 13 des 2026 nr. 2854 (i kraft 1 jan 2027).\nRettet 03.12.2025 (hjemmelsfelt).",
+ "annet": "Hjemmel: Fastsatt av Kunnskapsdepartementet 28. juni 2024 med hjemmel i lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) §§ 2-5, 2-3, 2-6, 2-8, 3-2, 3-5, 3-6, 3-7, 3-8, 3-10, 3-11, 6-1, 6-2, 7-2, 7-6, 7-7, 8-5, 9-10, 11-5, 12-2, 12-3, 12-9, 12-11, 14-2, 15-1, 15-2 og 15-3.\nEndret ved forskrifter 9 des 2024 nr. 3006 (i kraft 1 jan 2025), 16 juni 2025 nr. 1021, 4 juli 2025 nr. 1452 (i kraft 1 aug 2025, endringens overgangsregel endret ved forskrift 25 juli 2025 nr. 1557), 12 des 2025 nr. 2609 (i kraft 1 jan 2026), 19 juni 2026 nr. 1251 (i kraft 1 aug 2026), 13 des 2026 nr. 2854 (i kraft 1 jan 2027).\nRettet 03.12.2025 (hjemmelsfelt).",
  "refid": "forskrift/2024-06-28-1392",
  "eli": "/eli/forskrift/2024/06/28/1392",
  "url": "https://lovdata.no/dokument/SF/forskrift/2024-06-28-1392",
@@ -611,11 +611,11 @@
        "tittel": "Bachelorgrad",
        "ledd": [
         "Bachelorgrad har normert studietid tre år, 180 studiepoeng. Dette er den ordinære bachelorgraden.",
-        "Utvidet bachelorgrad har normert studietid fire år, 240 studiepoeng, og kan bare gis på disse fagområdene:\na. utøvende og skapende musikk\nb. nautikk.",
+        "Utvidet bachelorgrad har normert studietid fire år, 240 studiepoeng, og kan bare gis på disse fagområdene:\na. utøvende og skapende musikk\nb. nautikk\nc. militære ingeniørfag og ledelse.",
         "I en bachelorgrad skal det inngå enten fordypning i emne eller emnegruppe på minst 80 studiepoeng innenfor et fagområde, eller helhetlig yrkes- eller profesjonsrettet utdanning på minst 120 studiepoeng."
        ],
        "endringer": [
-        "Tilføyd ved forskrift 4 juli 2025 nr. 1452 (i kraft 1 aug 2025). Endres ved forskrift 13 des 2026 nr. 2854 (i kraft 1 jan 2027)."
+        "Tilføyd ved forskrift 4 juli 2025 nr. 1452 (i kraft 1 aug 2025), endret ved forskrift 13 des 2026 nr. 2854 (i kraft 1 jan 2027)."
        ]
       },
       {
@@ -1456,11 +1456,11 @@
      "nummer": "§ 7-1",
      "tittel": "Studier underlagt krav om skikkethetsvurdering",
      "ledd": [
-      "Universiteter og høyskoler skal gjøre skikkethetsvurdering etter universitets- og høyskoleloven § 12-3, ved følgende studier:\n1. barnehagelærerutdanning\n2. utdanninger som tilfredsstiller kravene til å bli ansatt i undervisningsstilling i grunnskole eller videregående skole, jf. opplæringsforskrifta kapittel 12\n3. audiografutdanning\n4. barnevernspedagogutdanning og barnevernsfaglige masterutdanninger\n5. bioingeniørutdanning\n6. ergoterapeututdanning\n7. farmasøytutdanninger\n8. fysioterapeututdanning\n9. veterinærutdanning\n10. dyrepleierutdanning\n11. klinisk ernæringsfysiologiutdanning (femårig integrert master og todelt studieløp organisert som bachelor- og mastergrad)\n12. medisinutdanning\n13. optikerutdanning\n14. ortopediingeniørutdanning\n15. psykologutdanning\n16. radiografutdanning\n17. sosionomutdanning\n18. sykepleierutdanning\n19. tannlegeutdanning\n20. tannpleierutdanning\n21. tannteknikerutdanning\n22. vernepleierutdanning\n23. paramedisinutdanning\n24. paramedicutdanning\n25. profesjonsutdanning i teologi og utdanning i praktisk teologi\n26. trafikklærerutdanning\n27. logopedutdanning\n28. utdanninger i spesialpedagogikk\n29. tolkeutdanninger\n30. profesjonsrettede tegnspråkutdanninger\n31. musikkterapeututdanning og masterutdanning i musikkterapi\n32. utdanning i folkehelsearbeid\n33. utdanning i toll, vareførsel og grensekontroll\n34. dramapedagogutdanning\n35. kunst- og kulturformidlerutdanning\n36. kunstterapeututdanning og masterutdanning i kunstterapi\n37. osteopatutdanning\n38. utdanning i skolefritidspedagogikk\n39. helse- og treningsfysiologiutdanning\n40. utdanning i fritidspedagogikk\n41. utdanninger ved Høgskolen for kriminalomsorg.",
+      "Universiteter og høyskoler skal gjøre skikkethetsvurdering etter universitets- og høyskoleloven § 12-3, ved følgende studier:\n1. barnehagelærerutdanning\n2. utdanninger som tilfredsstiller kravene til å bli ansatt i undervisningsstilling i grunnskole eller videregående skole, jf. opplæringsforskrifta kapittel 12\n3. audiografutdanning\n4. barnevernspedagogutdanning og barnevernsfaglige masterutdanninger\n5. bioingeniørutdanning\n6. ergoterapeututdanning\n7. farmasøytutdanninger\n8. fysioterapeututdanning\n9. veterinærutdanning\n10. dyrepleierutdanning\n11. klinisk ernæringsfysiologiutdanning (femårig integrert master og todelt studieløp organisert som bachelor- og mastergrad)\n12. medisinutdanning\n13. optikerutdanning\n14. ortopediingeniørutdanning\n15. psykologutdanning\n16. radiografutdanning\n17. sosionomutdanning\n18. sykepleierutdanning\n19. tannlegeutdanning\n20. tannpleierutdanning\n21. tannteknikerutdanning\n22. vernepleierutdanning\n23. paramedisinutdanning\n24. paramedicutdanning\n25. profesjonsutdanning i teologi og utdanning i praktisk teologi\n26. trafikklærerutdanning\n27. logopedutdanning\n28. utdanninger i spesialpedagogikk\n29. tolkeutdanninger\n30. profesjonsrettede tegnspråkutdanninger\n31. musikkterapeututdanning og masterutdanning i musikkterapi\n32. utdanning i folkehelsearbeid\n33. utdanning i toll, vareførsel og grensekontroll\n34. dramapedagogutdanning\n35. kunst- og kulturformidlerutdanning\n36. kunstterapeututdanning og masterutdanning i kunstterapi\n37. osteopatutdanning\n38. utdanning i skolefritidspedagogikk\n39. helse- og treningsfysiologiutdanning\n40. utdanning i fritidspedagogikk\n41. utdanninger ved Høgskolen for kriminalomsorg\n42. Utdanning i læring og psykologi\n43. Arbeids- og velferdsfagutdanning.",
       "Institusjonene skal også gjøre skikkethetsvurderinger i master- og videreutdanninger som fører til en spesialisering, og som bygger på én eller flere av utdanningene som er nevnt i første ledd."
      ],
      "endringer": [
-      "Endret ved forskrifter 12 des 2025 nr. 2609 (i kraft 1 jan 2026, endringene i nr. 39 og 40 gjelder for utdanninger som starter opp etter 1. august 2026), 19 juni 2026 nr. 1251 (i kraft 1 aug 2026). Endres ved forskrift 13 des 2026 nr. 2854 (i kraft 1 jan 2027)."
+      "Endret ved forskrifter 12 des 2025 nr. 2609 (i kraft 1 jan 2026, endringene i nr. 39 og 40 gjelder for utdanninger som starter opp etter 1. august 2026), 19 juni 2026 nr. 1251 (i kraft 1 aug 2026), 13 des 2026 nr. 2854 (i kraft 1 jan 2027)."
      ]
     },
     {
@@ -1886,7 +1886,7 @@
    "innhold": [
     {
      "type": "endring",
-     "tekst": "Vedlegg I tilføyd ved forskrift 4 juli 2025 nr. 1452 (i kraft 1 aug 2025). Endres ved forskrift 13 des 2026 nr. 2854 (i kraft 1 jan 2027)."
+     "tekst": "Vedlegg I tilføyd ved forskrift 4 juli 2025 nr. 1452 (i kraft 1 aug 2025), endret ved forskrift 13 des 2026 nr. 2854 (i kraft 1 jan 2027)."
     },
     {
      "type": "tekst",
@@ -1948,7 +1948,11 @@
          "innhold": [
           {
            "type": "tekst",
-           "tekst": "OsloMet – storbyuniversitetet kan tildele følgende grader som gir rett til tilsvarende tittel:\n1. høgskolekandidat\n2. bachelor\n3. master\n4. master, erfaringsbasert\n5. master, integrert\n6. philosophiae doctor (ph.d.).\nOsloMet – storbyuniversitetet kan gi følgende yrkesutdanninger:\n1. grunnskolelærerutdanningene for 1.–7. trinn og 5.–10. trinn, normert studietid 4 år."
+           "tekst": "OsloMet – storbyuniversitetet kan tildele følgende grader som gir rett til tilsvarende tittel:\n1. høgskolekandidat\n2. bachelor\n3. master\n4. master, erfaringsbasert\n5. master, integrert\n6. philosophiae doctor (ph.d.).\n7. doctor philosophiae (dr.philos).\nOsloMet – storbyuniversitetet kan gi følgende yrkesutdanninger:\n1. grunnskolelærerutdanningene for 1.–7. trinn og 5.–10. trinn, normert studietid 4 år."
+          },
+          {
+           "type": "endring",
+           "tekst": "Endret ved forskrift 13 des 2026 nr. 2854 (i kraft 1 jan 2027)."
           }
          ]
         },
@@ -2192,11 +2196,11 @@
          "innhold": [
           {
            "type": "tekst",
-           "tekst": "Forsvarets høgskole kan tildele følgende grader som gir rett til tilsvarende tittel:\n1. høgskolekandidat\n2. bachelor\n3. bachelor, utvidet, i militære studier med fordypning i sjømilitær ledelse og navigasjon\n4. master\n5. master, erfaringsbasert."
+           "tekst": "Forsvarets høgskole kan tildele følgende grader som gir rett til tilsvarende tittel:\n1. høgskolekandidat\n2. bachelor\n3. bachelor, utvidet, i militære studier med fordypning i sjømilitær ledelse og navigasjon, og i militære ingeniørfag og ledelse\n4. master\n5. master, erfaringsbasert."
           },
           {
            "type": "endring",
-           "tekst": "Endret ved forskrift 19 juni 2026 nr. 1251 (i kraft 1 aug 2026)."
+           "tekst": "Endret ved forskrifter 19 juni 2026 nr. 1251 (i kraft 1 aug 2026), 13 des 2026 nr. 2854 (i kraft 1 jan 2027)."
           }
          ]
         },
@@ -2284,7 +2288,11 @@
          "innhold": [
           {
            "type": "tekst",
-           "tekst": "VID vitenskapelige høgskole kan tildele følgende grader som gir rett til tilsvarende tittel:\n1. bachelor\n2. master\n3. master, erfaringsbasert\n4. candidata/candidatus theologiae (cand.theol.)\n5. philosophiae doctor (ph.d.)."
+           "tekst": "VID vitenskapelige høgskole kan tildele følgende grader som gir rett til tilsvarende tittel:\n1. bachelor\n2. master\n3. master, erfaringsbasert\n4. candidata/candidatus theologiae (cand.theol.)\n5. philosophiae doctor (ph.d.).\n6. doctor philosophiae (dr.philos.)."
+          },
+          {
+           "type": "endring",
+           "tekst": "Endret ved forskrift 13 des 2026 nr. 2854 (i kraft 1 jan 2027)."
           }
          ]
         }
@@ -2439,12 +2447,8 @@
          "overskrift": "Ekko Digitale AS",
          "innhold": [
           {
-           "type": "tekst",
-           "tekst": "Ekko Digitale AS kan tildele følgende grad som gir rett til tilsvarende tittel:\n1. bachelor."
-          },
-          {
            "type": "endring",
-           "tekst": "Tilføyd ved forskrift 12 des 2025 nr. 2609 (i kraft 1 jan 2026)."
+           "tekst": "Tilføyd ved forskrift 12 des 2025 nr. 2609 (i kraft 1 jan 2026), opphevet ved forskrift 13 des 2026 nr. 2854 (i kraft 1 jan 2027)."
           }
          ]
         },

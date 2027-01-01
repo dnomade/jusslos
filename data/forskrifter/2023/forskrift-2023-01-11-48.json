@@ -10,11 +10,11 @@
   "Helserettsavdelingen"
  ],
  "ikraft": "2023-01-11",
- "siste_endring_ikraft": "2026-07-01",
+ "siste_endring_ikraft": "2027-01-01",
  "sist_endret_ved": [
   {
-   "ref": "forskrift/2026-06-15-1084",
-   "tekst": "forskrift/2026-06-15-1084 fra 2026-07-01"
+   "ref": "forskrift/2026-11-03-2261",
+   "tekst": "forskrift/2026-11-03-2261 fra 2027-01-01"
   }
  ],
  "hjemmel": [
@@ -37,7 +37,7 @@
  ],
  "kunngjort": "2023-01-17 14:35",
  "tittel": "Forskrift om nasjonal løsning for tilgjengeliggjøring av helsedata",
- "annet": "Hjemmel: Fastsatt av Helse- og omsorgsdepartementet 11. januar 2023 med hjemmel i lov 2. juli 1999 nr. 64 om helsepersonell m.v. (helsepersonelloven) § 29 sjette ledd og lov 20. juni 2014 nr. 43 om helseregistre og behandling av helseopplysninger (helseregisterloven) § 19e femte ledd og § 20.\nTilføyd hjemmel: Lov 2. juli 1999 nr. 64 om helsepersonell m.v. (helsepersonelloven) § 29e.\nEndret ved forskrifter 7 mars 2023 nr. 307 (i kraft 15 mars 2023), 21 des 2023 nr. 2281 (i kraft 1 jan 2024), 15 juni 2026 nr. 1084 (i kraft 1 juli 2026).\nEndres ved forskrift 3 nov 2026 nr. 2261 (i kraft 1 jan 2027).",
+ "annet": "Hjemmel: Fastsatt av Helse- og omsorgsdepartementet 11. januar 2023 med hjemmel i lov 2. juli 1999 nr. 64 om helsepersonell m.v. (helsepersonelloven) § 29 sjette ledd og lov 20. juni 2014 nr. 43 om helseregistre og behandling av helseopplysninger (helseregisterloven) § 19e femte ledd og § 20.\nTilføyd hjemmel: Lov 2. juli 1999 nr. 64 om helsepersonell m.v. (helsepersonelloven) § 29e.\nEndret ved forskrifter 7 mars 2023 nr. 307 (i kraft 15 mars 2023), 21 des 2023 nr. 2281 (i kraft 1 jan 2024), 15 juni 2026 nr. 1084 (i kraft 1 juli 2026), 3 nov 2026 nr. 2261 (i kraft 1 jan 2027).",
  "refid": "forskrift/2023-01-11-48",
  "eli": "/eli/forskrift/2023/01/11/48",
  "url": "https://lovdata.no/dokument/SF/forskrift/2023-01-11-48",
@@ -197,11 +197,11 @@
    "innhold": [
     {
      "type": "tekst",
-     "tekst": "a. Dødsårsaksregisteret\nb. Kreftregisteret\nc. Medisinsk fødselsregister\nd. Meldingssystem for smittsomme sykdommer (MSIS)\ne. System for vaksinasjonskontroll (SYSVAK)\nf. Norsk pasientregister (NPR)\ng. Nasjonalt register over hjerte- og karlidelser\nh. System for bivirkningsrapportering\ni. Kommunalt pasient- og brukerregister (KPR)\nj. Legemiddelregisteret\nk. Helsearkivregisteret."
+     "tekst": "a. Dødsårsaksregisteret\nb. Kreftregisteret\nc. Medisinsk fødselsregister\nd. Meldingssystem for smittsomme sykdommer (MSIS)\ne. System for vaksinasjonskontroll (SYSVAK)\nf. Norsk pasientregister (NPR)\ng. Nasjonalt register over hjerte- og karlidelser\nh. System for bivirkningsrapportering\ni. Kommunalt pasient- og brukerregister (KPR)\nj. Legemiddelregisteret\nk. Helsearkivregisteret\nl. Befolkningsbaserte helseundersøkelser som Folkehelseinstituttet er dataansvarlig for."
     },
     {
      "type": "endring",
-     "tekst": "Endret ved forskrift 7 mars 2023 nr. 307 (i kraft 15 mars 2023). Endres ved forskrift 3 nov 2026 nr. 2261 (i kraft 1 jan 2027)."
+     "tekst": "Endret ved forskrifter 7 mars 2023 nr. 307 (i kraft 15 mars 2023), 3 nov 2026 nr. 2261 (i kraft 1 jan 2027)."
     }
    ]
   }
